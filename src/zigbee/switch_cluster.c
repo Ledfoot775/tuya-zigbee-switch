@@ -173,6 +173,7 @@ void switch_cluster_add_to_endpoint(zigbee_switch_cluster *cluster,
                                     hal_zigbee_endpoint *endpoint) {
     switch_cluster_by_endpoint[endpoint->endpoint] = cluster;
     cluster->endpoint = endpoint->endpoint;
+    cluster->wired_pressed_when_high = cluster->button->pressed_when_high;
     switch_cluster_load_attrs_from_nv(cluster);
     load_gesture_config(cluster);
     cluster->confirm_press_task.handler = confirm_press;
@@ -606,10 +607,11 @@ void switch_cluster_on_write_attr(zigbee_switch_cluster *cluster,
     if (attribute_id == ZCL_ATTR_ONOFF_CONFIGURATION_SWITCH_MODE) {
         cancel_press_sequence(cluster);
         synchronize_multistate_state(cluster);
+        // A normally closed button reads the other way round from its wiring.
         if (cluster->mode == ZCL_ONOFF_CONFIGURATION_SWITCH_TYPE_MOMENTARY_NC) {
-            cluster->button->pressed_when_high = 1;
+            cluster->button->pressed_when_high = !cluster->wired_pressed_when_high;
         } else {
-            cluster->button->pressed_when_high = 0;
+            cluster->button->pressed_when_high = cluster->wired_pressed_when_high;
         }
     }
     switch_cluster_store_attrs_to_nv(cluster);

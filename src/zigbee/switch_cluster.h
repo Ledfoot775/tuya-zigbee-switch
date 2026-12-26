@@ -25,6 +25,7 @@ typedef struct {
     uint8_t              relay_index;
     uint8_t              binded_mode;
     button_t *           button;
+    uint8_t              wired_pressed_when_high;
     hal_zigbee_attribute attr_infos[10];
     uint16_t             multistate_state;
     hal_zigbee_attribute multistate_attr_infos[5];
