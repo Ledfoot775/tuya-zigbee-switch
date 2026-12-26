@@ -11,6 +11,7 @@
 #include "zigbee/poll_control_cluster.h"
 #include "zigbee/switch_cluster.h"
 
+#include <stdbool.h>
 #include <stdint.h>
 #include <string.h>
 
@@ -112,6 +113,7 @@ void parse_config() {
     memcpy(basic_cluster.modelId + 1, zb_model, basic_cluster.modelId[0]);
 
     bool     has_dedicated_status_led = false;
+    bool     debounce_is_set          = false;
     uint16_t debounce_ms = DEBOUNCE_DELAY_MS;
     char *   entry;
     for (entry = extract_next_entry(&cursor); *entry != '\0';
@@ -124,7 +126,8 @@ void parse_config() {
             relay_pulse_ms = (uint16_t)parse_int(entry + 2);
         } else if (entry[0] == 'D' && entry[1]) {
             // D<N> sets the global debounce duration in milliseconds.
-            debounce_ms = (uint16_t)parse_int(entry + 1);
+            debounce_ms     = (uint16_t)parse_int(entry + 1);
+            debounce_is_set = true;
             for (int i = 0; i < buttons_cnt; i++) {
                 buttons[i].debounce_delay_ms = debounce_ms;
             }
@@ -292,6 +295,13 @@ void parse_config() {
                 switch_clusters[index].mode =
                     ZCL_ONOFF_CONFIGURATION_SWITCH_TYPE_MOMENTARY;
             }
+        }
+    }
+
+    if (battery.pin != HAL_INVALID_PIN && !debounce_is_set) {
+        // No mains noise to filter, and quick taps are shorter than the default.
+        for (int index = 0; index < buttons_cnt; index++) {
+            buttons[index].debounce_delay_ms = BATTERY_DEBOUNCE_DELAY_MS;
         }
     }
 
