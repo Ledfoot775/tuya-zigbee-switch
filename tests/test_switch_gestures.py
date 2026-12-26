@@ -113,6 +113,32 @@ def test_hold_uses_existing_move_stop(device, button_pin, taps, hold, release):
     ]
 
 
+@pytest.mark.parametrize("taps,hold,still_held", [(0, 2, 13), (1, 8, 14), (2, 11, 15)])
+def test_still_held_follows_the_click_count(device, button_pin, taps, hold, still_held):
+    setup_button(device, 1, 3)
+    reports = collect_reports(device.p)
+    for _ in range(taps):
+        device.click_button(button_pin)
+    device.press_button(button_pin)
+    device.step_time(900)
+    assert device.zcl_switch_get_multistate_value(1) == str(hold)
+    for _ in range(4):
+        device.step_time(250)
+        # The live state does not change, only the gesture event repeats.
+        assert device.zcl_switch_get_multistate_value(1) == str(hold)
+    assert reports == [(1, hold), (1, still_held), (1, still_held)]
+
+
+def test_latching_switch_is_never_still_held(device, button_pin):
+    device.zcl_switch_mode_set(1, ZCL_ONOFF_CONFIGURATION_SWITCH_TYPE_TOGGLE)
+    reports = collect_reports(device.p)
+    device.press_button(button_pin)
+    for _ in range(12):
+        device.step_time(250)
+        assert device.zcl_switch_get_multistate_value(1) == "3"
+    assert reports == [(1, 3)]
+
+
 @pytest.mark.parametrize("limit", [1, 2])
 def test_end_device_short_binding_timing(limit):
     config = "StubManufacturer;StubEndDevice;SA0u;RB0;"

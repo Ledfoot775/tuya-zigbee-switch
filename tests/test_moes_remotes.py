@@ -34,6 +34,7 @@ HOLD = 2
 SINGLE = 5
 HOLD_RELEASE = 6
 DOUBLE = 7
+STILL_HELD = 13
 
 
 @dataclass
@@ -225,6 +226,53 @@ def test_button_held_for_long_is_checked_rarely(remote: Remote):
     remote.wait(100)
     remote.wait(20)
     assert remote.reports == [(button.endpoint, HOLD), (button.endpoint, HOLD_RELEASE)]
+
+
+@pytest.mark.parametrize("board", BOARDS)
+def test_button_says_it_is_still_held_until_the_release(remote: Remote):
+    button = remote.buttons[0]
+    remote.press(button)
+    remote.wait(1000)
+    expected = [(button.endpoint, HOLD)]
+    assert remote.reports == expected
+    for _ in range(3):
+        remote.wait(250)
+        assert remote.reports == expected
+        remote.wait(250)
+        expected.append((button.endpoint, STILL_HELD))
+        assert remote.reports == expected
+    remote.release(button)
+    for _ in range(8):
+        remote.wait(250)
+    assert remote.reports == [*expected, (button.endpoint, HOLD_RELEASE)]
+
+
+@pytest.mark.parametrize("board", BOARDS)
+def test_button_held_for_long_goes_quiet_after_five_seconds(remote: Remote):
+    button = remote.buttons[0]
+    remote.press(button)
+    remote.wait(1000)
+    for _ in range(60):
+        remote.wait(250)
+    assert remote.reports == [(button.endpoint, HOLD)] + [(button.endpoint, STILL_HELD)] * 10
+    remote.release(button)
+    remote.wait(50)
+    assert remote.reports[-1] == (button.endpoint, HOLD_RELEASE)
+
+
+@pytest.mark.parametrize("board", MULTI_BUTTON_BOARDS)
+def test_each_held_button_reports_for_itself(remote: Remote):
+    first, second = remote.buttons[:2]
+    remote.press(first)
+    remote.wait(1000)
+    remote.press(second)
+    remote.wait(1000)
+    remote.release(first)
+    remote.wait(50)
+    before = len(remote.reports)
+    for _ in range(4):
+        remote.wait(250)
+    assert remote.reports[before:] == [(second.endpoint, STILL_HELD)] * 2
 
 
 @pytest.mark.parametrize("board", BOARDS)

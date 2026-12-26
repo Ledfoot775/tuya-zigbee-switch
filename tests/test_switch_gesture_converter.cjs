@@ -21,6 +21,7 @@ const expected = {
     2: "single_hold", 3: "position_on", 4: "position_off",
     5: "single", 6: "single_release", 7: "double", 8: "double_hold", 9: "double_release",
     10: "triple", 11: "triple_hold", 12: "triple_release",
+    13: "single_still_held", 14: "double_still_held", 15: "triple_still_held",
 };
 const eventData = (value) => {
     // Global Report Attributes, server to client, UINT16. Verify herdsman
