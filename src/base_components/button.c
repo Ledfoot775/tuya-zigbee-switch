@@ -14,10 +14,13 @@ static void btn_schedule_held_check(button_t *button);
 // While a button is held its pin level is re-checked periodically, as a
 // safety net for missed GPIO edge interrupts. Fast until the long press
 // fires (so a release missed during a short press is caught before it turns
-// into a long press), slower afterwards (toggle switches can stay "pressed"
-// for a long time, keep wake-ups rare).
-#define BUTTON_HELD_POLL_MS         50
-#define BUTTON_HELD_POLL_SLOW_MS    250
+// into a long press), slower afterwards, and rare once held for a while
+// (toggle switches can stay "pressed" for a long time, something can lean on
+// a battery remote, and every check wakes the chip up).
+#define BUTTON_HELD_POLL_MS          50
+#define BUTTON_HELD_POLL_SLOW_MS     250
+#define BUTTON_HELD_POLL_IDLE_MS     5000
+#define BUTTON_HELD_IDLE_AFTER_MS    10000
 
 void btn_init(button_t *button) {
     // During device startup, button may be already pressed, but this should not
@@ -57,12 +60,14 @@ void _btn_gpio_callback(hal_gpio_pin_t pin, void *arg) {
 // press, this keeps re-reading the pin so that a missed release edge is
 // noticed (see _btn_update_callback).
 static void btn_schedule_held_check(button_t *button) {
+    uint32_t pressed_for = hal_millis() - button->pressed_at_ms;
     uint32_t delay;
 
     if (button->long_pressed) {
-        delay = BUTTON_HELD_POLL_SLOW_MS;
+        delay = pressed_for < BUTTON_HELD_IDLE_AFTER_MS
+                ? BUTTON_HELD_POLL_SLOW_MS
+                : BUTTON_HELD_POLL_IDLE_MS;
     } else {
-        uint32_t pressed_for = hal_millis() - button->pressed_at_ms;
         delay = pressed_for < button->long_press_duration_ms
                 ? button->long_press_duration_ms - pressed_for
                 : 0;

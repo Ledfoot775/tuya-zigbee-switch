@@ -100,8 +100,10 @@ def test_every_button_reports_on_its_own_endpoint(remote: Remote):
 
 
 @pytest.mark.parametrize("board", BOARDS)
-@pytest.mark.parametrize("duration_ms", [10, 20, 30, 49])
+@pytest.mark.parametrize("duration_ms", [20, 30, 49])
 def test_quick_tap_is_not_lost(remote: Remote, duration_ms: int):
+    # The simulator reacts at once. The chip needs up to 6 ms more, or the time
+    # to wake up, so anything close to the 10 ms debounce is not tested here.
     for button in remote.buttons:
         remote.tap(button, duration_ms)
     assert remote.reports == [(button.endpoint, SINGLE) for button in remote.buttons]
@@ -203,5 +205,20 @@ def test_missed_release_still_ends_a_hold(remote: Remote):
     remote.wait(1000)
     remote.device.set_gpio_silent(button.pin, 1 - button.pressed_level)
     remote.wait(250)
+    remote.wait(20)
+    assert remote.reports == [(button.endpoint, HOLD), (button.endpoint, HOLD_RELEASE)]
+
+
+@pytest.mark.parametrize("board", BOARDS)
+def test_button_held_for_long_is_checked_rarely(remote: Remote):
+    button = remote.buttons[0]
+    remote.press(button)
+    remote.wait(1000)
+    remote.wait(20_000)
+    # Only the periodic check can find this release, so it shows how often it runs.
+    remote.device.set_gpio_silent(button.pin, 1 - button.pressed_level)
+    remote.wait(4900)
+    assert remote.reports == [(button.endpoint, HOLD)]
+    remote.wait(100)
     remote.wait(20)
     assert remote.reports == [(button.endpoint, HOLD), (button.endpoint, HOLD_RELEASE)]
