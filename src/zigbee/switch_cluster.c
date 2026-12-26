@@ -26,7 +26,8 @@ static const uint16_t no_gesture = 0;
 static const uint16_t gesture_press[]          = { 5, 7, 10 };
 static const uint16_t gesture_hold[]           = { MULTISTATE_LONG_PRESS, 8, 11 };
 static const uint16_t gesture_release[]        = { 6, 9, 12 };
-const uint16_t        multistate_num_of_states = 13;
+static const uint16_t gesture_still_held[]     = { 13, 14, 15 };
+const uint16_t        multistate_num_of_states = 16;
 
 #define MAX_GESTURE_PRESSES           3
 #define DEFAULT_MAX_PRESS_COUNT       1
@@ -41,6 +42,7 @@ extern uint8_t switch_clusters_cnt;
 void switch_cluster_on_button_press(zigbee_switch_cluster *cluster);
 void switch_cluster_on_button_release(zigbee_switch_cluster *cluster);
 void switch_cluster_on_button_long_press(zigbee_switch_cluster *cluster);
+void switch_cluster_on_button_still_held(zigbee_switch_cluster *cluster);
 static bool switch_cluster_has_valid_relay(
     const zigbee_switch_cluster *cluster);
 
@@ -186,6 +188,8 @@ void switch_cluster_add_to_endpoint(zigbee_switch_cluster *cluster,
         (ev_button_callback_t)switch_cluster_on_button_release;
     cluster->button->on_long_press =
         (ev_button_callback_t)switch_cluster_on_button_long_press;
+    cluster->button->on_still_held =
+        (ev_button_callback_t)switch_cluster_on_button_still_held;
     cluster->button->callback_param = cluster;
 
     SETUP_ATTR(0, ZCL_ATTR_ONOFF_CONFIGURATION_SWITCH_TYPE, ZCL_DATA_TYPE_ENUM8,
@@ -559,6 +563,16 @@ void switch_cluster_on_button_long_press(zigbee_switch_cluster *cluster) {
     hal_zigbee_notify_attribute_changed(cluster->endpoint,
                                         ZCL_CLUSTER_MULTISTATE_INPUT_BASIC,
                                         ZCL_ATTR_MULTISTATE_INPUT_PRESENT_VALUE);
+}
+
+void switch_cluster_on_button_still_held(zigbee_switch_cluster *cluster) {
+    // Only momentary switches have a hold state
+    for (unsigned i = 0; i < MAX_GESTURE_PRESSES; i++) {
+        if (gesture_hold[i] == cluster->multistate_state) {
+            report_gesture(cluster, gesture_still_held[i]);
+            return;
+        }
+    }
 }
 
 void synchronize_multistate_state(zigbee_switch_cluster *cluster) {

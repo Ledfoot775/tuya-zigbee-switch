@@ -22,6 +22,12 @@ static void btn_schedule_held_check(button_t *button);
 #define BUTTON_HELD_POLL_IDLE_MS     5000
 #define BUTTON_HELD_IDLE_AFTER_MS    10000
 
+// After a long press, every 2nd slow check (500 ms) also tells the owner that
+// the button is still held, 10 times (5 s) at most. A receiver can then tell a
+// lost release from a button that is still held.
+#define BUTTON_STILL_HELD_CHECKS     2
+#define BUTTON_STILL_HELD_REPORTS    10
+
 void btn_init(button_t *button) {
     // During device startup, button may be already pressed, but this should not
     // be detected as user press. So, to avoid such situation, special init is
@@ -78,6 +84,17 @@ static void btn_schedule_held_check(button_t *button) {
     hal_tasks_schedule(&button->update_task, delay);
 }
 
+static void btn_report_still_held(button_t *button) {
+    if (button->still_held_checks_left == 0) {
+        return;
+    }
+    button->still_held_checks_left--;
+    if (button->still_held_checks_left % BUTTON_STILL_HELD_CHECKS == 0 &&
+        button->on_still_held != NULL) {
+        button->on_still_held(button->callback_param);
+    }
+}
+
 // The clock can start again from zero while a button is held (every 268 s on
 // Telink). Measured across that, a tap looks like a very long press, so time it
 // from the restart instead.
@@ -112,8 +129,12 @@ void _btn_update_callback(void *arg) {
         return;
     }
 
-    btn_update_debounced(button, state == button->pressed_when_high,
-                         button->debounce_last_change);
+    uint8_t is_pressed = state == button->pressed_when_high;
+
+    if (is_pressed && button->long_pressed) {
+        btn_report_still_held(button);
+    }
+    btn_update_debounced(button, is_pressed, button->debounce_last_change);
     if (button->pressed) {
         btn_schedule_held_check(button);
     }
@@ -151,7 +172,9 @@ void btn_update_debounced(button_t *button, uint8_t is_pressed,
     uint32_t now = hal_millis();
     if (is_pressed && !button->long_pressed &&
         (button->long_press_duration_ms <= (now - button->pressed_at_ms))) {
-        button->long_pressed = true;
+        button->long_pressed           = true;
+        button->still_held_checks_left =
+            BUTTON_STILL_HELD_CHECKS * BUTTON_STILL_HELD_REPORTS;
         printf("Long press detected\r\n");
         if (button->on_long_press != NULL) {
             button->on_long_press(button->callback_param);

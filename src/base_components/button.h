@@ -24,9 +24,11 @@ typedef struct {
     uint16_t                         debounce_delay_ms;
     hal_task_t                       update_task;
     uint8_t                          debounce_last_state;
+    uint8_t                          still_held_checks_left;
     uint32_t                         debounce_last_change;
     ev_button_callback_t             on_press;
     ev_button_callback_t             on_long_press;
+    ev_button_callback_t             on_still_held;
     ev_button_callback_t             on_release;
     ev_button_multi_press_callback_t on_multi_press;
     void *                           callback_param;

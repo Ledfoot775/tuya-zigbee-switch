@@ -21,7 +21,7 @@ Use multi-click events as automation triggers rather than the switch's current p
 | 2 | `switch_double` | `switch_double_hold` | `switch_double_release` |
 | 3 | `switch_triple` | `switch_triple_hold` | `switch_triple_release` |
 
-If you hold the last press, you get the hold and release events instead of the short-click event. The hold threshold uses the existing long-press setting. A latching switch reports position changes instead of multi-click events (`switch_position_on` and `switch_position_off` in Zigbee2MQTT).
+If you hold the last press, you get the hold and release events instead of the short-click event. While the button stays held, the switch also sends `switch_single_still_held` (or `switch_double_still_held`, `switch_triple_still_held`) every 500 ms, for 5 seconds at most. An automation that dims a light can use it to stop when these events end without a release, in case the release was lost. The hold threshold uses the existing long-press setting. A latching switch reports position changes instead of multi-click events (`switch_position_on` and `switch_position_off` in Zigbee2MQTT).
 
 In Zigbee2MQTT, the diagnostic field `switch_press_action_switch` shows the current switch state: `released`, `press`, `long_press`, `position_on`, or `position_off`. It also shows `double_hold` or `triple_hold` while the second or third press is held past the long-press threshold.
 
