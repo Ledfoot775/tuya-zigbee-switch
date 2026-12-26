@@ -1,5 +1,6 @@
 #include "hal/tasks.h"
 #include "hal/timer.h"
+#include "stub/hal/stub.h"
 #include "stub/machine_io.h"
 #include <pthread.h>
 #include <stdio.h>
@@ -11,7 +12,7 @@
 
 typedef struct {
     hal_task_t *task;
-    uint32_t    scheduled_time;
+    uint64_t    scheduled_time;
     int         active;
 } stub_task_entry_t;
 
@@ -23,7 +24,7 @@ void stub_tasks_reject_optional(bool reject) {
 }
 
 void stub_tasks_poll(void) {
-    uint32_t current_time   = hal_millis();
+    uint64_t current_time   = stub_millis_total();
     int      tasks_executed = 0;
 
     // Check all tasks for execution, keep looping until no tasks are executed in
@@ -82,11 +83,12 @@ void hal_tasks_schedule(hal_task_t *task, uint32_t delay_ms) {
     }
 
     tasks[slot].task           = task;
-    tasks[slot].scheduled_time = hal_millis() + delay_ms;
+    tasks[slot].scheduled_time = stub_millis_total() + delay_ms;
     tasks[slot].active         = 1;
 
-    io_log("TASKS", "Scheduled task %p in slot %d, delay=%u ms, execute_at=%u",
-           (void *)task, slot, delay_ms, tasks[slot].scheduled_time);
+    io_log("TASKS", "Scheduled task %p in slot %d, delay=%u ms, execute_at=%llu",
+           (void *)task, slot, delay_ms,
+           (unsigned long long)tasks[slot].scheduled_time);
 }
 
 void hal_tasks_unschedule(hal_task_t *task) {

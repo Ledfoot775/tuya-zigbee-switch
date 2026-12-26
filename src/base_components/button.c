@@ -78,9 +78,25 @@ static void btn_schedule_held_check(button_t *button) {
     hal_tasks_schedule(&button->update_task, delay);
 }
 
+// The clock can start again from zero while a button is held (every 268 s on
+// Telink). Measured across that, a tap looks like a very long press, so time it
+// from the restart instead.
+static void btn_handle_clock_restart(button_t *button) {
+    uint32_t now = hal_millis();
+
+    if (now < button->debounce_last_change) {
+        button->debounce_last_change = now;
+    }
+    if (now < button->pressed_at_ms) {
+        button->pressed_at_ms = now;
+    }
+}
+
 void _btn_update_callback(void *arg) {
     button_t *button = (button_t *)arg;
     uint8_t   state  = hal_gpio_read(button->pin);
+
+    btn_handle_clock_restart(button);
 
     if (state != button->debounce_last_state) {
         // The pin changed without a GPIO callback, i.e. an edge interrupt was

@@ -12,7 +12,10 @@ from tests.conftest import Device
 from tests.test_switch_gestures import collect_reports
 from tests.zcl_consts import (
     ZCL_ATTR_ONOFF_CONFIGURATION_SWITCH_MAX_PRESS_COUNT as MAX_COUNT,
+    ZCL_ATTR_ONOFF_CONFIGURATION_SWITCH_MODE as MODE,
     ZCL_CLUSTER_ON_OFF_SWITCH_CONFIG as SWITCH_CFG,
+    ZCL_ONOFF_CONFIGURATION_SWITCH_TYPE_MOMENTARY as MOMENTARY,
+    ZCL_ONOFF_CONFIGURATION_SWITCH_TYPE_MOMENTARY_NC as MOMENTARY_NC,
 )
 
 BOARDS = [
@@ -222,3 +225,50 @@ def test_button_held_for_long_is_checked_rarely(remote: Remote):
     remote.wait(100)
     remote.wait(20)
     assert remote.reports == [(button.endpoint, HOLD), (button.endpoint, HOLD_RELEASE)]
+
+
+@pytest.mark.parametrize("board", BOARDS)
+@pytest.mark.parametrize("modes", [[MOMENTARY], [MOMENTARY_NC, MOMENTARY]])
+def test_setting_the_switch_mode_keeps_the_wiring(remote: Remote, modes: list[int]):
+    for button in remote.buttons:
+        for mode in modes:
+            remote.device.write_zigbee_attr(button.endpoint, SWITCH_CFG, MODE, mode)
+        remote.tap(button, 100)
+        remote.wait(2000)
+    assert remote.reports == [(button.endpoint, SINGLE) for button in remote.buttons]
+
+
+@pytest.mark.parametrize("board", BOARDS)
+def test_normally_closed_mode_is_the_opposite_of_the_wiring(remote: Remote):
+    button = remote.buttons[0]
+    remote.device.write_zigbee_attr(button.endpoint, SWITCH_CFG, MODE, MOMENTARY_NC)
+    remote.press(button)  # The contact closes, which is the rest position
+    remote.wait(2000)
+    assert remote.reports == []
+    remote.release(button)
+    remote.wait(100)
+    remote.press(button)
+    remote.wait(100)
+    assert remote.reports == [(button.endpoint, SINGLE)]
+
+
+@pytest.mark.parametrize("board", BOARDS)
+@pytest.mark.parametrize(
+    "extra_ms, expected", [(0, [SINGLE]), (1000, [HOLD, HOLD_RELEASE])]
+)
+def test_press_while_the_clock_restarts(
+    monkeypatch: pytest.MonkeyPatch, board: str, extra_ms: int, expected: list[int]
+):
+    monkeypatch.setenv("STUB_CLOCK_WRAP_MS", "268435")
+    config = config_of(board)
+    with StubProc(cmd=["./build/stub/stub_end_device"], device_config=config) as proc:
+        remote = Remote(proc, buttons_of(config))
+        button = remote.buttons[0]
+        remote.wait(268_435 - 200)
+        remote.press(button)
+        remote.wait(20)
+        remote.wait(300)  # The clock restarts in here
+        remote.wait(extra_ms)
+        remote.release(button)
+        remote.wait(50)
+        assert remote.reports == [(button.endpoint, code) for code in expected]

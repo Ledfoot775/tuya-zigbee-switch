@@ -49,5 +49,6 @@ void stub_millis_init();
 void stub_millis_freeze();
 void stub_millis_unfreeze();
 void stub_millis_step(uint64_t step);
+uint64_t stub_millis_total();
 
 #endif // _HAL_STUB_H_
