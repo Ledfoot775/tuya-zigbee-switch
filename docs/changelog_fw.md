@@ -8,6 +8,23 @@ Please describe what you are working on, under ## Upcoming
 
 ------------------------------------------------------->
 
+## Upcoming
+
+### Features
+
+- Add opt-in single-, double-, and triple-click detection for momentary switches,
+  with per-switch timing settings and Zigbee2MQTT action events.
+- Battery devices use a 10 ms debounce unless `D<N>` is set, so quick taps are no longer lost.
+- Telink builds for battery devices fail if the variables do not fit in the RAM kept during deep sleep.
+
+### Bugs
+
+- **Fixed**
+  - Spurious `long_press` on a short press (followed by a late `released`, and a `press` missing on
+    the next click): a release edge missed by the GPIO interrupt (possible while the contact bounces)
+    left the button "pressed" until the next edge. The button now re-reads its pin while held, and the
+    Telink interrupt code re-arms the edge if the pin changed while the interrupt was being enabled.
+
 ## 1.1.3
 
 ### Features

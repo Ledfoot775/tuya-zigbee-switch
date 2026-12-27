@@ -8,10 +8,12 @@
 // GPIO stub functions
 void stub_gpio_enable_debug(int enable);
 void stub_gpio_simulate_input(hal_gpio_pin_t gpio_pin, uint8_t value);
+void stub_gpio_simulate_input_silent(hal_gpio_pin_t gpio_pin, uint8_t value);
 uint8_t stub_gpio_get_output(hal_gpio_pin_t gpio_pin);
 
 // Tasks stub functions
 void stub_tasks_poll(void);
+void stub_tasks_reject_optional(bool reject);
 
 // NVM stub functions
 void stub_nvm_enable_debug(int enable);
@@ -47,5 +49,6 @@ void stub_millis_init();
 void stub_millis_freeze();
 void stub_millis_unfreeze();
 void stub_millis_step(uint64_t step);
+uint64_t stub_millis_total();
 
 #endif // _HAL_STUB_H_

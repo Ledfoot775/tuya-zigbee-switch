@@ -24,6 +24,10 @@
 #define NON_BATTERY_SHORT_POLL_INTERVAL    1          // 250ms
 #define NON_BATTERY_FAST_POLL_TIMEOUT      (10 * 4)   // 10 seconds
 
+// How long to stay in fast poll after joining a network, so the coordinator
+// can finish the interview and the configuration.
+#define JOIN_FAST_POLL_TIMEOUT    (60 * 4)            // 1 minute
+
 #define QS_TO_MS(qs)    ((uint32_t)(qs) * 250)
 
 static const uint16_t poll_ctrl_cluster_revision = 0x01;
@@ -79,14 +83,44 @@ static void enter_fast_poll(zigbee_poll_control_cluster *cluster,
     if (timeout_qs == 0) {
         timeout_qs = cluster->fast_poll_timeout;
     }
-    cluster->in_fast_poll     = true;
-    cluster->fast_poll_end_ms = hal_millis() + QS_TO_MS(timeout_qs);
+    uint32_t timeout_ms = QS_TO_MS(timeout_qs);
+    // Traffic right after joining must not cut the join window short
+    if (cluster->in_fast_poll && cluster->in_join_window &&
+        timeout_ms <= cluster->fast_poll_left_ms) {
+        return;
+    }
+    cluster->in_fast_poll         = true;
+    cluster->fast_poll_left_ms    = timeout_ms;
+    cluster->fast_poll_updated_ms = hal_millis();
     hal_zigbee_set_poll_rate_ms(QS_TO_MS(cluster->short_poll_interval));
 }
 
 static void exit_fast_poll(zigbee_poll_control_cluster *cluster) {
-    cluster->in_fast_poll = false;
+    cluster->in_fast_poll   = false;
+    cluster->in_join_window = false;
     hal_zigbee_set_poll_rate_ms(QS_TO_MS(cluster->long_poll_interval));
+}
+
+// Counts the remaining time down instead of comparing with an end time: the
+// clock of some chips restarts from zero every few minutes, and an end time
+// past that point would never come.
+static bool fast_poll_expired(zigbee_poll_control_cluster *cluster) {
+    uint32_t now     = hal_millis();
+    uint32_t elapsed = now >= cluster->fast_poll_updated_ms
+                           ? now - cluster->fast_poll_updated_ms
+                           : now;
+
+    cluster->fast_poll_updated_ms = now;
+    if (elapsed >= cluster->fast_poll_left_ms) {
+        cluster->fast_poll_left_ms = 0;
+        return true;
+    }
+    cluster->fast_poll_left_ms -= elapsed;
+    return false;
+}
+
+static bool is_joined(void) {
+    return hal_zigbee_get_network_status() == HAL_ZIGBEE_NETWORK_JOINED;
 }
 
 // ZCL activity callback
@@ -260,6 +294,8 @@ void poll_control_cluster_add_to_endpoint(zigbee_poll_control_cluster *cluster,
     poll_ctrl_instance        = cluster;
     cluster->endpoint         = endpoint->endpoint;
     cluster->in_fast_poll     = false;
+    cluster->in_join_window   = false;
+    cluster->was_joined       = is_joined();
     cluster->cluster_revision = 1;
 
     // Set defaults based on device type
@@ -324,8 +360,15 @@ void poll_control_cluster_update(void) {
         return;
 
     zigbee_poll_control_cluster *cluster = poll_ctrl_instance;
-    if (cluster->in_fast_poll &&
-        (int32_t)(hal_millis() - cluster->fast_poll_end_ms) >= 0) {
+    bool joined = is_joined();
+    if (joined && !cluster->was_joined) {
+        printf("Poll control: joined, staying in fast poll\r\n");
+        cluster->in_join_window = true;
+        enter_fast_poll(cluster, JOIN_FAST_POLL_TIMEOUT);
+    }
+    cluster->was_joined = joined;
+
+    if (cluster->in_fast_poll && fast_poll_expired(cluster)) {
         printf("Poll control: fast poll timeout, switching to long poll\r\n");
         exit_fast_poll(cluster);
     }

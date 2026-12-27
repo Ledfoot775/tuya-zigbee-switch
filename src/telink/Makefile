@@ -1,3 +1,4 @@
+
 # Project configuration
 
 PROJECT_ROOT := ../..
@@ -215,6 +216,11 @@ $(BIN_FILE): $(ELF_FILE)
 	@mkdir -p $(dir $@)
 	@$(OBJCOPY) -O binary $< $@
 	@$(SIZE) $<
+ifeq ($(DEVICE_TYPE), end_device)
+ifneq ($(findstring ;BT,$(CONFIG_STR)),)
+	@python3 $(PROJECT_ROOT)/helper_scripts/check_retention_ram.py $@ || { rm -f $@; exit 1; }
+endif
+endif
 
 # Compile Telink-specific C files
 $(BUILD_DIR)/telink/%.o: %.c

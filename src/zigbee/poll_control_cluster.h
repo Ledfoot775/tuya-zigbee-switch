@@ -19,7 +19,10 @@ typedef struct {
     // Runtime state
     uint8_t              endpoint;
     bool                 in_fast_poll;
-    uint32_t             fast_poll_end_ms;
+    bool                 in_join_window; // Joined recently, see JOIN_FAST_POLL_TIMEOUT
+    bool                 was_joined;
+    uint32_t             fast_poll_left_ms;
+    uint32_t             fast_poll_updated_ms;
 
     // Tasks
     hal_task_t           check_in_task;
