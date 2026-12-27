@@ -29,6 +29,7 @@ const switchActionSuffix = {
     5: "single", 6: "single_release",
     7: "double", 8: "double_hold", 9: "double_release",
     10: "triple", 11: "triple_hold", 12: "triple_release",
+    13: "single_still_held", 14: "double_still_held", 15: "triple_still_held",
 };
 
 const romasku = {

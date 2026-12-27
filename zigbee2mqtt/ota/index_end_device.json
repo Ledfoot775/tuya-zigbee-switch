@@ -1,12 +1,12 @@
 [
   {
-    "fileName": "tlc_switch-1.1.3-950a228d.zigbee",
-    "fileVersion": 285421594,
-    "fileSize": 153650,
-    "url": "https://github.com/Ledfoot775/tuya-zigbee-switch/raw/6dff066c1525c2d4f955235582ba574a7d1b5363/bin/end_device/BOARD__MHCOZY_TS0004_1_END_DEVICE/tlc_switch-1.1.3-950a228d.zigbee",
+    "fileName": "tlc_switch-1.1.3-5832c27c.zigbee",
+    "fileVersion": 285421598,
+    "fileSize": 153762,
+    "url": "https://github.com/Ledfoot775/tuya-zigbee-switch/raw/refs/heads/moes-battery-remotes/bin/end_device/BOARD__MHCOZY_TS0004_1_END_DEVICE/tlc_switch-1.1.3-5832c27c.zigbee",
     "imageType": 45631,
     "manufacturerCode": 4417,
-    "sha512": "ee6bcf315f0f0bbc474f53cf8dbcfde561e0837d5752fe4718bb57051742747bcc15fc776440985281215f8ae621b1fcadef16f6f779dd4437ea41d19a2e59c6",
+    "sha512": "8f535d08679e92dff93b07474186ddb04b4cd2edfb40f06a88ea24121123b7e1689cd94a7651981f265f575c84bcbc0718abe74e7b215f49725d6db26908a49a",
     "otaHeaderString": "Telink OTA Image\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
     "manufacturerName": [
       "_TZ3210_imaccztn",
@@ -14,13 +14,13 @@
     ]
   },
   {
-    "fileName": "tlc_switch-1.1.3-950a228d-from_tuya.zigbee",
+    "fileName": "tlc_switch-1.1.3-5832c27c-from_tuya.zigbee",
     "fileVersion": 4294967295,
-    "fileSize": 153650,
-    "url": "https://github.com/Ledfoot775/tuya-zigbee-switch/raw/6dff066c1525c2d4f955235582ba574a7d1b5363/bin/end_device/BOARD__MHCOZY_TS0004_1_END_DEVICE/tlc_switch-1.1.3-950a228d-from_tuya.zigbee",
+    "fileSize": 153762,
+    "url": "https://github.com/Ledfoot775/tuya-zigbee-switch/raw/refs/heads/moes-battery-remotes/bin/end_device/BOARD__MHCOZY_TS0004_1_END_DEVICE/tlc_switch-1.1.3-5832c27c-from_tuya.zigbee",
     "imageType": 2050,
     "manufacturerCode": 4417,
-    "sha512": "1628a7ceea30daeb7a3ad2a9bb1505ef34493f382a807f81fefbc21b4ff9247a0d348cba3ff94e73f37df4e237329f44192b0a85228f9957ec1557ecf020bafd",
+    "sha512": "d2cc037332b116c795d18324c777a44bd9274b59872481d135cab8521c87bd7bdbfd89da09e00701b669e5b88cd9ccf20bd9448c787b40028ec960c3e8cd9015",
     "otaHeaderString": "Telink OTA Image\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
     "manufacturerName": [
       "_TZ3210_imaccztn",
@@ -28,13 +28,13 @@
     ]
   },
   {
-    "fileName": "tlc_switch-1.1.3-950a228d.zigbee",
-    "fileVersion": 285421594,
-    "fileSize": 153650,
-    "url": "https://github.com/Ledfoot775/tuya-zigbee-switch/raw/6dff066c1525c2d4f955235582ba574a7d1b5363/bin/end_device/BOARD__MHCOZY_TS0004_2_END_DEVICE/tlc_switch-1.1.3-950a228d.zigbee",
+    "fileName": "tlc_switch-1.1.3-5832c27c.zigbee",
+    "fileVersion": 285421598,
+    "fileSize": 153762,
+    "url": "https://github.com/Ledfoot775/tuya-zigbee-switch/raw/refs/heads/moes-battery-remotes/bin/end_device/BOARD__MHCOZY_TS0004_2_END_DEVICE/tlc_switch-1.1.3-5832c27c.zigbee",
     "imageType": 45594,
     "manufacturerCode": 4417,
-    "sha512": "7aad712faa6116d1a6852b99e6ce229cb617563ee2b581c910da7a817e88a6a9d5e9c49325da33fb8bee352364bfc8967c15544b3983c605c9fa497e2f49a5de",
+    "sha512": "7e5b21f269c8533053b6522901bce861be88745c03fe76758e5790c0d4730103153a32e83ef8310e4ced4dddab11e37b22e5d56659d81648c391c7e2717accb4",
     "otaHeaderString": "Telink OTA Image\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
     "manufacturerName": [
       "_TZ3000_u3oupgdy",
@@ -42,13 +42,13 @@
     ]
   },
   {
-    "fileName": "tlc_switch-1.1.3-950a228d-from_tuya.zigbee",
+    "fileName": "tlc_switch-1.1.3-5832c27c-from_tuya.zigbee",
     "fileVersion": 4294967295,
-    "fileSize": 153650,
-    "url": "https://github.com/Ledfoot775/tuya-zigbee-switch/raw/6dff066c1525c2d4f955235582ba574a7d1b5363/bin/end_device/BOARD__MHCOZY_TS0004_2_END_DEVICE/tlc_switch-1.1.3-950a228d-from_tuya.zigbee",
+    "fileSize": 153762,
+    "url": "https://github.com/Ledfoot775/tuya-zigbee-switch/raw/refs/heads/moes-battery-remotes/bin/end_device/BOARD__MHCOZY_TS0004_2_END_DEVICE/tlc_switch-1.1.3-5832c27c-from_tuya.zigbee",
     "imageType": 54179,
     "manufacturerCode": 4417,
-    "sha512": "2437d0e107bbe54c792a8838e22e8e0c32f0d5388694cb7776003fdf98a5a326707b9acdcbeebb04293b4450f9701a71cc278f8f4f9d813b1df8004ecbc1a5c1",
+    "sha512": "760463ed41178eee8c5d957c2196a19566144b16b9e6ecdd51d77093417f53dcaf622fae66fe2f951fee35f3f66188ca509bbadebadf63da6d3e30dfded39700",
     "otaHeaderString": "Telink OTA Image\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
     "manufacturerName": [
       "_TZ3000_u3oupgdy",
@@ -56,13 +56,13 @@
     ]
   },
   {
-    "fileName": "tlc_switch-1.1.3-950a228d.zigbee",
-    "fileVersion": 285421594,
-    "fileSize": 153618,
-    "url": "https://github.com/Ledfoot775/tuya-zigbee-switch/raw/6dff066c1525c2d4f955235582ba574a7d1b5363/bin/end_device/MODULE_AUBESS_TS0001_END_DEVICE/tlc_switch-1.1.3-950a228d.zigbee",
+    "fileName": "tlc_switch-1.1.3-5832c27c.zigbee",
+    "fileVersion": 285421598,
+    "fileSize": 153746,
+    "url": "https://github.com/Ledfoot775/tuya-zigbee-switch/raw/refs/heads/moes-battery-remotes/bin/end_device/MODULE_AUBESS_TS0001_END_DEVICE/tlc_switch-1.1.3-5832c27c.zigbee",
     "imageType": 43531,
     "manufacturerCode": 4417,
-    "sha512": "61ef94e768ea32fedb7ed84772dde8a7df74e1dab813f12a545af55f87a21cf8392efd4087b2b7b45c4fb709e4206426b32046ad4b8dfdb6c0f09e8b71a87f81",
+    "sha512": "79eca718909fa9e65ba71e8a2b20eb5000b158b5e8e2900e32eb8509a797490fe06155a300389462e7887f923068cb0f52516db5eaa333fab26d12712f43b1cb",
     "otaHeaderString": "Telink OTA Image\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
     "manufacturerName": [
       "_TZ3000_46t1rvdu",
@@ -71,13 +71,13 @@
     ]
   },
   {
-    "fileName": "tlc_switch-1.1.3-950a228d-from_tuya.zigbee",
+    "fileName": "tlc_switch-1.1.3-5832c27c-from_tuya.zigbee",
     "fileVersion": 4294967295,
-    "fileSize": 153618,
-    "url": "https://github.com/Ledfoot775/tuya-zigbee-switch/raw/6dff066c1525c2d4f955235582ba574a7d1b5363/bin/end_device/MODULE_AUBESS_TS0001_END_DEVICE/tlc_switch-1.1.3-950a228d-from_tuya.zigbee",
+    "fileSize": 153746,
+    "url": "https://github.com/Ledfoot775/tuya-zigbee-switch/raw/refs/heads/moes-battery-remotes/bin/end_device/MODULE_AUBESS_TS0001_END_DEVICE/tlc_switch-1.1.3-5832c27c-from_tuya.zigbee",
     "imageType": 54179,
     "manufacturerCode": 4417,
-    "sha512": "53e27c62f9b5b689680a716fcddf9e82fd5a8deebff3e99cd452abd52671a45f3ce65051ca347c0bfdf525d247367499ef0896007cbb234489e4fb6a4bc85308",
+    "sha512": "eebc3e5324ab26cae4bd27347fb7b0f838399c0f6bb30f8005de63607d3cf5a245be779887cabf224e1dc462ed5b9a91314bd1cfb4e9a05058dbb34ba8da0341",
     "otaHeaderString": "Telink OTA Image\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
     "manufacturerName": [
       "_TZ3000_46t1rvdu",
@@ -86,13 +86,13 @@
     ]
   },
   {
-    "fileName": "tlc_switch-1.1.3-950a228d.zigbee",
-    "fileVersion": 285421594,
-    "fileSize": 153634,
-    "url": "https://github.com/Ledfoot775/tuya-zigbee-switch/raw/6dff066c1525c2d4f955235582ba574a7d1b5363/bin/end_device/MODULE_AUBESS_TS0003_END_DEVICE/tlc_switch-1.1.3-950a228d.zigbee",
+    "fileName": "tlc_switch-1.1.3-5832c27c.zigbee",
+    "fileVersion": 285421598,
+    "fileSize": 153762,
+    "url": "https://github.com/Ledfoot775/tuya-zigbee-switch/raw/refs/heads/moes-battery-remotes/bin/end_device/MODULE_AUBESS_TS0003_END_DEVICE/tlc_switch-1.1.3-5832c27c.zigbee",
     "imageType": 43561,
     "manufacturerCode": 4417,
-    "sha512": "94c773eaa035f3724eeca8d456ba3c50d65637139a1dad739f3009a8b67de32e295b71cc62df1a8755c88950a1d422e34b7bf2290e133882b08a1122e7369220",
+    "sha512": "ed8cf7367fffd01f4a59715eeaa365f7528b74c4f2f15de50697c5bc8fce0f125d6a6b23198806e27ec29d5cd2e51ce77b92d00d5bd7e7365d601f132122280e",
     "otaHeaderString": "Telink OTA Image\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
     "manufacturerName": [
       "_TZ3000_lvhy15ix",
@@ -100,13 +100,13 @@
     ]
   },
   {
-    "fileName": "tlc_switch-1.1.3-950a228d-from_tuya.zigbee",
+    "fileName": "tlc_switch-1.1.3-5832c27c-from_tuya.zigbee",
     "fileVersion": 4294967295,
-    "fileSize": 153634,
-    "url": "https://github.com/Ledfoot775/tuya-zigbee-switch/raw/6dff066c1525c2d4f955235582ba574a7d1b5363/bin/end_device/MODULE_AUBESS_TS0003_END_DEVICE/tlc_switch-1.1.3-950a228d-from_tuya.zigbee",
+    "fileSize": 153762,
+    "url": "https://github.com/Ledfoot775/tuya-zigbee-switch/raw/refs/heads/moes-battery-remotes/bin/end_device/MODULE_AUBESS_TS0003_END_DEVICE/tlc_switch-1.1.3-5832c27c-from_tuya.zigbee",
     "imageType": 54179,
     "manufacturerCode": 4417,
-    "sha512": "ec18a2cb358aa76ad45ee82ae022fdf37d81fce37edfb34a1394a106c49b5b024f1748aeb68d8cddcbff90f4b5eb93e7ef0d866bb1803a3d74fecaa21892f8e4",
+    "sha512": "e30d7a7b9062917c8a57d4a1618f5947c6611ecba5b462b5cd961dc0e6bccf95e40a93f8571562f49c5426fd74d9448222a3e1dffc4af35684060d571551d93a",
     "otaHeaderString": "Telink OTA Image\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
     "manufacturerName": [
       "_TZ3000_lvhy15ix",
@@ -114,13 +114,13 @@
     ]
   },
   {
-    "fileName": "tlc_switch-1.1.3-950a228d.zigbee",
-    "fileVersion": 285421594,
-    "fileSize": 153618,
-    "url": "https://github.com/Ledfoot775/tuya-zigbee-switch/raw/6dff066c1525c2d4f955235582ba574a7d1b5363/bin/end_device/MODULE_AVATTO_A_TS0001_END_DEVICE/tlc_switch-1.1.3-950a228d.zigbee",
+    "fileName": "tlc_switch-1.1.3-5832c27c.zigbee",
+    "fileVersion": 285421598,
+    "fileSize": 153746,
+    "url": "https://github.com/Ledfoot775/tuya-zigbee-switch/raw/refs/heads/moes-battery-remotes/bin/end_device/MODULE_AVATTO_A_TS0001_END_DEVICE/tlc_switch-1.1.3-5832c27c.zigbee",
     "imageType": 43527,
     "manufacturerCode": 4417,
-    "sha512": "21120bb137ecd090bb4e32d3cd775265c3911831872beeaec97c4a8a587b63dc9ce85a8ab86fe62079c2d04df95b836266d39b4faea7e664f38bb23ebd2161b8",
+    "sha512": "e6cc1d81fe0a7f8917a9dc7d4c76507f95178483079085a8bb680728cc796853addd271d98acf963d73cab587e8b180a0cda2368ebaf07768d21c6d23d51c839",
     "otaHeaderString": "Telink OTA Image\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
     "manufacturerName": [
       "_TZ3000_4rbqgcuv",
@@ -131,13 +131,13 @@
     ]
   },
   {
-    "fileName": "tlc_switch-1.1.3-950a228d-from_tuya.zigbee",
+    "fileName": "tlc_switch-1.1.3-5832c27c-from_tuya.zigbee",
     "fileVersion": 4294967295,
-    "fileSize": 153618,
-    "url": "https://github.com/Ledfoot775/tuya-zigbee-switch/raw/6dff066c1525c2d4f955235582ba574a7d1b5363/bin/end_device/MODULE_AVATTO_A_TS0001_END_DEVICE/tlc_switch-1.1.3-950a228d-from_tuya.zigbee",
+    "fileSize": 153746,
+    "url": "https://github.com/Ledfoot775/tuya-zigbee-switch/raw/refs/heads/moes-battery-remotes/bin/end_device/MODULE_AVATTO_A_TS0001_END_DEVICE/tlc_switch-1.1.3-5832c27c-from_tuya.zigbee",
     "imageType": 54179,
     "manufacturerCode": 4417,
-    "sha512": "782a1a68f7076b7cb13c01fe0f742fce4cacaa5e8c3cc29e974ae705d2b0b1d7c1da91a0a66f3fb66499786bf537d34f85bbe06d3274399196212445bcc2d376",
+    "sha512": "f17befcd785eb9d93b2000d0f1b24dc418eb08969fff16c683476f2e7ef26159cdafa046fa3f622b0546e20d4b2dfd902bfba0c50b59f5f6964eed0f8fbaac37",
     "otaHeaderString": "Telink OTA Image\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
     "manufacturerName": [
       "_TZ3000_4rbqgcuv",
@@ -148,13 +148,13 @@
     ]
   },
   {
-    "fileName": "tlc_switch-1.1.3-950a228d.zigbee",
-    "fileVersion": 285421594,
-    "fileSize": 153634,
-    "url": "https://github.com/Ledfoot775/tuya-zigbee-switch/raw/6dff066c1525c2d4f955235582ba574a7d1b5363/bin/end_device/MODULE_AVATTO_A_TS0002_END_DEVICE/tlc_switch-1.1.3-950a228d.zigbee",
+    "fileName": "tlc_switch-1.1.3-5832c27c.zigbee",
+    "fileVersion": 285421598,
+    "fileSize": 153746,
+    "url": "https://github.com/Ledfoot775/tuya-zigbee-switch/raw/refs/heads/moes-battery-remotes/bin/end_device/MODULE_AVATTO_A_TS0002_END_DEVICE/tlc_switch-1.1.3-5832c27c.zigbee",
     "imageType": 43528,
     "manufacturerCode": 4417,
-    "sha512": "d586f244e184a1380d1aae6c201ed7a6bc6b46a2ac3d9e0498d86659ee7f12618336cbad88f982818fefe9ed6c679cd4da85e3c452fbcec83160d1713e579e80",
+    "sha512": "7672aa5c9e487506c179f8d7706dc1e1d95adb57650a0ca8ffb99e133607125f85028bfbd51f360d55cc64d86d09b670e1457f1015acc229150cb8df07d407df",
     "otaHeaderString": "Telink OTA Image\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
     "manufacturerName": [
       "_TZ3000_mtnpt6ws",
@@ -165,13 +165,13 @@
     ]
   },
   {
-    "fileName": "tlc_switch-1.1.3-950a228d-from_tuya.zigbee",
+    "fileName": "tlc_switch-1.1.3-5832c27c-from_tuya.zigbee",
     "fileVersion": 4294967295,
-    "fileSize": 153634,
-    "url": "https://github.com/Ledfoot775/tuya-zigbee-switch/raw/6dff066c1525c2d4f955235582ba574a7d1b5363/bin/end_device/MODULE_AVATTO_A_TS0002_END_DEVICE/tlc_switch-1.1.3-950a228d-from_tuya.zigbee",
+    "fileSize": 153746,
+    "url": "https://github.com/Ledfoot775/tuya-zigbee-switch/raw/refs/heads/moes-battery-remotes/bin/end_device/MODULE_AVATTO_A_TS0002_END_DEVICE/tlc_switch-1.1.3-5832c27c-from_tuya.zigbee",
     "imageType": 54179,
     "manufacturerCode": 4417,
-    "sha512": "bcbc2ec1b90e23e2dc6f85e4368232939c5fefb4722efc7c9d6ce7becca4cad942a6ba531a092993583c1557a7f911f9580bc3a3a079408084f625d7ca9b7ecf",
+    "sha512": "5750645c8a3ed33dcde53f75ddf0a542572cb151f5d63044f0ed9c17b2ff809362cfea67100a70bf276ab401bb4f44f2905872d781ae97cd13e9fdec000b2ed8",
     "otaHeaderString": "Telink OTA Image\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
     "manufacturerName": [
       "_TZ3000_mtnpt6ws",
@@ -182,13 +182,13 @@
     ]
   },
   {
-    "fileName": "tlc_switch-1.1.3-950a228d.zigbee",
-    "fileVersion": 285421594,
-    "fileSize": 153618,
-    "url": "https://github.com/Ledfoot775/tuya-zigbee-switch/raw/6dff066c1525c2d4f955235582ba574a7d1b5363/bin/end_device/MODULE_AVATTO_TS0011_END_DEVICE/tlc_switch-1.1.3-950a228d.zigbee",
+    "fileName": "tlc_switch-1.1.3-5832c27c.zigbee",
+    "fileVersion": 285421598,
+    "fileSize": 153746,
+    "url": "https://github.com/Ledfoot775/tuya-zigbee-switch/raw/refs/heads/moes-battery-remotes/bin/end_device/MODULE_AVATTO_TS0011_END_DEVICE/tlc_switch-1.1.3-5832c27c.zigbee",
     "imageType": 43537,
     "manufacturerCode": 4417,
-    "sha512": "24ab61989e3d3e229bdbdd2e87ef9d14b9c465ed3030bf951163fb3d089c5a97510156cc0e1886ef724e4f32b44629aae4d3fb4d14568f68a282fcc8802e871e",
+    "sha512": "ccdb25ff1eacdbc337d6cfa23fc02379dc623d38b57f4288707af7f9d4c80b1b6f7c91024f7f66efe4049ef410c6a17b9be6ce6bd4e3f4cc3ebe843dc916738c",
     "otaHeaderString": "Telink OTA Image\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
     "manufacturerName": [
       "_TZ3000_hbxsdd6k",
@@ -197,13 +197,13 @@
     ]
   },
   {
-    "fileName": "tlc_switch-1.1.3-950a228d-from_tuya.zigbee",
+    "fileName": "tlc_switch-1.1.3-5832c27c-from_tuya.zigbee",
     "fileVersion": 4294967295,
-    "fileSize": 153618,
-    "url": "https://github.com/Ledfoot775/tuya-zigbee-switch/raw/6dff066c1525c2d4f955235582ba574a7d1b5363/bin/end_device/MODULE_AVATTO_TS0011_END_DEVICE/tlc_switch-1.1.3-950a228d-from_tuya.zigbee",
+    "fileSize": 153746,
+    "url": "https://github.com/Ledfoot775/tuya-zigbee-switch/raw/refs/heads/moes-battery-remotes/bin/end_device/MODULE_AVATTO_TS0011_END_DEVICE/tlc_switch-1.1.3-5832c27c-from_tuya.zigbee",
     "imageType": 54179,
     "manufacturerCode": 4417,
-    "sha512": "8781ea4ea1fe22261f93c2ce1a783ebb9aa330ac0fd28e800d187cca20e786c393bfdf2071e0a326081b7bf9c91325e084d7a2ce77992d498f908cbf1d14058c",
+    "sha512": "ba3deefa5f44d054e6ab0a7abe6f06bd57f945dbaf687b38b1e18a64ef9b9d1787a371c102059c130e0d05a8c54ca2e8fe861c4895acf06c301cd5cd415bb6e2",
     "otaHeaderString": "Telink OTA Image\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
     "manufacturerName": [
       "_TZ3000_hbxsdd6k",
@@ -212,13 +212,13 @@
     ]
   },
   {
-    "fileName": "tlc_switch-1.1.3-950a228d.zigbee",
-    "fileVersion": 285421594,
-    "fileSize": 153634,
-    "url": "https://github.com/Ledfoot775/tuya-zigbee-switch/raw/6dff066c1525c2d4f955235582ba574a7d1b5363/bin/end_device/MODULE_AVATTO_TS0012_END_DEVICE/tlc_switch-1.1.3-950a228d.zigbee",
+    "fileName": "tlc_switch-1.1.3-5832c27c.zigbee",
+    "fileVersion": 285421598,
+    "fileSize": 153746,
+    "url": "https://github.com/Ledfoot775/tuya-zigbee-switch/raw/refs/heads/moes-battery-remotes/bin/end_device/MODULE_AVATTO_TS0012_END_DEVICE/tlc_switch-1.1.3-5832c27c.zigbee",
     "imageType": 43530,
     "manufacturerCode": 4417,
-    "sha512": "7f67e2be30b283546ce1a07d759d115fa01f1e5d3991ae6fdeca8825a56bac1f319ee0e246e03a2937f12d57532e0be86cd718ca04055a8de0e2e55120421375",
+    "sha512": "3c57032c8339c37ba0c73720bdcfb814546e8d5e6077a401804a9351e65cba5b8096f41e01b430886c68e8cc483f10f59db00d57325220166fe3bf0449a190ee",
     "otaHeaderString": "Telink OTA Image\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
     "manufacturerName": [
       "_TZ3000_ljhbw1c9",
@@ -227,13 +227,13 @@
     ]
   },
   {
-    "fileName": "tlc_switch-1.1.3-950a228d-from_tuya.zigbee",
+    "fileName": "tlc_switch-1.1.3-5832c27c-from_tuya.zigbee",
     "fileVersion": 4294967295,
-    "fileSize": 153634,
-    "url": "https://github.com/Ledfoot775/tuya-zigbee-switch/raw/6dff066c1525c2d4f955235582ba574a7d1b5363/bin/end_device/MODULE_AVATTO_TS0012_END_DEVICE/tlc_switch-1.1.3-950a228d-from_tuya.zigbee",
+    "fileSize": 153746,
+    "url": "https://github.com/Ledfoot775/tuya-zigbee-switch/raw/refs/heads/moes-battery-remotes/bin/end_device/MODULE_AVATTO_TS0012_END_DEVICE/tlc_switch-1.1.3-5832c27c-from_tuya.zigbee",
     "imageType": 54179,
     "manufacturerCode": 4417,
-    "sha512": "fc80a4da6f31d2bc0820460cb455a83a1b4286f44860e594b6c3ce959f1fa2addbf1cb2f96912e13f68e7b0d0e22b4c9a535d0b5b0c5397f68ed821478cd83c6",
+    "sha512": "6e2672bf5398f64c3635696f7b7ae648c773e55b85d05881d27d164d4d5bb6f52401e9834dcef5e4a74f0030b145414741d31f37463eca2a30aca3e7d7812f20",
     "otaHeaderString": "Telink OTA Image\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
     "manufacturerName": [
       "_TZ3000_ljhbw1c9",
@@ -242,13 +242,13 @@
     ]
   },
   {
-    "fileName": "tlc_switch-1.1.3-950a228d.zigbee",
-    "fileVersion": 285421594,
-    "fileSize": 153634,
-    "url": "https://github.com/Ledfoot775/tuya-zigbee-switch/raw/6dff066c1525c2d4f955235582ba574a7d1b5363/bin/end_device/MODULE_AVATTO_TS0012_1_END_DEVICE/tlc_switch-1.1.3-950a228d.zigbee",
+    "fileName": "tlc_switch-1.1.3-5832c27c.zigbee",
+    "fileVersion": 285421598,
+    "fileSize": 153746,
+    "url": "https://github.com/Ledfoot775/tuya-zigbee-switch/raw/refs/heads/moes-battery-remotes/bin/end_device/MODULE_AVATTO_TS0012_1_END_DEVICE/tlc_switch-1.1.3-5832c27c.zigbee",
     "imageType": 43613,
     "manufacturerCode": 4417,
-    "sha512": "3912ecdcf89492665107895b4dec041a8b3f3c8dd857ee4efd2eab15ba401c538378a0360f9dc679574113286508f9c6822992262854fae1879a051fd49141a2",
+    "sha512": "135a20d843df258606f050b1ad5ebf3ad87db5067fb402f38936bdfe4f6e4ace3daedaaad4eea1e9aa6586edcbc3729bd483094a341a4e8558bc58797d302e07",
     "otaHeaderString": "Telink OTA Image\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
     "manufacturerName": [
       "_TZ3000_kpatq5pq",
@@ -256,13 +256,13 @@
     ]
   },
   {
-    "fileName": "tlc_switch-1.1.3-950a228d-from_tuya.zigbee",
+    "fileName": "tlc_switch-1.1.3-5832c27c-from_tuya.zigbee",
     "fileVersion": 4294967295,
-    "fileSize": 153634,
-    "url": "https://github.com/Ledfoot775/tuya-zigbee-switch/raw/6dff066c1525c2d4f955235582ba574a7d1b5363/bin/end_device/MODULE_AVATTO_TS0012_1_END_DEVICE/tlc_switch-1.1.3-950a228d-from_tuya.zigbee",
+    "fileSize": 153746,
+    "url": "https://github.com/Ledfoot775/tuya-zigbee-switch/raw/refs/heads/moes-battery-remotes/bin/end_device/MODULE_AVATTO_TS0012_1_END_DEVICE/tlc_switch-1.1.3-5832c27c-from_tuya.zigbee",
     "imageType": 54179,
     "manufacturerCode": 4417,
-    "sha512": "f7d1329a802b49e0687eb8b82d58948a1edabc1125d1b04165b2c9df19c0d55f74a7dc380d5937dc4f9513e8af99909d84e03e67ca187833ede2cef5214e20ee",
+    "sha512": "5d8d6a22d3fed3188c0e522f761a4e58b4a90b2b481fc9b789cd4fef8843f8e09e7aebe36fb78ae0f4938bfafecc75c281ce0bd817bf79f58dd9616a4dc7147d",
     "otaHeaderString": "Telink OTA Image\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
     "manufacturerName": [
       "_TZ3000_kpatq5pq",
@@ -270,13 +270,13 @@
     ]
   },
   {
-    "fileName": "tlc_switch-1.1.3-950a228d.zigbee",
-    "fileVersion": 285421594,
-    "fileSize": 153634,
-    "url": "https://github.com/Ledfoot775/tuya-zigbee-switch/raw/6dff066c1525c2d4f955235582ba574a7d1b5363/bin/end_device/MODULE_AVATTO_TS0013_END_DEVICE/tlc_switch-1.1.3-950a228d.zigbee",
+    "fileName": "tlc_switch-1.1.3-5832c27c.zigbee",
+    "fileVersion": 285421598,
+    "fileSize": 153762,
+    "url": "https://github.com/Ledfoot775/tuya-zigbee-switch/raw/refs/heads/moes-battery-remotes/bin/end_device/MODULE_AVATTO_TS0013_END_DEVICE/tlc_switch-1.1.3-5832c27c.zigbee",
     "imageType": 43552,
     "manufacturerCode": 4417,
-    "sha512": "2e01e9bc7570f84d646a9323bf4b91b93c3bdbc7172c11ad34b8882633c47cfe2772adf026a016bf6e9246a0197c603f6958598cad824a92e57aaad41b6baa2d",
+    "sha512": "29502c36529c533d95e86e1b6fc7555dbd647798caa95cdaf0d5ee6dd2826052160c455cfbffdb5ac0d1f4a9448f924f349c9d498fbe508a2c6a46e1477b361a",
     "otaHeaderString": "Telink OTA Image\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
     "manufacturerName": [
       "_TZ3000_avotanj3",
@@ -284,13 +284,13 @@
     ]
   },
   {
-    "fileName": "tlc_switch-1.1.3-950a228d-from_tuya.zigbee",
+    "fileName": "tlc_switch-1.1.3-5832c27c-from_tuya.zigbee",
     "fileVersion": 4294967295,
-    "fileSize": 153634,
-    "url": "https://github.com/Ledfoot775/tuya-zigbee-switch/raw/6dff066c1525c2d4f955235582ba574a7d1b5363/bin/end_device/MODULE_AVATTO_TS0013_END_DEVICE/tlc_switch-1.1.3-950a228d-from_tuya.zigbee",
+    "fileSize": 153762,
+    "url": "https://github.com/Ledfoot775/tuya-zigbee-switch/raw/refs/heads/moes-battery-remotes/bin/end_device/MODULE_AVATTO_TS0013_END_DEVICE/tlc_switch-1.1.3-5832c27c-from_tuya.zigbee",
     "imageType": 54179,
     "manufacturerCode": 4417,
-    "sha512": "b434eec4b3d8832da9fb86188116211aebd1328f6d41fda333b19a8cfbee8b455c2efeb7b59d5ca793943985b2cd743fc74c7c84394d5f786c5bb698dd65d0db",
+    "sha512": "21d40edd988369128838a091ab7dd032a7f93c61b553fed88348acd6e2d04dac621d609c7eb5a033fbe4101bcb8932229254d6edba3e645c0effbbeacdc92475",
     "otaHeaderString": "Telink OTA Image\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
     "manufacturerName": [
       "_TZ3000_avotanj3",
@@ -298,13 +298,13 @@
     ]
   },
   {
-    "fileName": "tlc_switch-1.1.3-950a228d.zigbee",
-    "fileVersion": 285421594,
-    "fileSize": 153634,
-    "url": "https://github.com/Ledfoot775/tuya-zigbee-switch/raw/6dff066c1525c2d4f955235582ba574a7d1b5363/bin/end_device/MODULE_EKF_TS0012_END_DEVICE/tlc_switch-1.1.3-950a228d.zigbee",
+    "fileName": "tlc_switch-1.1.3-5832c27c.zigbee",
+    "fileVersion": 285421598,
+    "fileSize": 153746,
+    "url": "https://github.com/Ledfoot775/tuya-zigbee-switch/raw/refs/heads/moes-battery-remotes/bin/end_device/MODULE_EKF_TS0012_END_DEVICE/tlc_switch-1.1.3-5832c27c.zigbee",
     "imageType": 45592,
     "manufacturerCode": 4417,
-    "sha512": "3bc9dcbb32d5b7c495c72247e74ddd156b826b4786972c3dfab1d01d23d45c75d9ac24b53d91cd7b67a56342aaeb93f4815911fb2816a2df11a2ef2da0f4900b",
+    "sha512": "ebe0fc9d387150177ecc9634eb3e3e4dd459c90cb9d0927c182ff169e2890fedd6376bf68afe0a5070a79aa7fd4424bd5e52a83c1bd337535c41dffc0a6f4cb3",
     "otaHeaderString": "Telink OTA Image\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
     "manufacturerName": [
       "_TZ3000_num4zd6s",
@@ -312,13 +312,13 @@
     ]
   },
   {
-    "fileName": "tlc_switch-1.1.3-950a228d-from_tuya.zigbee",
+    "fileName": "tlc_switch-1.1.3-5832c27c-from_tuya.zigbee",
     "fileVersion": 4294967295,
-    "fileSize": 153634,
-    "url": "https://github.com/Ledfoot775/tuya-zigbee-switch/raw/6dff066c1525c2d4f955235582ba574a7d1b5363/bin/end_device/MODULE_EKF_TS0012_END_DEVICE/tlc_switch-1.1.3-950a228d-from_tuya.zigbee",
+    "fileSize": 153746,
+    "url": "https://github.com/Ledfoot775/tuya-zigbee-switch/raw/refs/heads/moes-battery-remotes/bin/end_device/MODULE_EKF_TS0012_END_DEVICE/tlc_switch-1.1.3-5832c27c-from_tuya.zigbee",
     "imageType": 54179,
     "manufacturerCode": 4417,
-    "sha512": "637a2f8929cb31b09a286bc099dbadc01d6cc534bb521ccfe05a76014c0c4ea130b537fde3b90dce0b40c3317339313daa23c064a07f7f375a0523860fff9784",
+    "sha512": "364bd1193074000368fe15b28a91f8e31074ee1dff6651fa18692bf43e0088b4f808a7aebe38dd0c76897c9698d5d24042a46236d4495c9f0dc466ff460fa088",
     "otaHeaderString": "Telink OTA Image\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
     "manufacturerName": [
       "_TZ3000_num4zd6s",
@@ -326,13 +326,13 @@
     ]
   },
   {
-    "fileName": "tlc_switch-1.1.3-950a228d.zigbee",
-    "fileVersion": 285421594,
-    "fileSize": 153618,
-    "url": "https://github.com/Ledfoot775/tuya-zigbee-switch/raw/6dff066c1525c2d4f955235582ba574a7d1b5363/bin/end_device/MODULE_FARYLINK_L_TS0001_END_DEVICE/tlc_switch-1.1.3-950a228d.zigbee",
+    "fileName": "tlc_switch-1.1.3-5832c27c.zigbee",
+    "fileVersion": 285421598,
+    "fileSize": 153746,
+    "url": "https://github.com/Ledfoot775/tuya-zigbee-switch/raw/refs/heads/moes-battery-remotes/bin/end_device/MODULE_FARYLINK_L_TS0001_END_DEVICE/tlc_switch-1.1.3-5832c27c.zigbee",
     "imageType": 43617,
     "manufacturerCode": 4417,
-    "sha512": "c6155c3d8c691811f70e2928e5cdd9556bd7b2d5a53aca9587f5bf3ddd5b4f2caed617d6957e19d9b674c5ac4bacc76c1ce6f869677662d843585209da6b0cb4",
+    "sha512": "05b01b80655d7257dcca4d0c3d3646963cc3ae0d1790247de72532b16437e200f17751eaa02039b2c0fd98c3a6ac6259eb8a3f821fc5bc1f01c1e2d8acb7c69f",
     "otaHeaderString": "Telink OTA Image\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
     "manufacturerName": [
       "_TZ3000_qlhs2kqr",
@@ -340,13 +340,13 @@
     ]
   },
   {
-    "fileName": "tlc_switch-1.1.3-950a228d-from_tuya.zigbee",
+    "fileName": "tlc_switch-1.1.3-5832c27c-from_tuya.zigbee",
     "fileVersion": 4294967295,
-    "fileSize": 153618,
-    "url": "https://github.com/Ledfoot775/tuya-zigbee-switch/raw/6dff066c1525c2d4f955235582ba574a7d1b5363/bin/end_device/MODULE_FARYLINK_L_TS0001_END_DEVICE/tlc_switch-1.1.3-950a228d-from_tuya.zigbee",
+    "fileSize": 153746,
+    "url": "https://github.com/Ledfoot775/tuya-zigbee-switch/raw/refs/heads/moes-battery-remotes/bin/end_device/MODULE_FARYLINK_L_TS0001_END_DEVICE/tlc_switch-1.1.3-5832c27c-from_tuya.zigbee",
     "imageType": 54179,
     "manufacturerCode": 4417,
-    "sha512": "2ccb38d673991857a4fd14cd77d6480e33db5313a32ed919b3fc4f72ca35bc1213f9542444afd1c551d379e42f58dd3e3a38e73ee78f7e5a8dc46be254a10f7c",
+    "sha512": "684c8a0d8a8db519fe682a873632238e117546a9376b203baaa09f901958d00a3bee3bc8f74b20874646862e5aaf24754c600026953807f1b2a3dd6314322fc2",
     "otaHeaderString": "Telink OTA Image\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
     "manufacturerName": [
       "_TZ3000_qlhs2kqr",
@@ -354,13 +354,13 @@
     ]
   },
   {
-    "fileName": "tlc_switch-1.1.3-950a228d.zigbee",
-    "fileVersion": 285421594,
-    "fileSize": 153634,
-    "url": "https://github.com/Ledfoot775/tuya-zigbee-switch/raw/6dff066c1525c2d4f955235582ba574a7d1b5363/bin/end_device/MODULE_GIRIER_B_TS0012_END_DEVICE/tlc_switch-1.1.3-950a228d.zigbee",
+    "fileName": "tlc_switch-1.1.3-5832c27c.zigbee",
+    "fileVersion": 285421598,
+    "fileSize": 153746,
+    "url": "https://github.com/Ledfoot775/tuya-zigbee-switch/raw/refs/heads/moes-battery-remotes/bin/end_device/MODULE_GIRIER_B_TS0012_END_DEVICE/tlc_switch-1.1.3-5832c27c.zigbee",
     "imageType": 43615,
     "manufacturerCode": 4417,
-    "sha512": "c2a7893762364d6efd21777a9db262a62e2833c2b103bd254ece5f70428417e8b84dd5822c6f01c6a5a5fb836b0e20958a992d15bb7f59ee347c20b2542e8b90",
+    "sha512": "e6a1957f4f71175af95f5d674c9043f94b68c275ae579f5b8270002da1418a4934e182b5ecdd836696a73a8e9ddd8ffb79b72bcb73880ebdf633d332ed2f2402",
     "otaHeaderString": "Telink OTA Image\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
     "manufacturerName": [
       "_TZ3000_5sssic9d",
@@ -368,13 +368,13 @@
     ]
   },
   {
-    "fileName": "tlc_switch-1.1.3-950a228d-from_tuya.zigbee",
+    "fileName": "tlc_switch-1.1.3-5832c27c-from_tuya.zigbee",
     "fileVersion": 4294967295,
-    "fileSize": 153634,
-    "url": "https://github.com/Ledfoot775/tuya-zigbee-switch/raw/6dff066c1525c2d4f955235582ba574a7d1b5363/bin/end_device/MODULE_GIRIER_B_TS0012_END_DEVICE/tlc_switch-1.1.3-950a228d-from_tuya.zigbee",
+    "fileSize": 153746,
+    "url": "https://github.com/Ledfoot775/tuya-zigbee-switch/raw/refs/heads/moes-battery-remotes/bin/end_device/MODULE_GIRIER_B_TS0012_END_DEVICE/tlc_switch-1.1.3-5832c27c-from_tuya.zigbee",
     "imageType": 2050,
     "manufacturerCode": 4417,
-    "sha512": "085027bdfe657e6c8574de9c6a1de7697c39daf9dcbf5a543c3c30baae238b3d734525c0effa6999b1f73720d810087b0af1d67a517d70346e80f37d746f841b",
+    "sha512": "e42d13ebbe909e402955a91e1b293c017033f95251bb7e68b593cc3efac64efd335e3ea0f599b1737b9d2400e0954b5fe938985b6c22c041dc21da38b41dada8",
     "otaHeaderString": "Telink OTA Image\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
     "manufacturerName": [
       "_TZ3000_5sssic9d",
@@ -382,13 +382,13 @@
     ]
   },
   {
-    "fileName": "tlc_switch-1.1.3-950a228d.zigbee",
-    "fileVersion": 285421594,
-    "fileSize": 153634,
-    "url": "https://github.com/Ledfoot775/tuya-zigbee-switch/raw/6dff066c1525c2d4f955235582ba574a7d1b5363/bin/end_device/MODULE_GIRIER_TS0002_END_DEVICE/tlc_switch-1.1.3-950a228d.zigbee",
+    "fileName": "tlc_switch-1.1.3-5832c27c.zigbee",
+    "fileVersion": 285421598,
+    "fileSize": 153746,
+    "url": "https://github.com/Ledfoot775/tuya-zigbee-switch/raw/refs/heads/moes-battery-remotes/bin/end_device/MODULE_GIRIER_TS0002_END_DEVICE/tlc_switch-1.1.3-5832c27c.zigbee",
     "imageType": 43526,
     "manufacturerCode": 4417,
-    "sha512": "bcd2e401bd45c5adcbdaa8ce8ce0e01d121349c9a763b577e9e4dcc983ed08930d19e6ae683c1d9466a2ad1cb5f9b7dda9d503e2f837a31b9b739d96f24c5e3b",
+    "sha512": "a51a532b29b85a8145e0349483bc0509adda3483ff93e289e5b4a9a4c8b545801cca48ded6427a8a79e08507ee7694defe4ef5650c83ac7df999db45954015db",
     "otaHeaderString": "Telink OTA Image\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
     "manufacturerName": [
       "_TZ3000_zmy4lslw",
@@ -397,13 +397,13 @@
     ]
   },
   {
-    "fileName": "tlc_switch-1.1.3-950a228d-from_tuya.zigbee",
+    "fileName": "tlc_switch-1.1.3-5832c27c-from_tuya.zigbee",
     "fileVersion": 4294967295,
-    "fileSize": 153634,
-    "url": "https://github.com/Ledfoot775/tuya-zigbee-switch/raw/6dff066c1525c2d4f955235582ba574a7d1b5363/bin/end_device/MODULE_GIRIER_TS0002_END_DEVICE/tlc_switch-1.1.3-950a228d-from_tuya.zigbee",
+    "fileSize": 153746,
+    "url": "https://github.com/Ledfoot775/tuya-zigbee-switch/raw/refs/heads/moes-battery-remotes/bin/end_device/MODULE_GIRIER_TS0002_END_DEVICE/tlc_switch-1.1.3-5832c27c-from_tuya.zigbee",
     "imageType": 54179,
     "manufacturerCode": 4417,
-    "sha512": "8d1d22808aa9d74184de6c9afe95b7f65bced3c1960da13d3b77aa342ffe0d61d2bdab199633727d54143b92752403d89fe631098ad0b3d8a853352fc221e598",
+    "sha512": "6e8b10438587f49c1c8c1a0b66f3bd6992c2d9e1407e87dfd1c4d93454df38814269cfdcad27195a21f1c1cff8637762e9d9fa49d2abfb190ce35f61e454c822",
     "otaHeaderString": "Telink OTA Image\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
     "manufacturerName": [
       "_TZ3000_zmy4lslw",
@@ -412,13 +412,13 @@
     ]
   },
   {
-    "fileName": "tlc_switch-1.1.3-950a228d.zigbee",
-    "fileVersion": 285421594,
-    "fileSize": 153618,
-    "url": "https://github.com/Ledfoot775/tuya-zigbee-switch/raw/6dff066c1525c2d4f955235582ba574a7d1b5363/bin/end_device/MODULE_HOMMYN_TS0011_END_DEVICE/tlc_switch-1.1.3-950a228d.zigbee",
+    "fileName": "tlc_switch-1.1.3-5832c27c.zigbee",
+    "fileVersion": 285421598,
+    "fileSize": 153746,
+    "url": "https://github.com/Ledfoot775/tuya-zigbee-switch/raw/refs/heads/moes-battery-remotes/bin/end_device/MODULE_HOMMYN_TS0011_END_DEVICE/tlc_switch-1.1.3-5832c27c.zigbee",
     "imageType": 45591,
     "manufacturerCode": 4417,
-    "sha512": "2eceb770b62736f73e2962a2f85fc5f52a8a2c89f42d57c3616e2ac07a670c85f7912e67257fb68295e186a381e6a4ffeaadd78f0c51474ec1c0449ac7396121",
+    "sha512": "a616d581c4aac9deddc9bdf0c98f192673ba29bb65205a65a28f75ee1571c39cc968526f9415879e8704e876361dc6b3a3db2d36aed6bcb315d7ad0dd782cca3",
     "otaHeaderString": "Telink OTA Image\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
     "manufacturerName": [
       "_TZ3000_tw4ztbp4",
@@ -426,13 +426,13 @@
     ]
   },
   {
-    "fileName": "tlc_switch-1.1.3-950a228d-from_tuya.zigbee",
+    "fileName": "tlc_switch-1.1.3-5832c27c-from_tuya.zigbee",
     "fileVersion": 4294967295,
-    "fileSize": 153618,
-    "url": "https://github.com/Ledfoot775/tuya-zigbee-switch/raw/6dff066c1525c2d4f955235582ba574a7d1b5363/bin/end_device/MODULE_HOMMYN_TS0011_END_DEVICE/tlc_switch-1.1.3-950a228d-from_tuya.zigbee",
+    "fileSize": 153746,
+    "url": "https://github.com/Ledfoot775/tuya-zigbee-switch/raw/refs/heads/moes-battery-remotes/bin/end_device/MODULE_HOMMYN_TS0011_END_DEVICE/tlc_switch-1.1.3-5832c27c-from_tuya.zigbee",
     "imageType": 54179,
     "manufacturerCode": 4417,
-    "sha512": "28d0e177664604e2f298255d23864c00848cafaf1c68178082332d92a19cfa3089b8f4080c1a65e198f1ffea7f34abb10b8d100f527ba36c5e37aec9e89ccc3f",
+    "sha512": "b9c051a6b35aa20a4858568ba77f076bf45880396ad3447a2af08f9986a539de466085bed556615e87a1029d9343553dbb1f8cb2c076f1e92858cfa2535ccfb6",
     "otaHeaderString": "Telink OTA Image\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
     "manufacturerName": [
       "_TZ3000_tw4ztbp4",
@@ -440,13 +440,13 @@
     ]
   },
   {
-    "fileName": "tlc_switch-1.1.3-950a228d.zigbee",
-    "fileVersion": 285421594,
-    "fileSize": 153634,
-    "url": "https://github.com/Ledfoot775/tuya-zigbee-switch/raw/6dff066c1525c2d4f955235582ba574a7d1b5363/bin/end_device/MODULE_HOMMYN_TS0012_END_DEVICE/tlc_switch-1.1.3-950a228d.zigbee",
+    "fileName": "tlc_switch-1.1.3-5832c27c.zigbee",
+    "fileVersion": 285421598,
+    "fileSize": 153746,
+    "url": "https://github.com/Ledfoot775/tuya-zigbee-switch/raw/refs/heads/moes-battery-remotes/bin/end_device/MODULE_HOMMYN_TS0012_END_DEVICE/tlc_switch-1.1.3-5832c27c.zigbee",
     "imageType": 47114,
     "manufacturerCode": 4417,
-    "sha512": "4855198361cf49f3487f288bf7d7edcc2ef308fc3115fdc648ec45ba088813d6c8078b88d2947526eb787ba3410e93d7ba1b3b0bc2aaf7fb7212c0522ab20890",
+    "sha512": "7cfc17f4ba62c126ee82f016edf2c7b91583dc406d9a7818003462675a411bc9e091ae17bc1e88a3fbf34f35b341a5f0db49fdac8b8edfd3e80300ca1371508d",
     "otaHeaderString": "Telink OTA Image\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
     "manufacturerName": [
       "_TZ3000_0e6uvexf",
@@ -454,13 +454,13 @@
     ]
   },
   {
-    "fileName": "tlc_switch-1.1.3-950a228d-from_tuya.zigbee",
+    "fileName": "tlc_switch-1.1.3-5832c27c-from_tuya.zigbee",
     "fileVersion": 4294967295,
-    "fileSize": 153634,
-    "url": "https://github.com/Ledfoot775/tuya-zigbee-switch/raw/6dff066c1525c2d4f955235582ba574a7d1b5363/bin/end_device/MODULE_HOMMYN_TS0012_END_DEVICE/tlc_switch-1.1.3-950a228d-from_tuya.zigbee",
+    "fileSize": 153746,
+    "url": "https://github.com/Ledfoot775/tuya-zigbee-switch/raw/refs/heads/moes-battery-remotes/bin/end_device/MODULE_HOMMYN_TS0012_END_DEVICE/tlc_switch-1.1.3-5832c27c-from_tuya.zigbee",
     "imageType": 54179,
     "manufacturerCode": 4417,
-    "sha512": "49ee7b26b197b9ed8cdb7a9d34561cbd520118a20a306a09f4144395aefbee5fdae538bbccc0179182eb8c2855b64ec66f6e95677df85a66e5ac0512db59fcaf",
+    "sha512": "f1a73513d82e3ac3d91a216a7d27a6ccd7a67b860ac54bb7d58645845453b41f5f19b048edd0ec294b9ec79d90ab3f9c8ed04152e6d3c2d95fa756b15841be3e",
     "otaHeaderString": "Telink OTA Image\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
     "manufacturerName": [
       "_TZ3000_0e6uvexf",
@@ -468,13 +468,13 @@
     ]
   },
   {
-    "fileName": "tlc_switch-1.1.3-950a228d.zigbee",
-    "fileVersion": 285421594,
-    "fileSize": 153634,
-    "url": "https://github.com/Ledfoot775/tuya-zigbee-switch/raw/6dff066c1525c2d4f955235582ba574a7d1b5363/bin/end_device/MODULE_MOES_TS0003_END_DEVICE/tlc_switch-1.1.3-950a228d.zigbee",
+    "fileName": "tlc_switch-1.1.3-5832c27c.zigbee",
+    "fileVersion": 285421598,
+    "fileSize": 153762,
+    "url": "https://github.com/Ledfoot775/tuya-zigbee-switch/raw/refs/heads/moes-battery-remotes/bin/end_device/MODULE_MOES_TS0003_END_DEVICE/tlc_switch-1.1.3-5832c27c.zigbee",
     "imageType": 43538,
     "manufacturerCode": 4417,
-    "sha512": "d27306d4431bedcf4a71bd2e9da7f617dee4ba667e65005afa2bd2f10ea68be6795bc2fcd3ad0ab9df9f2b8152e5dcc64aa7fde03f82bc363a31a7f279986a46",
+    "sha512": "9a0de0a9466661210fb3234957f031d360e2d07811f081978d351da491adb7ff8a7ba886ccf161da2b61f44f8d3baddbce75dd49dc91827c268bc0a79928c383",
     "otaHeaderString": "Telink OTA Image\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
     "manufacturerName": [
       "_TZ3000_pfc7i3kt",
@@ -483,13 +483,13 @@
     ]
   },
   {
-    "fileName": "tlc_switch-1.1.3-950a228d-from_tuya.zigbee",
+    "fileName": "tlc_switch-1.1.3-5832c27c-from_tuya.zigbee",
     "fileVersion": 4294967295,
-    "fileSize": 153634,
-    "url": "https://github.com/Ledfoot775/tuya-zigbee-switch/raw/6dff066c1525c2d4f955235582ba574a7d1b5363/bin/end_device/MODULE_MOES_TS0003_END_DEVICE/tlc_switch-1.1.3-950a228d-from_tuya.zigbee",
+    "fileSize": 153762,
+    "url": "https://github.com/Ledfoot775/tuya-zigbee-switch/raw/refs/heads/moes-battery-remotes/bin/end_device/MODULE_MOES_TS0003_END_DEVICE/tlc_switch-1.1.3-5832c27c-from_tuya.zigbee",
     "imageType": 54179,
     "manufacturerCode": 4417,
-    "sha512": "f191b3544b40c34e4c43183f6025b37a0fd35a6f22a78ed683bd38ea63c4c6628368df0dcc179f765b55509351a371b6615796e96fcd2b2e0ba060b71e6182fd",
+    "sha512": "933c79a897b3c07b0e5ae3ad1368996c46b9fe6c2e8f84115fb8d4a7a70b3207968527ecdce7582e2a1f9aba081d19e93a32e1d5ec52a27726c1dc18867fbc77",
     "otaHeaderString": "Telink OTA Image\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
     "manufacturerName": [
       "_TZ3000_pfc7i3kt",
@@ -498,13 +498,13 @@
     ]
   },
   {
-    "fileName": "tlc_switch-1.1.3-950a228d.zigbee",
-    "fileVersion": 285421594,
-    "fileSize": 179134,
-    "url": "https://github.com/Ledfoot775/tuya-zigbee-switch/raw/6dff066c1525c2d4f955235582ba574a7d1b5363/bin/end_device/MODULE_MOES_TS0011_END_DEVICE/tlc_switch-1.1.3-950a228d.zigbee",
+    "fileName": "tlc_switch-1.1.3-5832c27c.zigbee",
+    "fileVersion": 285421598,
+    "fileSize": 179170,
+    "url": "https://github.com/Ledfoot775/tuya-zigbee-switch/raw/refs/heads/moes-battery-remotes/bin/end_device/MODULE_MOES_TS0011_END_DEVICE/tlc_switch-1.1.3-5832c27c.zigbee",
     "imageType": 43629,
     "manufacturerCode": 4169,
-    "sha512": "bf7323525ecc5172a4c0a36a16ba144b93532c110f53faba937bec99e3a9961bc6d0d270e04b2f5948763b2daee321488e31b8397d55a85f597ae495e00c206b",
+    "sha512": "2da4bd6f9c5e09b8966b3784816f5071c70670610b4fb9957a3073a44f9c6a4d60a2bbe2dbdbb6c89f68aeefc44bd7c7af2d7eef063c7c601c388a613c13b37d",
     "otaHeaderString": "Custom zigbee firmware\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
     "manufacturerName": [
       "_TZ3000_zzoangmc",
@@ -512,13 +512,13 @@
     ]
   },
   {
-    "fileName": "tlc_switch-1.1.3-950a228d.zigbee",
-    "fileVersion": 285421594,
-    "fileSize": 183470,
-    "url": "https://github.com/Ledfoot775/tuya-zigbee-switch/raw/6dff066c1525c2d4f955235582ba574a7d1b5363/bin/end_device/MODULE_SONOFF_ZBMINIL2_END_DEVICE/tlc_switch-1.1.3-950a228d.zigbee",
+    "fileName": "tlc_switch-1.1.3-5832c27c.zigbee",
+    "fileVersion": 285421598,
+    "fileSize": 183534,
+    "url": "https://github.com/Ledfoot775/tuya-zigbee-switch/raw/refs/heads/moes-battery-remotes/bin/end_device/MODULE_SONOFF_ZBMINIL2_END_DEVICE/tlc_switch-1.1.3-5832c27c.zigbee",
     "imageType": 45596,
     "manufacturerCode": 4169,
-    "sha512": "6222e4429ce36b220bd78cff6d97542ad21238bcae3d137d2f5ffbb5cf4770525697e6236fb28e66c397004be79a51860401c991704d38a27dc81312cfddc1eb",
+    "sha512": "de7fe80b2ee78021ec0a4bab7813f79f7ffc5535b28b77eccd093bfc00d14ff3a45c1e1462d29a40f7c9dcf0f048c5a7d7b7dce3e516185a2ace43d75e5f06cf",
     "otaHeaderString": "Custom zigbee firmware\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
     "manufacturerName": [
       "SONOFF",
@@ -526,13 +526,13 @@
     ]
   },
   {
-    "fileName": "tlc_switch-1.1.3-950a228d.zigbee",
-    "fileVersion": 285421594,
-    "fileSize": 153618,
-    "url": "https://github.com/Ledfoot775/tuya-zigbee-switch/raw/6dff066c1525c2d4f955235582ba574a7d1b5363/bin/end_device/MODULE_TUYA_GIRIER_TS0011_END_DEVICE/tlc_switch-1.1.3-950a228d.zigbee",
+    "fileName": "tlc_switch-1.1.3-5832c27c.zigbee",
+    "fileVersion": 285421598,
+    "fileSize": 153746,
+    "url": "https://github.com/Ledfoot775/tuya-zigbee-switch/raw/refs/heads/moes-battery-remotes/bin/end_device/MODULE_TUYA_GIRIER_TS0011_END_DEVICE/tlc_switch-1.1.3-5832c27c.zigbee",
     "imageType": 43524,
     "manufacturerCode": 4417,
-    "sha512": "31bfda8e820761a5034aae0e047808d1f4f2e75badb1ea3a1fca22c19bd4a45a8a2b5286fbda448902c1b26c1bb6efc8f4703d5acc8036bdf1bc8ff572cd779f",
+    "sha512": "ca0edb9dee32bb0d41825a8ecea32751747b3d0de964a796ff3779227c8c4d929940d0a5e06be2e0924dc6acaf69faed83dda0150359d9fdd5873a1ae8322f9d",
     "otaHeaderString": "Telink OTA Image\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
     "manufacturerName": [
       "_TZ3000_ji4araar",
@@ -541,13 +541,13 @@
     ]
   },
   {
-    "fileName": "tlc_switch-1.1.3-950a228d-from_tuya.zigbee",
+    "fileName": "tlc_switch-1.1.3-5832c27c-from_tuya.zigbee",
     "fileVersion": 4294967295,
-    "fileSize": 153618,
-    "url": "https://github.com/Ledfoot775/tuya-zigbee-switch/raw/6dff066c1525c2d4f955235582ba574a7d1b5363/bin/end_device/MODULE_TUYA_GIRIER_TS0011_END_DEVICE/tlc_switch-1.1.3-950a228d-from_tuya.zigbee",
+    "fileSize": 153746,
+    "url": "https://github.com/Ledfoot775/tuya-zigbee-switch/raw/refs/heads/moes-battery-remotes/bin/end_device/MODULE_TUYA_GIRIER_TS0011_END_DEVICE/tlc_switch-1.1.3-5832c27c-from_tuya.zigbee",
     "imageType": 54179,
     "manufacturerCode": 4417,
-    "sha512": "e3d5f211d8398c09c5d3a18eb27de3e39c48c7a8b41be6264be7c0a848406bc7c942cb5abcc02d90c321c380eaf52cd2127a07b9d78c75b44b783c56f35b93c7",
+    "sha512": "aeff35d84d98954f97317362ce1036d4ed56589e04585b8dc99659ec413affd1b22cade22322008d0580b671db7283f7d1a92f255d56dd9908b63bcfdc900b97",
     "otaHeaderString": "Telink OTA Image\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
     "manufacturerName": [
       "_TZ3000_ji4araar",
@@ -556,13 +556,13 @@
     ]
   },
   {
-    "fileName": "tlc_switch-1.1.3-950a228d.zigbee",
-    "fileVersion": 285421594,
-    "fileSize": 153618,
-    "url": "https://github.com/Ledfoot775/tuya-zigbee-switch/raw/6dff066c1525c2d4f955235582ba574a7d1b5363/bin/end_device/MODULE_TUYA_GIRIER_TS0011_2_END_DEVICE/tlc_switch-1.1.3-950a228d.zigbee",
+    "fileName": "tlc_switch-1.1.3-5832c27c.zigbee",
+    "fileVersion": 285421598,
+    "fileSize": 153746,
+    "url": "https://github.com/Ledfoot775/tuya-zigbee-switch/raw/refs/heads/moes-battery-remotes/bin/end_device/MODULE_TUYA_GIRIER_TS0011_2_END_DEVICE/tlc_switch-1.1.3-5832c27c.zigbee",
     "imageType": 45576,
     "manufacturerCode": 4417,
-    "sha512": "7b1a64a3f4d07ae86add569c7b9a036237d110138f15d3137121581bfbdb0635f280306934d4bb34bbda58331060eb220a59e15e4780230ed009ce17b91acbb2",
+    "sha512": "4ac91b8cb3757d09fa41b5a5b2a12c054fbb31d67185ccd2c8d45e680bd4e33888f649a4633b7aaf9f8ef7632413b0a53cf191b5585d068a3d3178c695d32c5b",
     "otaHeaderString": "Telink OTA Image\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
     "manufacturerName": [
       "_TZ3000_ji4araar",
@@ -570,13 +570,13 @@
     ]
   },
   {
-    "fileName": "tlc_switch-1.1.3-950a228d-from_tuya.zigbee",
+    "fileName": "tlc_switch-1.1.3-5832c27c-from_tuya.zigbee",
     "fileVersion": 4294967295,
-    "fileSize": 153618,
-    "url": "https://github.com/Ledfoot775/tuya-zigbee-switch/raw/6dff066c1525c2d4f955235582ba574a7d1b5363/bin/end_device/MODULE_TUYA_GIRIER_TS0011_2_END_DEVICE/tlc_switch-1.1.3-950a228d-from_tuya.zigbee",
+    "fileSize": 153746,
+    "url": "https://github.com/Ledfoot775/tuya-zigbee-switch/raw/refs/heads/moes-battery-remotes/bin/end_device/MODULE_TUYA_GIRIER_TS0011_2_END_DEVICE/tlc_switch-1.1.3-5832c27c-from_tuya.zigbee",
     "imageType": 515,
     "manufacturerCode": 4417,
-    "sha512": "324bd9d20af662fa7aa29670c3657d71c5958ec85b303097400e7bcd00766f629ee3c9964f9be3260dfaa98c468f2ed9310a215fc12816bb6ac1ccd79daff917",
+    "sha512": "6da4ff2e91e06e4d518564ef3aaf9c3d5379a9a634c3365f2c9c45d1bbe3db06492d4e7074d8cadbc3f1e9e7540401e9186c64a535f09a117174ab3c216e0c5e",
     "otaHeaderString": "Telink OTA Image\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
     "manufacturerName": [
       "_TZ3000_ji4araar",
@@ -584,13 +584,13 @@
     ]
   },
   {
-    "fileName": "tlc_switch-1.1.3-950a228d.zigbee",
-    "fileVersion": 285421594,
-    "fileSize": 153634,
-    "url": "https://github.com/Ledfoot775/tuya-zigbee-switch/raw/6dff066c1525c2d4f955235582ba574a7d1b5363/bin/end_device/MODULE_TUYA_GIRIER_TS0012_END_DEVICE/tlc_switch-1.1.3-950a228d.zigbee",
+    "fileName": "tlc_switch-1.1.3-5832c27c.zigbee",
+    "fileVersion": 285421598,
+    "fileSize": 153746,
+    "url": "https://github.com/Ledfoot775/tuya-zigbee-switch/raw/refs/heads/moes-battery-remotes/bin/end_device/MODULE_TUYA_GIRIER_TS0012_END_DEVICE/tlc_switch-1.1.3-5832c27c.zigbee",
     "imageType": 43521,
     "manufacturerCode": 4417,
-    "sha512": "a3f41926c182ff8230b7ffc989ddf54bc878f318448f70c2ac5bec07888ff4488d562d7a132097e9c380aea9da88502aa0f00b78f36f5d84e990d68b33a1bd09",
+    "sha512": "2018635c370faa3e4ab8a36f1f608b774bd10788354654d820d0964d2ba008ae693dff8f955436710314bf35c290f19b0b88e42ccb55c541fadc375f7bff8419",
     "otaHeaderString": "Telink OTA Image\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
     "manufacturerName": [
       "_TZ3000_jl7qyupf",
@@ -600,13 +600,13 @@
     ]
   },
   {
-    "fileName": "tlc_switch-1.1.3-950a228d-from_tuya.zigbee",
+    "fileName": "tlc_switch-1.1.3-5832c27c-from_tuya.zigbee",
     "fileVersion": 4294967295,
-    "fileSize": 153634,
-    "url": "https://github.com/Ledfoot775/tuya-zigbee-switch/raw/6dff066c1525c2d4f955235582ba574a7d1b5363/bin/end_device/MODULE_TUYA_GIRIER_TS0012_END_DEVICE/tlc_switch-1.1.3-950a228d-from_tuya.zigbee",
+    "fileSize": 153746,
+    "url": "https://github.com/Ledfoot775/tuya-zigbee-switch/raw/refs/heads/moes-battery-remotes/bin/end_device/MODULE_TUYA_GIRIER_TS0012_END_DEVICE/tlc_switch-1.1.3-5832c27c-from_tuya.zigbee",
     "imageType": 54179,
     "manufacturerCode": 4417,
-    "sha512": "32d850a62bd4ade10eabbc255a1a25063a74653084ad7d15a9831c42766842f82d97008e9b9269f9f6a5038959eb108e9ea500da0db44f1b9a6539dd6d5db74c",
+    "sha512": "af567e1f7b463317b49fa77845f1cb2d410b9cdf732fcb96f0c2d981577fdd6455590eacceb3de187ca04b1256ad75c60ca5076c64341723d2902f14e77e9313",
     "otaHeaderString": "Telink OTA Image\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
     "manufacturerName": [
       "_TZ3000_jl7qyupf",
@@ -616,13 +616,13 @@
     ]
   },
   {
-    "fileName": "tlc_switch-1.1.3-950a228d.zigbee",
-    "fileVersion": 285421594,
-    "fileSize": 153634,
-    "url": "https://github.com/Ledfoot775/tuya-zigbee-switch/raw/6dff066c1525c2d4f955235582ba574a7d1b5363/bin/end_device/MODULE_TUYA_GIRIER_TS0013_END_DEVICE/tlc_switch-1.1.3-950a228d.zigbee",
+    "fileName": "tlc_switch-1.1.3-5832c27c.zigbee",
+    "fileVersion": 285421598,
+    "fileSize": 153762,
+    "url": "https://github.com/Ledfoot775/tuya-zigbee-switch/raw/refs/heads/moes-battery-remotes/bin/end_device/MODULE_TUYA_GIRIER_TS0013_END_DEVICE/tlc_switch-1.1.3-5832c27c.zigbee",
     "imageType": 43539,
     "manufacturerCode": 4417,
-    "sha512": "f0f849eca8071c619ca21087570e93b680d8185c93a3245db9d929bfdf42582e29ecf83b736dd20438731c84aef5fc23adfc962cec39fb6edb3662118a0afac7",
+    "sha512": "312f4cbbcd260b13b2b0ebff7af9b8945e4e47a4572ca1091649d25cf2d7c4511340e398d6d754712f76243653133815b44059f62a20c28a2db30098b6e454f3",
     "otaHeaderString": "Telink OTA Image\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
     "manufacturerName": [
       "_TZ3000_ypgri8yz",
@@ -632,13 +632,13 @@
     ]
   },
   {
-    "fileName": "tlc_switch-1.1.3-950a228d-from_tuya.zigbee",
+    "fileName": "tlc_switch-1.1.3-5832c27c-from_tuya.zigbee",
     "fileVersion": 4294967295,
-    "fileSize": 153634,
-    "url": "https://github.com/Ledfoot775/tuya-zigbee-switch/raw/6dff066c1525c2d4f955235582ba574a7d1b5363/bin/end_device/MODULE_TUYA_GIRIER_TS0013_END_DEVICE/tlc_switch-1.1.3-950a228d-from_tuya.zigbee",
+    "fileSize": 153762,
+    "url": "https://github.com/Ledfoot775/tuya-zigbee-switch/raw/refs/heads/moes-battery-remotes/bin/end_device/MODULE_TUYA_GIRIER_TS0013_END_DEVICE/tlc_switch-1.1.3-5832c27c-from_tuya.zigbee",
     "imageType": 54179,
     "manufacturerCode": 4417,
-    "sha512": "76eb5fee4e783f7d213ede28ea32a86390f6f031add6b20b9aeec84c983a42426bbc47aa963d76d2878af6fc6a15ccb9e15e0f086180f47034c39f316feefdcf",
+    "sha512": "2e2072eb71b0bd94de8d4cbf60e873bff3451efe0c1feb0c0c3c53de6538b3a9e2e55324ae1531a46ddd85d55eb73180e0909886ac467ab0b37cf915d5d818ca",
     "otaHeaderString": "Telink OTA Image\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
     "manufacturerName": [
       "_TZ3000_ypgri8yz",
@@ -648,13 +648,13 @@
     ]
   },
   {
-    "fileName": "tlc_switch-1.1.3-950a228d.zigbee",
-    "fileVersion": 285421594,
-    "fileSize": 153618,
-    "url": "https://github.com/Ledfoot775/tuya-zigbee-switch/raw/6dff066c1525c2d4f955235582ba574a7d1b5363/bin/end_device/MODULE_TUYA_NOVATO_QS_S05_TS0001_END_DEVICE/tlc_switch-1.1.3-950a228d.zigbee",
+    "fileName": "tlc_switch-1.1.3-5832c27c.zigbee",
+    "fileVersion": 285421598,
+    "fileSize": 153746,
+    "url": "https://github.com/Ledfoot775/tuya-zigbee-switch/raw/refs/heads/moes-battery-remotes/bin/end_device/MODULE_TUYA_NOVATO_QS_S05_TS0001_END_DEVICE/tlc_switch-1.1.3-5832c27c.zigbee",
     "imageType": 45577,
     "manufacturerCode": 4417,
-    "sha512": "6d2b61a5e066c878d0f036f1abc7337444a0c5d3c1a43c5be5bcbaa6f1f5556a5872be1ae85a05dd0973c9fdb08f8606e404675df95135519edb0b853aec8d48",
+    "sha512": "86a897a27c1e3989b69493b18e87aab4f3edb89a18518047e031ba33f749f366bb6f7f80b27ac014604cdd2ca37a0f89aad972ff6e0f10f1c8f0f9d6b02d8c9b",
     "otaHeaderString": "Telink OTA Image\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
     "manufacturerName": [
       "_TZ3000_yl3zuyaw",
@@ -662,13 +662,13 @@
     ]
   },
   {
-    "fileName": "tlc_switch-1.1.3-950a228d-from_tuya.zigbee",
+    "fileName": "tlc_switch-1.1.3-5832c27c-from_tuya.zigbee",
     "fileVersion": 4294967295,
-    "fileSize": 153618,
-    "url": "https://github.com/Ledfoot775/tuya-zigbee-switch/raw/6dff066c1525c2d4f955235582ba574a7d1b5363/bin/end_device/MODULE_TUYA_NOVATO_QS_S05_TS0001_END_DEVICE/tlc_switch-1.1.3-950a228d-from_tuya.zigbee",
+    "fileSize": 153746,
+    "url": "https://github.com/Ledfoot775/tuya-zigbee-switch/raw/refs/heads/moes-battery-remotes/bin/end_device/MODULE_TUYA_NOVATO_QS_S05_TS0001_END_DEVICE/tlc_switch-1.1.3-5832c27c-from_tuya.zigbee",
     "imageType": 54179,
     "manufacturerCode": 4417,
-    "sha512": "d8788ff7e316a774d659ed945f43e1ec73b8e3211cd8b84179e209d251ef64fa367883d6f8b7e660c1e0f4ef9ece757a3b3bf2be5ceca1021820075ecd6fd0e0",
+    "sha512": "68da1198d593e03a2f6398293186f45113256222dd07e43f1c52c39a3a0f8538bdf109fd149b419de6ff61d3a01f1319aea167e61a38464e2a3dc71aed9613e5",
     "otaHeaderString": "Telink OTA Image\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
     "manufacturerName": [
       "_TZ3000_yl3zuyaw",
@@ -676,13 +676,13 @@
     ]
   },
   {
-    "fileName": "tlc_switch-1.1.3-950a228d.zigbee",
-    "fileVersion": 285421594,
-    "fileSize": 153618,
-    "url": "https://github.com/Ledfoot775/tuya-zigbee-switch/raw/6dff066c1525c2d4f955235582ba574a7d1b5363/bin/end_device/MODULE_TUYA_NOVATO_QS_S05_TS0011_END_DEVICE/tlc_switch-1.1.3-950a228d.zigbee",
+    "fileName": "tlc_switch-1.1.3-5832c27c.zigbee",
+    "fileVersion": 285421598,
+    "fileSize": 153746,
+    "url": "https://github.com/Ledfoot775/tuya-zigbee-switch/raw/refs/heads/moes-battery-remotes/bin/end_device/MODULE_TUYA_NOVATO_QS_S05_TS0011_END_DEVICE/tlc_switch-1.1.3-5832c27c.zigbee",
     "imageType": 45578,
     "manufacturerCode": 4417,
-    "sha512": "3df69d80aac191cfd39fab5270afdc6ce3ba1bc33d10dfc66d57c470968686711b92258f9c1a4b51873f3f1d6024a9ffe5ad797680c73dd7cf092bf198908173",
+    "sha512": "aedff2a998162a43e258c3ab68e1ea8af9b0734bf0519def2f8724109532d17a68b40684847bad9f25996b6eb95e937d26642f6b6aaa4596be7d89dec6768912",
     "otaHeaderString": "Telink OTA Image\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
     "manufacturerName": [
       "_TZ3000_qmi1cfuq",
@@ -690,13 +690,13 @@
     ]
   },
   {
-    "fileName": "tlc_switch-1.1.3-950a228d-from_tuya.zigbee",
+    "fileName": "tlc_switch-1.1.3-5832c27c-from_tuya.zigbee",
     "fileVersion": 4294967295,
-    "fileSize": 153618,
-    "url": "https://github.com/Ledfoot775/tuya-zigbee-switch/raw/6dff066c1525c2d4f955235582ba574a7d1b5363/bin/end_device/MODULE_TUYA_NOVATO_QS_S05_TS0011_END_DEVICE/tlc_switch-1.1.3-950a228d-from_tuya.zigbee",
+    "fileSize": 153746,
+    "url": "https://github.com/Ledfoot775/tuya-zigbee-switch/raw/refs/heads/moes-battery-remotes/bin/end_device/MODULE_TUYA_NOVATO_QS_S05_TS0011_END_DEVICE/tlc_switch-1.1.3-5832c27c-from_tuya.zigbee",
     "imageType": 54179,
     "manufacturerCode": 4417,
-    "sha512": "93d694dc5805a04dfbba5fdd3b81f923ac0de0912f702bb043d83da680d36b1ffedd28d5cd08b6d594b922514a340a5bcf59908d5de609ff7e024ea2f82d2d06",
+    "sha512": "f801cb36427eae2aba357efcc7ae47d75213e6ed8371901c61975b1a7f08c7b69bda494ab4a6bd66ec07b6a1891828ca5f513bc99fad89ee3411c811f921cc29",
     "otaHeaderString": "Telink OTA Image\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
     "manufacturerName": [
       "_TZ3000_qmi1cfuq",
@@ -704,13 +704,13 @@
     ]
   },
   {
-    "fileName": "tlc_switch-1.1.3-950a228d.zigbee",
-    "fileVersion": 285421594,
-    "fileSize": 153618,
-    "url": "https://github.com/Ledfoot775/tuya-zigbee-switch/raw/6dff066c1525c2d4f955235582ba574a7d1b5363/bin/end_device/MODULE_TUYA_NOVATO_TS0011_END_DEVICE/tlc_switch-1.1.3-950a228d.zigbee",
+    "fileName": "tlc_switch-1.1.3-5832c27c.zigbee",
+    "fileVersion": 285421598,
+    "fileSize": 153746,
+    "url": "https://github.com/Ledfoot775/tuya-zigbee-switch/raw/refs/heads/moes-battery-remotes/bin/end_device/MODULE_TUYA_NOVATO_TS0011_END_DEVICE/tlc_switch-1.1.3-5832c27c.zigbee",
     "imageType": 45593,
     "manufacturerCode": 4417,
-    "sha512": "5bcf916628650886cf4659cd0f6a4a2c79297b19b26247132996efa1c50f9dd09b4b274934fff6e441137d1ebf3be82b1835d814d6e01cefffae3e6dc8595dc0",
+    "sha512": "96b487030021627dee4ca0d60a610c7841c03b5f956ab5d9edeb7bfd769e0fc2adb92e941a21e59302d922f87c73366e819eefa0ce2cd435c949df99d8b1941f",
     "otaHeaderString": "Telink OTA Image\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
     "manufacturerName": [
       "_TZ3000_30jqysvd",
@@ -718,13 +718,13 @@
     ]
   },
   {
-    "fileName": "tlc_switch-1.1.3-950a228d.zigbee",
-    "fileVersion": 285421594,
-    "fileSize": 153650,
-    "url": "https://github.com/Ledfoot775/tuya-zigbee-switch/raw/6dff066c1525c2d4f955235582ba574a7d1b5363/bin/end_device/MODULE_TUYA_NOVATO_TS0012_END_DEVICE/tlc_switch-1.1.3-950a228d.zigbee",
+    "fileName": "tlc_switch-1.1.3-5832c27c.zigbee",
+    "fileVersion": 285421598,
+    "fileSize": 153762,
+    "url": "https://github.com/Ledfoot775/tuya-zigbee-switch/raw/refs/heads/moes-battery-remotes/bin/end_device/MODULE_TUYA_NOVATO_TS0012_END_DEVICE/tlc_switch-1.1.3-5832c27c.zigbee",
     "imageType": 45590,
     "manufacturerCode": 4417,
-    "sha512": "3797a18a35f4c856335e054dc8db0d3ae49dc8d7244377a3d4216434bc64927b8f255692485233e052dead7d6d3b46fa7b0296fbac426579fb390972925bff65",
+    "sha512": "2ca43b8e8d62ca60f0280ecb4caa23d76a153208ce84e62a5ad7248a408742b9fbf1c3005eb1d7540cd54b0ad147c2b50ef3a66637f39ae1ac2c16037bd505f8",
     "otaHeaderString": "Telink OTA Image\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
     "manufacturerName": [
       "_TZ3000_c4muk4ys",
@@ -732,13 +732,13 @@
     ]
   },
   {
-    "fileName": "tlc_switch-1.1.3-950a228d-from_tuya.zigbee",
+    "fileName": "tlc_switch-1.1.3-5832c27c-from_tuya.zigbee",
     "fileVersion": 4294967295,
-    "fileSize": 153650,
-    "url": "https://github.com/Ledfoot775/tuya-zigbee-switch/raw/6dff066c1525c2d4f955235582ba574a7d1b5363/bin/end_device/MODULE_TUYA_NOVATO_TS0012_END_DEVICE/tlc_switch-1.1.3-950a228d-from_tuya.zigbee",
+    "fileSize": 153762,
+    "url": "https://github.com/Ledfoot775/tuya-zigbee-switch/raw/refs/heads/moes-battery-remotes/bin/end_device/MODULE_TUYA_NOVATO_TS0012_END_DEVICE/tlc_switch-1.1.3-5832c27c-from_tuya.zigbee",
     "imageType": 54179,
     "manufacturerCode": 4417,
-    "sha512": "08d3cb45250909bb25c2c6970ac318236207cd2eb338bf1b999d26255344530451092dad434cbef05c7682f182eef9589598f54288e1ad25eb12dc6d767a1d04",
+    "sha512": "3309f53f42b36fafb56aaf61a3e6751e554e68b0061808bb6d71e1fe025148876b49d6fbeab02db01349b99ec8a220253d91423455382eefd6513e6239cb75af",
     "otaHeaderString": "Telink OTA Image\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
     "manufacturerName": [
       "_TZ3000_c4muk4ys",
@@ -746,13 +746,13 @@
     ]
   },
   {
-    "fileName": "tlc_switch-1.1.3-950a228d.zigbee",
-    "fileVersion": 285421594,
-    "fileSize": 153618,
-    "url": "https://github.com/Ledfoot775/tuya-zigbee-switch/raw/6dff066c1525c2d4f955235582ba574a7d1b5363/bin/end_device/REMOTE_HOBEIAN_BUTTON_TS0001_END_DEVICE/tlc_switch-1.1.3-950a228d.zigbee",
+    "fileName": "tlc_switch-1.1.3-5832c27c.zigbee",
+    "fileVersion": 285421598,
+    "fileSize": 153746,
+    "url": "https://github.com/Ledfoot775/tuya-zigbee-switch/raw/refs/heads/moes-battery-remotes/bin/end_device/REMOTE_HOBEIAN_BUTTON_TS0001_END_DEVICE/tlc_switch-1.1.3-5832c27c.zigbee",
     "imageType": 47002,
     "manufacturerCode": 4417,
-    "sha512": "e1f450075240fe68406d50b97ac78bedc728bb26ca23699d0dd1b680c5a71b552829d0bc2bfac63368433031496252cb7a79d93fcdb925073ef38294ba75d33e",
+    "sha512": "523eaff4ee84a79bc84e5052e684173b6750727f9601b3b36997afb240e1c8102c80ef8ebda91125659e0c4cb166787c2a0c5b9f8c4bd06fb6868b4d5a4784f6",
     "otaHeaderString": "Telink OTA Image\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
     "manufacturerName": [
       "HOBEIAN",
@@ -760,13 +760,13 @@
     ]
   },
   {
-    "fileName": "tlc_switch-1.1.3-950a228d-from_tuya.zigbee",
+    "fileName": "tlc_switch-1.1.3-5832c27c-from_tuya.zigbee",
     "fileVersion": 4294967295,
-    "fileSize": 153618,
-    "url": "https://github.com/Ledfoot775/tuya-zigbee-switch/raw/6dff066c1525c2d4f955235582ba574a7d1b5363/bin/end_device/REMOTE_HOBEIAN_BUTTON_TS0001_END_DEVICE/tlc_switch-1.1.3-950a228d-from_tuya.zigbee",
+    "fileSize": 153746,
+    "url": "https://github.com/Ledfoot775/tuya-zigbee-switch/raw/refs/heads/moes-battery-remotes/bin/end_device/REMOTE_HOBEIAN_BUTTON_TS0001_END_DEVICE/tlc_switch-1.1.3-5832c27c-from_tuya.zigbee",
     "imageType": 54179,
     "manufacturerCode": 4417,
-    "sha512": "9758e2e07e8d646eaa2fa4b7e14cd4532235546ba0a24956207f14b1bc24fd8e937092f6ba2766cd36a40b11e2f80a3d9286b9f7a15e1672e53bac1e41a83881",
+    "sha512": "85b5fca162e489bc76ad95ed30d08af473f8cd223a7eb93384321f0974b61116baa7fd0e897e6156fff0be448f671d633a5f829527fa4c955cf6427b9e42a9a1",
     "otaHeaderString": "Telink OTA Image\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
     "manufacturerName": [
       "HOBEIAN",
@@ -774,13 +774,13 @@
     ]
   },
   {
-    "fileName": "tlc_switch-1.1.3-950a228d.zigbee",
-    "fileVersion": 285421594,
-    "fileSize": 153650,
-    "url": "https://github.com/Ledfoot775/tuya-zigbee-switch/raw/6dff066c1525c2d4f955235582ba574a7d1b5363/bin/end_device/REMOTE_HOBEIAN_TS0044_END_DEVICE/tlc_switch-1.1.3-950a228d.zigbee",
+    "fileName": "tlc_switch-1.1.3-5832c27c.zigbee",
+    "fileVersion": 285421598,
+    "fileSize": 153762,
+    "url": "https://github.com/Ledfoot775/tuya-zigbee-switch/raw/refs/heads/moes-battery-remotes/bin/end_device/REMOTE_HOBEIAN_TS0044_END_DEVICE/tlc_switch-1.1.3-5832c27c.zigbee",
     "imageType": 43628,
     "manufacturerCode": 4417,
-    "sha512": "ca3853b3acfc3c9253103a6586f77c656b3f27315504c31ed94852c6809ca83dbf91a884455ddc6fea9f4be731de2a3629f71eab77cf436f571f6850ef033a93",
+    "sha512": "cccc9e26040c185194840e3f760b2651279186143eb59b7e7424dd961446e99013f348235d918dc1f8a32865c35d6c6a7d97db1bc9d2874df4bb2e1b39743d23",
     "otaHeaderString": "Telink OTA Image\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
     "manufacturerName": [
       "_TZ3000_bgtzm4ny",
@@ -788,13 +788,13 @@
     ]
   },
   {
-    "fileName": "tlc_switch-1.1.3-950a228d-from_tuya.zigbee",
+    "fileName": "tlc_switch-1.1.3-5832c27c-from_tuya.zigbee",
     "fileVersion": 4294967295,
-    "fileSize": 153650,
-    "url": "https://github.com/Ledfoot775/tuya-zigbee-switch/raw/6dff066c1525c2d4f955235582ba574a7d1b5363/bin/end_device/REMOTE_HOBEIAN_TS0044_END_DEVICE/tlc_switch-1.1.3-950a228d-from_tuya.zigbee",
+    "fileSize": 153762,
+    "url": "https://github.com/Ledfoot775/tuya-zigbee-switch/raw/refs/heads/moes-battery-remotes/bin/end_device/REMOTE_HOBEIAN_TS0044_END_DEVICE/tlc_switch-1.1.3-5832c27c-from_tuya.zigbee",
     "imageType": 54179,
     "manufacturerCode": 4417,
-    "sha512": "eafb5590d0cdc14d2c76230bce2a0fcc43d29080ae21ccb7a3f9f2cba0509993cd206a2500ca4e3e3ff07ceed907153c869f3c9cf50c6c01f37209836596d2b2",
+    "sha512": "7d9246201f3f5713f3d4703a1485e2dccc4b58942999edc39dae83ac517e9469809460a5ad5649ba1330f1aec27bb41dc928ce6c31a2d0c6fcca406e94e3bef5",
     "otaHeaderString": "Telink OTA Image\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
     "manufacturerName": [
       "_TZ3000_bgtzm4ny",
@@ -802,13 +802,13 @@
     ]
   },
   {
-    "fileName": "tlc_switch-1.1.3-950a228d.zigbee",
-    "fileVersion": 285421594,
-    "fileSize": 153618,
-    "url": "https://github.com/Ledfoot775/tuya-zigbee-switch/raw/6dff066c1525c2d4f955235582ba574a7d1b5363/bin/end_device/REMOTE_IHSENO_BUTTON_TS0041_END_DEVICE/tlc_switch-1.1.3-950a228d.zigbee",
+    "fileName": "tlc_switch-1.1.3-5832c27c.zigbee",
+    "fileVersion": 285421598,
+    "fileSize": 153730,
+    "url": "https://github.com/Ledfoot775/tuya-zigbee-switch/raw/refs/heads/moes-battery-remotes/bin/end_device/REMOTE_IHSENO_BUTTON_TS0041_END_DEVICE/tlc_switch-1.1.3-5832c27c.zigbee",
     "imageType": 47002,
     "manufacturerCode": 4417,
-    "sha512": "7be3deba5a614a05566c23d145502d78d1c182b52a38f25e00c4b0acb8428bd1357b65a285d5f797006e520d24cb7c3f466ef58b4640e2e02e3a936f96045520",
+    "sha512": "aec5e1204b7ff1da3905c8b0e89f983bd0d9d703c053ccbe1206b9b1027d355cb25817565b58806239f5d1845317cb215bb3c1b9c60666db95d4da9871d19adb",
     "otaHeaderString": "Telink OTA Image\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
     "manufacturerName": [
       "_TZ3000_fa9mlvja",
@@ -816,13 +816,13 @@
     ]
   },
   {
-    "fileName": "tlc_switch-1.1.3-950a228d-from_tuya.zigbee",
+    "fileName": "tlc_switch-1.1.3-5832c27c-from_tuya.zigbee",
     "fileVersion": 4294967295,
-    "fileSize": 153618,
-    "url": "https://github.com/Ledfoot775/tuya-zigbee-switch/raw/6dff066c1525c2d4f955235582ba574a7d1b5363/bin/end_device/REMOTE_IHSENO_BUTTON_TS0041_END_DEVICE/tlc_switch-1.1.3-950a228d-from_tuya.zigbee",
+    "fileSize": 153730,
+    "url": "https://github.com/Ledfoot775/tuya-zigbee-switch/raw/refs/heads/moes-battery-remotes/bin/end_device/REMOTE_IHSENO_BUTTON_TS0041_END_DEVICE/tlc_switch-1.1.3-5832c27c-from_tuya.zigbee",
     "imageType": 54179,
     "manufacturerCode": 4417,
-    "sha512": "8f55afc38252fe61f7862f5ab6a5e7eeaa1eb86a4498ef65c3e1099495f7aae34f9ef998a96ceefc43d4cb28c0f942ee20b5b3df6a45501133475b9911dddad4",
+    "sha512": "32682154b2efd05a5a60792f1aa516afa0a72a65cd88e7cbf7bbbaadcc9406cd9dded351aaec70d465cb2d76d781d5cd675c76699e6f62019c27d391b95268f2",
     "otaHeaderString": "Telink OTA Image\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
     "manufacturerName": [
       "_TZ3000_fa9mlvja",
@@ -830,13 +830,13 @@
     ]
   },
   {
-    "fileName": "tlc_switch-1.1.3-950a228d.zigbee",
-    "fileVersion": 285421594,
-    "fileSize": 153634,
-    "url": "https://github.com/Ledfoot775/tuya-zigbee-switch/raw/6dff066c1525c2d4f955235582ba574a7d1b5363/bin/end_device/REMOTE_IHSENO_TS0044_END_DEVICE/tlc_switch-1.1.3-950a228d.zigbee",
+    "fileName": "tlc_switch-1.1.3-5832c27c.zigbee",
+    "fileVersion": 285421598,
+    "fileSize": 153746,
+    "url": "https://github.com/Ledfoot775/tuya-zigbee-switch/raw/refs/heads/moes-battery-remotes/bin/end_device/REMOTE_IHSENO_TS0044_END_DEVICE/tlc_switch-1.1.3-5832c27c.zigbee",
     "imageType": 43563,
     "manufacturerCode": 4417,
-    "sha512": "14b4265a11099ee34b74216bb8b03a0a07546ae4c8194c224f13e13ab55e9c9f992c815ab439f3db9897dabba486ef4da5ab7559be4b88f8dfb22d5c646aebe4",
+    "sha512": "cb2462de974215703add37de0cd2819522c0c1358b633c95743e441e76d37ea8c8e47641d3762757029405e313571d96fde55e0bae346d571a9d3b50534e2592",
     "otaHeaderString": "Telink OTA Image\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
     "manufacturerName": [
       "_TZ3000_mh9px7cq",
@@ -844,13 +844,13 @@
     ]
   },
   {
-    "fileName": "tlc_switch-1.1.3-950a228d-from_tuya.zigbee",
+    "fileName": "tlc_switch-1.1.3-5832c27c-from_tuya.zigbee",
     "fileVersion": 4294967295,
-    "fileSize": 153634,
-    "url": "https://github.com/Ledfoot775/tuya-zigbee-switch/raw/6dff066c1525c2d4f955235582ba574a7d1b5363/bin/end_device/REMOTE_IHSENO_TS0044_END_DEVICE/tlc_switch-1.1.3-950a228d-from_tuya.zigbee",
+    "fileSize": 153746,
+    "url": "https://github.com/Ledfoot775/tuya-zigbee-switch/raw/refs/heads/moes-battery-remotes/bin/end_device/REMOTE_IHSENO_TS0044_END_DEVICE/tlc_switch-1.1.3-5832c27c-from_tuya.zigbee",
     "imageType": 54179,
     "manufacturerCode": 4417,
-    "sha512": "a3a118a39554f990f98de32439086545e63a11704f1fa2e4b6a50d05f963cedcdd415ecd1cbf4b679021bd136b75360e5db86eeb8e074e831d7ec7b70f1c7ac9",
+    "sha512": "1f88bc95f0603c5467ad8cf0eced6e557da79cfd16f56f1b2d54ed6a1799e3829ad8839e73971527a7702bc5ac5a20e2ad63fa8f9f9b25ec3ff5351ead685763",
     "otaHeaderString": "Telink OTA Image\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
     "manufacturerName": [
       "_TZ3000_mh9px7cq",
@@ -858,13 +858,13 @@
     ]
   },
   {
-    "fileName": "tlc_switch-1.1.3-950a228d.zigbee",
-    "fileVersion": 285421594,
-    "fileSize": 153650,
-    "url": "https://github.com/Ledfoot775/tuya-zigbee-switch/raw/6dff066c1525c2d4f955235582ba574a7d1b5363/bin/end_device/REMOTE_IHSENO_TS0046_END_DEVICE/tlc_switch-1.1.3-950a228d.zigbee",
+    "fileName": "tlc_switch-1.1.3-5832c27c.zigbee",
+    "fileVersion": 285421598,
+    "fileSize": 153762,
+    "url": "https://github.com/Ledfoot775/tuya-zigbee-switch/raw/refs/heads/moes-battery-remotes/bin/end_device/REMOTE_IHSENO_TS0046_END_DEVICE/tlc_switch-1.1.3-5832c27c.zigbee",
     "imageType": 43563,
     "manufacturerCode": 4417,
-    "sha512": "b732ab8f22fb967bee241c6a0adc065e5f5fd17116bae4196f5583cc746c94df7600d3354392553339591ea10dfbb3af3c20db4784ad5d62d66609039834194f",
+    "sha512": "8b689ac429d7134711ea2b5f5ae1764144389122f456a678e2bc630c802f1e124bbb2660eda85ce8f58c261e25a929b8254418cbb897525731c8d61c62b77c16",
     "otaHeaderString": "Telink OTA Image\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
     "manufacturerName": [
       "_TZ3000_nrfkrgf4",
@@ -872,13 +872,13 @@
     ]
   },
   {
-    "fileName": "tlc_switch-1.1.3-950a228d-from_tuya.zigbee",
+    "fileName": "tlc_switch-1.1.3-5832c27c-from_tuya.zigbee",
     "fileVersion": 4294967295,
-    "fileSize": 153650,
-    "url": "https://github.com/Ledfoot775/tuya-zigbee-switch/raw/6dff066c1525c2d4f955235582ba574a7d1b5363/bin/end_device/REMOTE_IHSENO_TS0046_END_DEVICE/tlc_switch-1.1.3-950a228d-from_tuya.zigbee",
+    "fileSize": 153762,
+    "url": "https://github.com/Ledfoot775/tuya-zigbee-switch/raw/refs/heads/moes-battery-remotes/bin/end_device/REMOTE_IHSENO_TS0046_END_DEVICE/tlc_switch-1.1.3-5832c27c-from_tuya.zigbee",
     "imageType": 54179,
     "manufacturerCode": 4417,
-    "sha512": "80f4c72d7361aab35e450f0fea1b9263ecdedbf7bec3113a78e575adf6024f5aa7ff5f7e8be1e90283cf05e151af0747c294fd2ed644ff950aa178d04c82e610",
+    "sha512": "4160ef8fdf966e73924ad869b4a337fcda570162d0113b552c452c4ed8c5d600518833228f02a943d16c7b61572263d1939d9a0b162deea9e642517e474b178c",
     "otaHeaderString": "Telink OTA Image\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
     "manufacturerName": [
       "_TZ3000_nrfkrgf4",
@@ -886,13 +886,13 @@
     ]
   },
   {
-    "fileName": "tlc_switch-1.1.3-950a228d.zigbee",
-    "fileVersion": 285421594,
-    "fileSize": 179106,
-    "url": "https://github.com/Ledfoot775/tuya-zigbee-switch/raw/6dff066c1525c2d4f955235582ba574a7d1b5363/bin/end_device/REMOTE_LIDL_BUTTON_TS004F_END_DEVICE/tlc_switch-1.1.3-950a228d.zigbee",
+    "fileName": "tlc_switch-1.1.3-5832c27c.zigbee",
+    "fileVersion": 285421598,
+    "fileSize": 179190,
+    "url": "https://github.com/Ledfoot775/tuya-zigbee-switch/raw/refs/heads/moes-battery-remotes/bin/end_device/REMOTE_LIDL_BUTTON_TS004F_END_DEVICE/tlc_switch-1.1.3-5832c27c.zigbee",
     "imageType": 45635,
     "manufacturerCode": 4169,
-    "sha512": "fad08a509ca9ce7a44f11b25c1bd32703affdcbcf3807a9d058589145d3a49f5288b3bbb18031025d551a43132379ef9e074ac95d25d4d02d23527902fcfd0d8",
+    "sha512": "d433c578275d315a808f75dea62c7c8f879c041dc60769bef4ddf9de5f5c9369d89c49d29f28e4f5a0e57c665f8e288c6d79ba670f31c54a7b5cd7ddc0a1ce2c",
     "otaHeaderString": "Custom zigbee firmware\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
     "manufacturerName": [
       "_TZ3000_rco1yzb1",
@@ -900,13 +900,13 @@
     ]
   },
   {
-    "fileName": "tlc_switch-1.1.3-950a228d.zigbee",
-    "fileVersion": 285421594,
-    "fileSize": 179126,
-    "url": "https://github.com/Ledfoot775/tuya-zigbee-switch/raw/6dff066c1525c2d4f955235582ba574a7d1b5363/bin/end_device/REMOTE_MOES_SWITCH_A_TS0041_END_DEVICE/tlc_switch-1.1.3-950a228d.zigbee",
+    "fileName": "tlc_switch-1.1.3-5832c27c.zigbee",
+    "fileVersion": 285421598,
+    "fileSize": 179194,
+    "url": "https://github.com/Ledfoot775/tuya-zigbee-switch/raw/refs/heads/moes-battery-remotes/bin/end_device/REMOTE_MOES_SWITCH_A_TS0041_END_DEVICE/tlc_switch-1.1.3-5832c27c.zigbee",
     "imageType": 45638,
     "manufacturerCode": 4169,
-    "sha512": "074c6b46c57a7372e2403263d2ceb508c550329e1cb735d77bc9db69877742523b78c934138787f1d8428191ff3f75c4e2e342e08dc3cb97f0bc05a3f9a1ff32",
+    "sha512": "febce1b50fc45ac9df0443ade68580b08717d116fc473a2f66f582933cb5f7597acce823a7e0e6524924bc8a661c3dbdebef1d3e2f2d425831e2ace8159761f5",
     "otaHeaderString": "Custom zigbee firmware\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
     "manufacturerName": [
       "_TZ3000_axpdxqgu",
@@ -914,13 +914,13 @@
     ]
   },
   {
-    "fileName": "tlc_switch-1.1.3-950a228d.zigbee",
-    "fileVersion": 285421594,
-    "fileSize": 179158,
-    "url": "https://github.com/Ledfoot775/tuya-zigbee-switch/raw/6dff066c1525c2d4f955235582ba574a7d1b5363/bin/end_device/REMOTE_MOES_SWITCH_A_TS0042_END_DEVICE/tlc_switch-1.1.3-950a228d.zigbee",
+    "fileName": "tlc_switch-1.1.3-5832c27c.zigbee",
+    "fileVersion": 285421598,
+    "fileSize": 179178,
+    "url": "https://github.com/Ledfoot775/tuya-zigbee-switch/raw/refs/heads/moes-battery-remotes/bin/end_device/REMOTE_MOES_SWITCH_A_TS0042_END_DEVICE/tlc_switch-1.1.3-5832c27c.zigbee",
     "imageType": 45635,
     "manufacturerCode": 4169,
-    "sha512": "9b2c01e4e6d229b7c2fbe1d4b7daea2320786f80005f7c094ae5218ba7d3116e3a55eb90b74a6614166aaebe1eafcbe0f2cfdb2e1b29674f562585e8937bbeb8",
+    "sha512": "92ee0793037520f3634c55215527b8a983bd4bb58cd834fb46b1dcc52253bcbf3d6ed99637de948b40f86b8eaa8ef9e1544d26fe1c290e00f45d8aada5da6114",
     "otaHeaderString": "Custom zigbee firmware\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
     "manufacturerName": [
       "_TZ3000_5e235jpa",
@@ -928,13 +928,13 @@
     ]
   },
   {
-    "fileName": "tlc_switch-1.1.3-950a228d.zigbee",
-    "fileVersion": 285421594,
-    "fileSize": 179150,
-    "url": "https://github.com/Ledfoot775/tuya-zigbee-switch/raw/6dff066c1525c2d4f955235582ba574a7d1b5363/bin/end_device/REMOTE_MOES_SWITCH_A_TS0043_END_DEVICE/tlc_switch-1.1.3-950a228d.zigbee",
+    "fileName": "tlc_switch-1.1.3-5832c27c.zigbee",
+    "fileVersion": 285421598,
+    "fileSize": 179190,
+    "url": "https://github.com/Ledfoot775/tuya-zigbee-switch/raw/refs/heads/moes-battery-remotes/bin/end_device/REMOTE_MOES_SWITCH_A_TS0043_END_DEVICE/tlc_switch-1.1.3-5832c27c.zigbee",
     "imageType": 45633,
     "manufacturerCode": 4169,
-    "sha512": "ec56f6ba1337fde71ff04520238e72e9c02b8bce6bdb84b0ad453bfc90a52719e60951b7ad8404305a97366ec32908b044079ec1c8429848686e569253e5ed8f",
+    "sha512": "fc3b1abab7540379f7a813aafa85b95c2e5f47d344870360aba99942d41cb85ae7aa72986b5e0e22bebc55e2c26ef10eabd7e7872787d19224ea65b6009b9269",
     "otaHeaderString": "Custom zigbee firmware\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
     "manufacturerName": [
       "_TZ3000_gbm10jnj",
@@ -942,13 +942,13 @@
     ]
   },
   {
-    "fileName": "tlc_switch-1.1.3-950a228d.zigbee",
-    "fileVersion": 285421594,
-    "fileSize": 179090,
-    "url": "https://github.com/Ledfoot775/tuya-zigbee-switch/raw/6dff066c1525c2d4f955235582ba574a7d1b5363/bin/end_device/REMOTE_MOES_SWITCH_A_TS0044_END_DEVICE/tlc_switch-1.1.3-950a228d.zigbee",
+    "fileName": "tlc_switch-1.1.3-5832c27c.zigbee",
+    "fileVersion": 285421598,
+    "fileSize": 179226,
+    "url": "https://github.com/Ledfoot775/tuya-zigbee-switch/raw/refs/heads/moes-battery-remotes/bin/end_device/REMOTE_MOES_SWITCH_A_TS0044_END_DEVICE/tlc_switch-1.1.3-5832c27c.zigbee",
     "imageType": 45634,
     "manufacturerCode": 4169,
-    "sha512": "58ab577f16a2442f913e05d21d2b76feb78bc63473c066ca3c0b3edb4263772f39eb7e93158f62809460cabe854c559ad3b4177caafb5d57ad64cc9e5117c3cd",
+    "sha512": "6e5a67c21c0fe9de6e0034aebae7a35a2020b6ddd4a6e5260450e82f25444a54e7d12b5d242f9a20f3a65bd9d0d1d3ae356d54e85d486e0dc3921804e36a79eb",
     "otaHeaderString": "Custom zigbee firmware\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
     "manufacturerName": [
       "_TZ3000_a4xycprs",
@@ -956,13 +956,13 @@
     ]
   },
   {
-    "fileName": "tlc_switch-1.1.3-950a228d.zigbee",
-    "fileVersion": 285421594,
-    "fileSize": 153650,
-    "url": "https://github.com/Ledfoot775/tuya-zigbee-switch/raw/6dff066c1525c2d4f955235582ba574a7d1b5363/bin/end_device/REMOTE_MOES_SWITCH_TS0044_END_DEVICE/tlc_switch-1.1.3-950a228d.zigbee",
+    "fileName": "tlc_switch-1.1.3-5832c27c.zigbee",
+    "fileVersion": 285421598,
+    "fileSize": 153778,
+    "url": "https://github.com/Ledfoot775/tuya-zigbee-switch/raw/refs/heads/moes-battery-remotes/bin/end_device/REMOTE_MOES_SWITCH_TS0044_END_DEVICE/tlc_switch-1.1.3-5832c27c.zigbee",
     "imageType": 43572,
     "manufacturerCode": 4417,
-    "sha512": "7def4944f0820db0af6a7ad2bbdafc8cb8dd05a62a3f1d9d521017c4a3509c8ac3fb655ea666e673862807d0e44ed0575c89114883ad7e7fd6590a025f6e703f",
+    "sha512": "020af35ede84c3d27bb83e66a4deb6dc605cc5ed593ec8c4c9ca64b36c8ea9fd327cecf6d6566d27370d2556bf1e2b3abc6a552a9debfdc5d7341a8d97f972ba",
     "otaHeaderString": "Telink OTA Image\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
     "manufacturerName": [
       "_TZ3000_zgyzgdua",
@@ -970,13 +970,13 @@
     ]
   },
   {
-    "fileName": "tlc_switch-1.1.3-950a228d-from_tuya.zigbee",
+    "fileName": "tlc_switch-1.1.3-5832c27c-from_tuya.zigbee",
     "fileVersion": 4294967295,
-    "fileSize": 153650,
-    "url": "https://github.com/Ledfoot775/tuya-zigbee-switch/raw/6dff066c1525c2d4f955235582ba574a7d1b5363/bin/end_device/REMOTE_MOES_SWITCH_TS0044_END_DEVICE/tlc_switch-1.1.3-950a228d-from_tuya.zigbee",
+    "fileSize": 153778,
+    "url": "https://github.com/Ledfoot775/tuya-zigbee-switch/raw/refs/heads/moes-battery-remotes/bin/end_device/REMOTE_MOES_SWITCH_TS0044_END_DEVICE/tlc_switch-1.1.3-5832c27c-from_tuya.zigbee",
     "imageType": 54179,
     "manufacturerCode": 4417,
-    "sha512": "3fd45b16c73ecb8aad34ec709e8a68e0e22073c3f79b314d5ef3730c6b7efd549e4661506c82e6a7d0e8799cef6824d28ec82220b23db32b99ce301d88dfccd3",
+    "sha512": "cab4ad2ee0d72648bab88ff1d0510c519291639ea880fa9a8137cd69b507ef9d0f2d493449c314616eb7d76fde10bcc175795e17cec65a038346faf41c9661c7",
     "otaHeaderString": "Telink OTA Image\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
     "manufacturerName": [
       "_TZ3000_zgyzgdua",
@@ -984,13 +984,13 @@
     ]
   },
   {
-    "fileName": "tlc_switch-1.1.3-950a228d.zigbee",
-    "fileVersion": 285421594,
-    "fileSize": 153618,
-    "url": "https://github.com/Ledfoot775/tuya-zigbee-switch/raw/6dff066c1525c2d4f955235582ba574a7d1b5363/bin/end_device/REMOTE_TUYA_BUTTON_TS0041_END_DEVICE/tlc_switch-1.1.3-950a228d.zigbee",
+    "fileName": "tlc_switch-1.1.3-5832c27c.zigbee",
+    "fileVersion": 285421598,
+    "fileSize": 153746,
+    "url": "https://github.com/Ledfoot775/tuya-zigbee-switch/raw/refs/heads/moes-battery-remotes/bin/end_device/REMOTE_TUYA_BUTTON_TS0041_END_DEVICE/tlc_switch-1.1.3-5832c27c.zigbee",
     "imageType": 45636,
     "manufacturerCode": 4417,
-    "sha512": "fdd91dadffd89fd7563d3822d7cc639f2f5d35688660f03cb4ab88afe183f9b4d3055ab0010d60a38d8677b8ff428f1acf710ba9d04fadc302ab6a3e96a8dd06",
+    "sha512": "0d500a3645b9ad55c22b7ed0da38fdce175aad35bfaf40e99a7059e7030a07928eb9fdb54b2cd38327c6a32e87dbbfcb6fcd15e750d4a41adb6de83bab0cffb6",
     "otaHeaderString": "Telink OTA Image\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
     "manufacturerName": [
       "_TZ3000_mrpevh8p",
@@ -998,13 +998,13 @@
     ]
   },
   {
-    "fileName": "tlc_switch-1.1.3-950a228d-from_tuya.zigbee",
+    "fileName": "tlc_switch-1.1.3-5832c27c-from_tuya.zigbee",
     "fileVersion": 4294967295,
-    "fileSize": 153618,
-    "url": "https://github.com/Ledfoot775/tuya-zigbee-switch/raw/6dff066c1525c2d4f955235582ba574a7d1b5363/bin/end_device/REMOTE_TUYA_BUTTON_TS0041_END_DEVICE/tlc_switch-1.1.3-950a228d-from_tuya.zigbee",
+    "fileSize": 153746,
+    "url": "https://github.com/Ledfoot775/tuya-zigbee-switch/raw/refs/heads/moes-battery-remotes/bin/end_device/REMOTE_TUYA_BUTTON_TS0041_END_DEVICE/tlc_switch-1.1.3-5832c27c-from_tuya.zigbee",
     "imageType": 54179,
     "manufacturerCode": 4417,
-    "sha512": "070b9761b2369b0d513bfaa156896c63a829b2a0f4d31dff74f5c17cbe92dd727ce39773d747d9d31bc6ceeaeddf74fcb90589acae9cc63e6ee8042878e38187",
+    "sha512": "769f265e7114de34b58a283a4f302fe1331b7c4f2b87e7aef427ef166bcb1b8658003dcf836d36351a47c864cd9f751b070257faffe138cdc4e59082edbc0a1b",
     "otaHeaderString": "Telink OTA Image\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
     "manufacturerName": [
       "_TZ3000_mrpevh8p",
@@ -1012,13 +1012,13 @@
     ]
   },
   {
-    "fileName": "tlc_switch-1.1.3-950a228d.zigbee",
-    "fileVersion": 285421594,
-    "fileSize": 153618,
-    "url": "https://github.com/Ledfoot775/tuya-zigbee-switch/raw/6dff066c1525c2d4f955235582ba574a7d1b5363/bin/end_device/REMOTE_TUYA_BUTTON_TS0041_2_END_DEVICE/tlc_switch-1.1.3-950a228d.zigbee",
+    "fileName": "tlc_switch-1.1.3-5832c27c.zigbee",
+    "fileVersion": 285421598,
+    "fileSize": 153746,
+    "url": "https://github.com/Ledfoot775/tuya-zigbee-switch/raw/refs/heads/moes-battery-remotes/bin/end_device/REMOTE_TUYA_BUTTON_TS0041_2_END_DEVICE/tlc_switch-1.1.3-5832c27c.zigbee",
     "imageType": 45636,
     "manufacturerCode": 4417,
-    "sha512": "82d0350d8e93c62dd33fbb2ecc0da584d274e31ef4c94ab6cd6ac56e1731710b923bad4d41190ab9866745c2c98a5b2f7f520b2073be9a5e525da434413a18a9",
+    "sha512": "2964aaa886733d4b2da092afdac55fd64df5ccd09b2c2e6b5a2ac8f75887f85ce5bdb18746274cc9a605ef331dbd19820f9ce18b56ccb262540e82e3ca0989bc",
     "otaHeaderString": "Telink OTA Image\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
     "manufacturerName": [
       "_TZ3000_yj6k7vfo",
@@ -1026,13 +1026,13 @@
     ]
   },
   {
-    "fileName": "tlc_switch-1.1.3-950a228d-from_tuya.zigbee",
+    "fileName": "tlc_switch-1.1.3-5832c27c-from_tuya.zigbee",
     "fileVersion": 4294967295,
-    "fileSize": 153618,
-    "url": "https://github.com/Ledfoot775/tuya-zigbee-switch/raw/6dff066c1525c2d4f955235582ba574a7d1b5363/bin/end_device/REMOTE_TUYA_BUTTON_TS0041_2_END_DEVICE/tlc_switch-1.1.3-950a228d-from_tuya.zigbee",
+    "fileSize": 153746,
+    "url": "https://github.com/Ledfoot775/tuya-zigbee-switch/raw/refs/heads/moes-battery-remotes/bin/end_device/REMOTE_TUYA_BUTTON_TS0041_2_END_DEVICE/tlc_switch-1.1.3-5832c27c-from_tuya.zigbee",
     "imageType": 54179,
     "manufacturerCode": 4417,
-    "sha512": "b050f8d6ab92bf423ea8f8225a554b874ffee10866667a4edd4ec0a9c0f09b87c9fe352367d2591cbfebe0ed5346882670ee897fbc397fd77a18742566bf764d",
+    "sha512": "bf483c82868df6ef12435c7437dc782f66fafcfc9ad7e3a446d95968a75d866c268be12a38145e0fe75a30f65cb88768f8abe57a505defed912594813d335f71",
     "otaHeaderString": "Telink OTA Image\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
     "manufacturerName": [
       "_TZ3000_yj6k7vfo",
@@ -1040,13 +1040,13 @@
     ]
   },
   {
-    "fileName": "tlc_switch-1.1.3-950a228d.zigbee",
-    "fileVersion": 285421594,
-    "fileSize": 153618,
-    "url": "https://github.com/Ledfoot775/tuya-zigbee-switch/raw/6dff066c1525c2d4f955235582ba574a7d1b5363/bin/end_device/REMOTE_TUYA_SWITCH_TS0041_END_DEVICE/tlc_switch-1.1.3-950a228d.zigbee",
+    "fileName": "tlc_switch-1.1.3-5832c27c.zigbee",
+    "fileVersion": 285421598,
+    "fileSize": 153746,
+    "url": "https://github.com/Ledfoot775/tuya-zigbee-switch/raw/refs/heads/moes-battery-remotes/bin/end_device/REMOTE_TUYA_SWITCH_TS0041_END_DEVICE/tlc_switch-1.1.3-5832c27c.zigbee",
     "imageType": 45636,
     "manufacturerCode": 4417,
-    "sha512": "bf650fd49134b871abfd469ce48482cd539d952958066e48f297d510b330f25be20fb5cb92b7e680612b28b5152dd93273bfce966ed3192dbd581020b0aca1b7",
+    "sha512": "f29fdce881dcb6bd8aa5826bfd31156ff529f46ace9493741166e281e6481e3f2e2526d377cc0fdb17b006db6972f64f8b85fd5e7edd1bad388e146e89a43f69",
     "otaHeaderString": "Telink OTA Image\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
     "manufacturerName": [
       "_TZ3000_itb0omhv",
@@ -1054,13 +1054,13 @@
     ]
   },
   {
-    "fileName": "tlc_switch-1.1.3-950a228d-from_tuya.zigbee",
+    "fileName": "tlc_switch-1.1.3-5832c27c-from_tuya.zigbee",
     "fileVersion": 4294967295,
-    "fileSize": 153618,
-    "url": "https://github.com/Ledfoot775/tuya-zigbee-switch/raw/6dff066c1525c2d4f955235582ba574a7d1b5363/bin/end_device/REMOTE_TUYA_SWITCH_TS0041_END_DEVICE/tlc_switch-1.1.3-950a228d-from_tuya.zigbee",
+    "fileSize": 153746,
+    "url": "https://github.com/Ledfoot775/tuya-zigbee-switch/raw/refs/heads/moes-battery-remotes/bin/end_device/REMOTE_TUYA_SWITCH_TS0041_END_DEVICE/tlc_switch-1.1.3-5832c27c-from_tuya.zigbee",
     "imageType": 54179,
     "manufacturerCode": 4417,
-    "sha512": "05d317b963bb87700cb81941140611711ed91c69489f2d6fc18bbdf154659f6fd177e7d7fe002c9547542f2c8e06253ce593a3e4dff2af5c4fd035253cea6a86",
+    "sha512": "64a4d61e049f1f0849e497e00f506f98136a54758f53653ba12c64acdd776738f985f2827d0efa55b0e3fa1e735ec46b04f6670594f9b9dc351d16d9b44ef360",
     "otaHeaderString": "Telink OTA Image\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
     "manufacturerName": [
       "_TZ3000_itb0omhv",
@@ -1068,13 +1068,13 @@
     ]
   },
   {
-    "fileName": "tlc_switch-1.1.3-950a228d.zigbee",
-    "fileVersion": 285421594,
-    "fileSize": 153634,
-    "url": "https://github.com/Ledfoot775/tuya-zigbee-switch/raw/6dff066c1525c2d4f955235582ba574a7d1b5363/bin/end_device/REMOTE_TUYA_SWITCH_TS0042_END_DEVICE/tlc_switch-1.1.3-950a228d.zigbee",
+    "fileName": "tlc_switch-1.1.3-5832c27c.zigbee",
+    "fileVersion": 285421598,
+    "fileSize": 153746,
+    "url": "https://github.com/Ledfoot775/tuya-zigbee-switch/raw/refs/heads/moes-battery-remotes/bin/end_device/REMOTE_TUYA_SWITCH_TS0042_END_DEVICE/tlc_switch-1.1.3-5832c27c.zigbee",
     "imageType": 45637,
     "manufacturerCode": 4417,
-    "sha512": "5f734fd5740a2119948469e433b6341593d3aa0aeb2bd5937c44b1b2bdf1e66be6243ad7d2bcef61e9f3bf9e1a8f215dc21368709c817d4ba6c68a66d27ae2bc",
+    "sha512": "ba11e8381cc19d98cc96bd3ff5cd56239fd7dca10793d4de638e1e668d9b865537dabd809f35848ce05f1e644e390744c3afb65da5728ccf04bcfe0fe11f0a93",
     "otaHeaderString": "Telink OTA Image\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
     "manufacturerName": [
       "_TZ3000_tzvbimpq",
@@ -1082,13 +1082,13 @@
     ]
   },
   {
-    "fileName": "tlc_switch-1.1.3-950a228d-from_tuya.zigbee",
+    "fileName": "tlc_switch-1.1.3-5832c27c-from_tuya.zigbee",
     "fileVersion": 4294967295,
-    "fileSize": 153634,
-    "url": "https://github.com/Ledfoot775/tuya-zigbee-switch/raw/6dff066c1525c2d4f955235582ba574a7d1b5363/bin/end_device/REMOTE_TUYA_SWITCH_TS0042_END_DEVICE/tlc_switch-1.1.3-950a228d-from_tuya.zigbee",
+    "fileSize": 153746,
+    "url": "https://github.com/Ledfoot775/tuya-zigbee-switch/raw/refs/heads/moes-battery-remotes/bin/end_device/REMOTE_TUYA_SWITCH_TS0042_END_DEVICE/tlc_switch-1.1.3-5832c27c-from_tuya.zigbee",
     "imageType": 54179,
     "manufacturerCode": 4417,
-    "sha512": "d9da26125bf7a20355a3d5c72c5f95f308cd562590e761ef8afdd23c5c2fbcd94b83aa8efb7d8e97bcb5aa59eac9e1718f7518c6f1ebf7573782ab1552645a35",
+    "sha512": "0762b1a4804ed08824e0355454b29ea83eedea6992ea57f2fc104edfa8f83796f4beb4885ba576d8781e1df68bd5b8bd4200a126f89155e30253aef3fdd3f479",
     "otaHeaderString": "Telink OTA Image\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
     "manufacturerName": [
       "_TZ3000_tzvbimpq",
@@ -1096,13 +1096,13 @@
     ]
   },
   {
-    "fileName": "tlc_switch-1.1.3-950a228d.zigbee",
-    "fileVersion": 285421594,
-    "fileSize": 153634,
-    "url": "https://github.com/Ledfoot775/tuya-zigbee-switch/raw/6dff066c1525c2d4f955235582ba574a7d1b5363/bin/end_device/REMOTE_TUYA_SWITCH_TS0043_END_DEVICE/tlc_switch-1.1.3-950a228d.zigbee",
+    "fileName": "tlc_switch-1.1.3-5832c27c.zigbee",
+    "fileVersion": 285421598,
+    "fileSize": 153762,
+    "url": "https://github.com/Ledfoot775/tuya-zigbee-switch/raw/refs/heads/moes-battery-remotes/bin/end_device/REMOTE_TUYA_SWITCH_TS0043_END_DEVICE/tlc_switch-1.1.3-5832c27c.zigbee",
     "imageType": 45637,
     "manufacturerCode": 4417,
-    "sha512": "9e6c2ff1421e7c9b6398fdc539d110a1770e0829cd186ecd40a183f4cb5d32f860b01ff23f4d54c2130749eaf8455337b2c9887520ba530fc2d878187d835420",
+    "sha512": "f678af38e51665b390509521d2a9f5b4246e4657d7d7060404edb6e1f6f801757c9b9a99f60897c38513517eed978f216f43d8f5b62172e5e01fa5e87d6fdfd6",
     "otaHeaderString": "Telink OTA Image\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
     "manufacturerName": [
       "_TZ3000_pkeqinnt",
@@ -1110,13 +1110,13 @@
     ]
   },
   {
-    "fileName": "tlc_switch-1.1.3-950a228d-from_tuya.zigbee",
+    "fileName": "tlc_switch-1.1.3-5832c27c-from_tuya.zigbee",
     "fileVersion": 4294967295,
-    "fileSize": 153634,
-    "url": "https://github.com/Ledfoot775/tuya-zigbee-switch/raw/6dff066c1525c2d4f955235582ba574a7d1b5363/bin/end_device/REMOTE_TUYA_SWITCH_TS0043_END_DEVICE/tlc_switch-1.1.3-950a228d-from_tuya.zigbee",
+    "fileSize": 153762,
+    "url": "https://github.com/Ledfoot775/tuya-zigbee-switch/raw/refs/heads/moes-battery-remotes/bin/end_device/REMOTE_TUYA_SWITCH_TS0043_END_DEVICE/tlc_switch-1.1.3-5832c27c-from_tuya.zigbee",
     "imageType": 54179,
     "manufacturerCode": 4417,
-    "sha512": "cf150f131f20946b24f39f83bee33acefaf987a035487ed8cca43da6b74af7544a222b4184cb05822329d13e11a86e3535b397356a21feb1af28a0676cdf827a",
+    "sha512": "2cd05f29c3210a53aea3d6ad5892e7f94838cf79c92daebebb767ea27352449737853a0664040d50357adc131cdb7f62313887b2a1af84186356ea6d32474ecd",
     "otaHeaderString": "Telink OTA Image\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
     "manufacturerName": [
       "_TZ3000_pkeqinnt",
@@ -1124,13 +1124,13 @@
     ]
   },
   {
-    "fileName": "tlc_switch-1.1.3-950a228d.zigbee",
-    "fileVersion": 285421594,
-    "fileSize": 153634,
-    "url": "https://github.com/Ledfoot775/tuya-zigbee-switch/raw/6dff066c1525c2d4f955235582ba574a7d1b5363/bin/end_device/REMOTE_TUYA_SWITCH_TS0043_1_END_DEVICE/tlc_switch-1.1.3-950a228d.zigbee",
+    "fileName": "tlc_switch-1.1.3-5832c27c.zigbee",
+    "fileVersion": 285421598,
+    "fileSize": 153762,
+    "url": "https://github.com/Ledfoot775/tuya-zigbee-switch/raw/refs/heads/moes-battery-remotes/bin/end_device/REMOTE_TUYA_SWITCH_TS0043_1_END_DEVICE/tlc_switch-1.1.3-5832c27c.zigbee",
     "imageType": 45637,
     "manufacturerCode": 4417,
-    "sha512": "45e3e8dbfaf213954044117eef404a58c70eac39a1d07aed5c388ea339ea75e0c130769b849c0cc9207d6bf4902c08e7a64db9e21a6fa7f6153cc585aa5c251b",
+    "sha512": "86224b7e50be67976fe9495fadc3f0f9940e5aaebd3d7601493034c6856de3cf49f2b6e220e245f3da1bad38eed1dc6585e3bba64a18b5c14ff7b572f68ccd27",
     "otaHeaderString": "Telink OTA Image\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
     "manufacturerName": [
       "_TZ3000_sj7jbgks",
@@ -1138,13 +1138,13 @@
     ]
   },
   {
-    "fileName": "tlc_switch-1.1.3-950a228d-from_tuya.zigbee",
+    "fileName": "tlc_switch-1.1.3-5832c27c-from_tuya.zigbee",
     "fileVersion": 4294967295,
-    "fileSize": 153634,
-    "url": "https://github.com/Ledfoot775/tuya-zigbee-switch/raw/6dff066c1525c2d4f955235582ba574a7d1b5363/bin/end_device/REMOTE_TUYA_SWITCH_TS0043_1_END_DEVICE/tlc_switch-1.1.3-950a228d-from_tuya.zigbee",
+    "fileSize": 153762,
+    "url": "https://github.com/Ledfoot775/tuya-zigbee-switch/raw/refs/heads/moes-battery-remotes/bin/end_device/REMOTE_TUYA_SWITCH_TS0043_1_END_DEVICE/tlc_switch-1.1.3-5832c27c-from_tuya.zigbee",
     "imageType": 54179,
     "manufacturerCode": 4417,
-    "sha512": "312253923ef29369c5fa8d837d83569049b3e54c6e7841b45245c3c7d910c06ed369ba0be2b0884e4d60bf426f99fe44c91428ae952ede6f8a638b313c52b490",
+    "sha512": "8f428754644d7d82ba796adaa2c8799835e0ca3d47463f356583a082785001c876061f98d8f5eab38432da97cc5d810e891c61ec48f40d6d7542bf0fc290db64",
     "otaHeaderString": "Telink OTA Image\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
     "manufacturerName": [
       "_TZ3000_sj7jbgks",
@@ -1152,13 +1152,13 @@
     ]
   },
   {
-    "fileName": "tlc_switch-1.1.3-950a228d.zigbee",
-    "fileVersion": 285421594,
-    "fileSize": 153634,
-    "url": "https://github.com/Ledfoot775/tuya-zigbee-switch/raw/6dff066c1525c2d4f955235582ba574a7d1b5363/bin/end_device/REMOTE_TUYA_TLSR82XX_2GANG_END_DEVICE/tlc_switch-1.1.3-950a228d.zigbee",
+    "fileName": "tlc_switch-1.1.3-5832c27c.zigbee",
+    "fileVersion": 285421598,
+    "fileSize": 153746,
+    "url": "https://github.com/Ledfoot775/tuya-zigbee-switch/raw/refs/heads/moes-battery-remotes/bin/end_device/REMOTE_TUYA_TLSR82XX_2GANG_END_DEVICE/tlc_switch-1.1.3-5832c27c.zigbee",
     "imageType": 45632,
     "manufacturerCode": 4417,
-    "sha512": "51c0d37edddd5d0209005b3d23504475c21226c4161f22ca85ae817d6293336bf78723a8d9c8b4ea3f5dd91001c2cad62e4eef8b553252573d294152257fc77d",
+    "sha512": "7c5ac90845460c4fdf3a69b11bb8857d9e0e402c8703df37b1f4c02f66836dfa1b85502589938da28d4ad740b04e75b8754b5c7d7d5f9461f2d23633fc1fa3d9",
     "otaHeaderString": "Telink OTA Image\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
     "manufacturerName": [
       "TELINK",
@@ -1166,13 +1166,13 @@
     ]
   },
   {
-    "fileName": "tlc_switch-1.1.3-950a228d.zigbee",
-    "fileVersion": 285421594,
-    "fileSize": 179050,
-    "url": "https://github.com/Ledfoot775/tuya-zigbee-switch/raw/6dff066c1525c2d4f955235582ba574a7d1b5363/bin/end_device/REMOTE_TUYA_TS0044_END_DEVICE/tlc_switch-1.1.3-950a228d.zigbee",
+    "fileName": "tlc_switch-1.1.3-5832c27c.zigbee",
+    "fileVersion": 285421598,
+    "fileSize": 179210,
+    "url": "https://github.com/Ledfoot775/tuya-zigbee-switch/raw/refs/heads/moes-battery-remotes/bin/end_device/REMOTE_TUYA_TS0044_END_DEVICE/tlc_switch-1.1.3-5832c27c.zigbee",
     "imageType": 43577,
     "manufacturerCode": 4169,
-    "sha512": "149e50476971f313836640f6865d9699b9af828c444e9c7cf8fb718eea87651dd748827b10c2f544f4387965728585bf41ca779d797ef7ca0e21f66cf4396403",
+    "sha512": "44d3c9c3f1b38b9acc148a9dd06c11e0c33caff8f868330d978055d0755e5bbfe951d6d4b7ff399fade29d672a406d0052bbde41e167f4eadf2949c796dc82b8",
     "otaHeaderString": "Custom zigbee firmware\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
     "manufacturerName": [
       "_TZ3000_wkai4ga5",
@@ -1180,13 +1180,13 @@
     ]
   },
   {
-    "fileName": "tlc_switch-1.1.3-950a228d.zigbee",
-    "fileVersion": 285421594,
-    "fileSize": 179058,
-    "url": "https://github.com/Ledfoot775/tuya-zigbee-switch/raw/6dff066c1525c2d4f955235582ba574a7d1b5363/bin/end_device/REMOTE_TUYA_TS004F_END_DEVICE/tlc_switch-1.1.3-950a228d.zigbee",
+    "fileName": "tlc_switch-1.1.3-5832c27c.zigbee",
+    "fileVersion": 285421598,
+    "fileSize": 179218,
+    "url": "https://github.com/Ledfoot775/tuya-zigbee-switch/raw/refs/heads/moes-battery-remotes/bin/end_device/REMOTE_TUYA_TS004F_END_DEVICE/tlc_switch-1.1.3-5832c27c.zigbee",
     "imageType": 43578,
     "manufacturerCode": 4169,
-    "sha512": "4bd3dc34d699d53ad793a1b21c6a27a9209b0f8aa40fc450e0003d7e045cd62a940e346251655e337fe7ae70a390923edfc4c99f241601ed1e161d739639cba2",
+    "sha512": "aabe44a8c0c07de19f0c3c4a5544ea2b8784a5fd0ec9da5512aee3367cd8a27ece31418573d49a8aa31d3c388bdc8b2e461ca89f4638d2eea1b3ab9da35cc834",
     "otaHeaderString": "Custom zigbee firmware\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
     "manufacturerName": [
       "_TZ3000_xabckq1v",
@@ -1194,13 +1194,13 @@
     ]
   },
   {
-    "fileName": "tlc_switch-1.1.3-950a228d.zigbee",
-    "fileVersion": 285421594,
-    "fileSize": 153634,
-    "url": "https://github.com/Ledfoot775/tuya-zigbee-switch/raw/6dff066c1525c2d4f955235582ba574a7d1b5363/bin/end_device/REMOTE_TUYA_TS004F_2_END_DEVICE/tlc_switch-1.1.3-950a228d.zigbee",
+    "fileName": "tlc_switch-1.1.3-5832c27c.zigbee",
+    "fileVersion": 285421598,
+    "fileSize": 153746,
+    "url": "https://github.com/Ledfoot775/tuya-zigbee-switch/raw/refs/heads/moes-battery-remotes/bin/end_device/REMOTE_TUYA_TS004F_2_END_DEVICE/tlc_switch-1.1.3-5832c27c.zigbee",
     "imageType": 47002,
     "manufacturerCode": 4417,
-    "sha512": "a1fb770aeaf805438e4cc63e381f3be07c12ce7211b7e1bd10cb203d4493ee43b84d443c3d4e113b2609ceaa5f89fd7eeaeab54fd667b43642af65c5791aa080",
+    "sha512": "9bbe7a470e0b6d0cc357337a94b79bf19bc2a1a8086fece0cbdca7f0d5078177695b7e47e4ed38c8187c176a1e67cc6439717bc4e8f10dc7707c368330f416d9",
     "otaHeaderString": "Telink OTA Image\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
     "manufacturerName": [
       "_TZ3000_ja5osu5g",
@@ -1208,13 +1208,13 @@
     ]
   },
   {
-    "fileName": "tlc_switch-1.1.3-950a228d.zigbee",
-    "fileVersion": 285421594,
-    "fileSize": 153618,
-    "url": "https://github.com/Ledfoot775/tuya-zigbee-switch/raw/6dff066c1525c2d4f955235582ba574a7d1b5363/bin/end_device/SWITCH_BSEED_TOUCH_LATCHING_TS0011_END_DEVICE/tlc_switch-1.1.3-950a228d.zigbee",
+    "fileName": "tlc_switch-1.1.3-5832c27c.zigbee",
+    "fileVersion": 285421598,
+    "fileSize": 153746,
+    "url": "https://github.com/Ledfoot775/tuya-zigbee-switch/raw/refs/heads/moes-battery-remotes/bin/end_device/SWITCH_BSEED_TOUCH_LATCHING_TS0011_END_DEVICE/tlc_switch-1.1.3-5832c27c.zigbee",
     "imageType": 43585,
     "manufacturerCode": 4417,
-    "sha512": "4c85e36b4a9db746ed9d9c19c2537e35e2c46f09678b5bfc32a3a743d905a9f120d1b340b04f295f63198cfcdacdd880fe77aebe95b186d677223a175856ee17",
+    "sha512": "23e17443b9ee83265c65789b1106df9fa8fbace01200aa1ca3d5fd42d3841c5ded069351533c5559ff8a38fa5fdff09c75930f353262d9a016f9c89cb5404795",
     "otaHeaderString": "Telink OTA Image\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
     "manufacturerName": [
       "_TZ3000_aetquff4",
@@ -1222,13 +1222,13 @@
     ]
   },
   {
-    "fileName": "tlc_switch-1.1.3-950a228d-from_tuya.zigbee",
+    "fileName": "tlc_switch-1.1.3-5832c27c-from_tuya.zigbee",
     "fileVersion": 4294967295,
-    "fileSize": 153618,
-    "url": "https://github.com/Ledfoot775/tuya-zigbee-switch/raw/6dff066c1525c2d4f955235582ba574a7d1b5363/bin/end_device/SWITCH_BSEED_TOUCH_LATCHING_TS0011_END_DEVICE/tlc_switch-1.1.3-950a228d-from_tuya.zigbee",
+    "fileSize": 153746,
+    "url": "https://github.com/Ledfoot775/tuya-zigbee-switch/raw/refs/heads/moes-battery-remotes/bin/end_device/SWITCH_BSEED_TOUCH_LATCHING_TS0011_END_DEVICE/tlc_switch-1.1.3-5832c27c-from_tuya.zigbee",
     "imageType": 54179,
     "manufacturerCode": 4417,
-    "sha512": "a5e3268058d980ea643ab32e9d9bc332dfac35e9507a49f6e0ec0f2678fac99107a9a8c5bcc5bc82c345d927476a834e05ac0c465707062a40e52cbdf914855e",
+    "sha512": "a894b2e6010ef8c37f0768fa160d6854e5f35994fb9fea03d3b72726256f896f81e16e8554b8ce024f52635d8f2908404409e0b389683ac9766b0fd3be6c474d",
     "otaHeaderString": "Telink OTA Image\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
     "manufacturerName": [
       "_TZ3000_aetquff4",
@@ -1236,13 +1236,13 @@
     ]
   },
   {
-    "fileName": "tlc_switch-1.1.3-950a228d.zigbee",
-    "fileVersion": 285421594,
-    "fileSize": 153634,
-    "url": "https://github.com/Ledfoot775/tuya-zigbee-switch/raw/6dff066c1525c2d4f955235582ba574a7d1b5363/bin/end_device/SWITCH_BSEED_TOUCH_LATCHING_TS0012_END_DEVICE/tlc_switch-1.1.3-950a228d.zigbee",
+    "fileName": "tlc_switch-1.1.3-5832c27c.zigbee",
+    "fileVersion": 285421598,
+    "fileSize": 153762,
+    "url": "https://github.com/Ledfoot775/tuya-zigbee-switch/raw/refs/heads/moes-battery-remotes/bin/end_device/SWITCH_BSEED_TOUCH_LATCHING_TS0012_END_DEVICE/tlc_switch-1.1.3-5832c27c.zigbee",
     "imageType": 43544,
     "manufacturerCode": 4417,
-    "sha512": "7e4c7d6bee5ea78c6631e8ee965fe8f3d243e1f033d64a84beb0ae765e49b23a3bb2d9d7550216bcaa0f2146cca66f8ebffda9c485635ce2f10fc753cbb33345",
+    "sha512": "a480424307f93cf5f8781256c4d2ca65ce909c5f7e5b5e346c5fda2c8c583b1edd112c8e9a2fe5a035b017c26632bafb4792aac6b6544dd3e069c455f81de8ad",
     "otaHeaderString": "Telink OTA Image\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
     "manufacturerName": [
       "_TZ3000_xk5udnd6",
@@ -1251,13 +1251,13 @@
     ]
   },
   {
-    "fileName": "tlc_switch-1.1.3-950a228d-from_tuya.zigbee",
+    "fileName": "tlc_switch-1.1.3-5832c27c-from_tuya.zigbee",
     "fileVersion": 4294967295,
-    "fileSize": 153634,
-    "url": "https://github.com/Ledfoot775/tuya-zigbee-switch/raw/6dff066c1525c2d4f955235582ba574a7d1b5363/bin/end_device/SWITCH_BSEED_TOUCH_LATCHING_TS0012_END_DEVICE/tlc_switch-1.1.3-950a228d-from_tuya.zigbee",
+    "fileSize": 153762,
+    "url": "https://github.com/Ledfoot775/tuya-zigbee-switch/raw/refs/heads/moes-battery-remotes/bin/end_device/SWITCH_BSEED_TOUCH_LATCHING_TS0012_END_DEVICE/tlc_switch-1.1.3-5832c27c-from_tuya.zigbee",
     "imageType": 54179,
     "manufacturerCode": 4417,
-    "sha512": "182ad777ff3e6f6d4047bb13f92d2f0b07f3b9a68df9229cb46ab5f1ea0c902acb92be285f76beef7bec6c898d537fc01508d3900ea15f2a8d37afba9c9e1fee",
+    "sha512": "6c69d492f168e7b9e1527a839a52185d3f5ad94be5663c349e650064d5e16b7721921183666d9a67dcc992de87d7a114d4032066c8a0937be431ecec313136c7",
     "otaHeaderString": "Telink OTA Image\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
     "manufacturerName": [
       "_TZ3000_xk5udnd6",
@@ -1266,13 +1266,13 @@
     ]
   },
   {
-    "fileName": "tlc_switch-1.1.3-950a228d.zigbee",
-    "fileVersion": 285421594,
-    "fileSize": 153650,
-    "url": "https://github.com/Ledfoot775/tuya-zigbee-switch/raw/6dff066c1525c2d4f955235582ba574a7d1b5363/bin/end_device/SWITCH_BSEED_TOUCH_LATCHING_TS0013_END_DEVICE/tlc_switch-1.1.3-950a228d.zigbee",
+    "fileName": "tlc_switch-1.1.3-5832c27c.zigbee",
+    "fileVersion": 285421598,
+    "fileSize": 153778,
+    "url": "https://github.com/Ledfoot775/tuya-zigbee-switch/raw/refs/heads/moes-battery-remotes/bin/end_device/SWITCH_BSEED_TOUCH_LATCHING_TS0013_END_DEVICE/tlc_switch-1.1.3-5832c27c.zigbee",
     "imageType": 43580,
     "manufacturerCode": 4417,
-    "sha512": "009dedc0f86adbc188061cd7c28687bb523cb9bb53a5a8257ba1940e353a99d365ce3ff182e367c2c1276992c720145716c10a229c442c5857f626398db98d8c",
+    "sha512": "bbb938e21f18232f7b410c7a23595c2cc5f2dac9cdf683868a37c65065724a4ee0ca12b0779d078f8510e2fefb8a6bb82686ae91cb3f2dcbf9fadaae519966fb",
     "otaHeaderString": "Telink OTA Image\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
     "manufacturerName": [
       "_TZ3000_kfwhmnvc",
@@ -1280,13 +1280,13 @@
     ]
   },
   {
-    "fileName": "tlc_switch-1.1.3-950a228d-from_tuya.zigbee",
+    "fileName": "tlc_switch-1.1.3-5832c27c-from_tuya.zigbee",
     "fileVersion": 4294967295,
-    "fileSize": 153650,
-    "url": "https://github.com/Ledfoot775/tuya-zigbee-switch/raw/6dff066c1525c2d4f955235582ba574a7d1b5363/bin/end_device/SWITCH_BSEED_TOUCH_LATCHING_TS0013_END_DEVICE/tlc_switch-1.1.3-950a228d-from_tuya.zigbee",
+    "fileSize": 153778,
+    "url": "https://github.com/Ledfoot775/tuya-zigbee-switch/raw/refs/heads/moes-battery-remotes/bin/end_device/SWITCH_BSEED_TOUCH_LATCHING_TS0013_END_DEVICE/tlc_switch-1.1.3-5832c27c-from_tuya.zigbee",
     "imageType": 54179,
     "manufacturerCode": 4417,
-    "sha512": "f4937314df1737666f55bda80e831a30864d6012922a60e5647c6d82b0c1a3c7b30fabf7492568d287a591c16c2ce31686145a0700dc2c5f9f961210beac2970",
+    "sha512": "da0dd86f334df33b59a445cad7b962029bfe111548ca71c39e7d5135382e53c146eb52a2c82109335518b4cd22ee97b1d18039a492998991aae2b6b36290035a",
     "otaHeaderString": "Telink OTA Image\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
     "manufacturerName": [
       "_TZ3000_kfwhmnvc",
@@ -1294,13 +1294,13 @@
     ]
   },
   {
-    "fileName": "tlc_switch-1.1.3-950a228d.zigbee",
-    "fileVersion": 285421594,
-    "fileSize": 153618,
-    "url": "https://github.com/Ledfoot775/tuya-zigbee-switch/raw/6dff066c1525c2d4f955235582ba574a7d1b5363/bin/end_device/SWITCH_BSEED_TOUCH_TS0011_END_DEVICE/tlc_switch-1.1.3-950a228d.zigbee",
+    "fileName": "tlc_switch-1.1.3-5832c27c.zigbee",
+    "fileVersion": 285421598,
+    "fileSize": 153746,
+    "url": "https://github.com/Ledfoot775/tuya-zigbee-switch/raw/refs/heads/moes-battery-remotes/bin/end_device/SWITCH_BSEED_TOUCH_TS0011_END_DEVICE/tlc_switch-1.1.3-5832c27c.zigbee",
     "imageType": 43564,
     "manufacturerCode": 4417,
-    "sha512": "a2b86f76aa9d8de0ea077e4e72bb1ed4f64d776e3a47fe59da40d573ed62e37e6156fefe51e62a878b43b0c98f615745d30848a243250eec2a6f85ac4b5f9b5e",
+    "sha512": "7f101ef09fb0fb85e9c974abf2242bc6e4d3d34b696c8522d759072875538a571c6ce2dcd49387a34c54bcf089faa904b69b453d0c445de911ebc0f04caf0f38",
     "otaHeaderString": "Telink OTA Image\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
     "manufacturerName": [
       "_TZ3000_hafsqare",
@@ -1308,13 +1308,13 @@
     ]
   },
   {
-    "fileName": "tlc_switch-1.1.3-950a228d-from_tuya.zigbee",
+    "fileName": "tlc_switch-1.1.3-5832c27c-from_tuya.zigbee",
     "fileVersion": 4294967295,
-    "fileSize": 153618,
-    "url": "https://github.com/Ledfoot775/tuya-zigbee-switch/raw/6dff066c1525c2d4f955235582ba574a7d1b5363/bin/end_device/SWITCH_BSEED_TOUCH_TS0011_END_DEVICE/tlc_switch-1.1.3-950a228d-from_tuya.zigbee",
+    "fileSize": 153746,
+    "url": "https://github.com/Ledfoot775/tuya-zigbee-switch/raw/refs/heads/moes-battery-remotes/bin/end_device/SWITCH_BSEED_TOUCH_TS0011_END_DEVICE/tlc_switch-1.1.3-5832c27c-from_tuya.zigbee",
     "imageType": 54179,
     "manufacturerCode": 4417,
-    "sha512": "5f0d277a5918d9464ec77b7677e3feb0d27341311c1fdf54089b2062d905d0eef73479fcd4f1fecc93412e30f7c417721116ec83f822e90cec6fea9f0b837abc",
+    "sha512": "86a824c4bbdb0fb8f526ca1dcd772a64979ee0c9307ad569e8562d819f1587404fdf45b53eca18e854ffb19fadc1fff5c9130a4052e0941cc900ab4a240cbf45",
     "otaHeaderString": "Telink OTA Image\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
     "manufacturerName": [
       "_TZ3000_hafsqare",
@@ -1322,13 +1322,13 @@
     ]
   },
   {
-    "fileName": "tlc_switch-1.1.3-950a228d.zigbee",
-    "fileVersion": 285421594,
-    "fileSize": 153634,
-    "url": "https://github.com/Ledfoot775/tuya-zigbee-switch/raw/6dff066c1525c2d4f955235582ba574a7d1b5363/bin/end_device/SWITCH_BSEED_TOUCH_TS0012_1_END_DEVICE/tlc_switch-1.1.3-950a228d.zigbee",
+    "fileName": "tlc_switch-1.1.3-5832c27c.zigbee",
+    "fileVersion": 285421598,
+    "fileSize": 153762,
+    "url": "https://github.com/Ledfoot775/tuya-zigbee-switch/raw/refs/heads/moes-battery-remotes/bin/end_device/SWITCH_BSEED_TOUCH_TS0012_1_END_DEVICE/tlc_switch-1.1.3-5832c27c.zigbee",
     "imageType": 43534,
     "manufacturerCode": 4417,
-    "sha512": "78080e41dfe7dc74ade6dfbf8a9c95e41b7e6d94473b4ef230182fe487356ece5084c4c177b677e8c26fd76ecbae19107dcf24d69c12ab6081f078728a8a93b1",
+    "sha512": "52722c7ce42fa05321f1648dcc9b79f7c47b36fdaaaa6eca859368030f03a0964468bbfcc8e6425e78f581b2a5b3967a82a1eae03a530a9c80ff436c823eb563",
     "otaHeaderString": "Telink OTA Image\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
     "manufacturerName": [
       "_TZ3000_f2slq5pj",
@@ -1337,13 +1337,13 @@
     ]
   },
   {
-    "fileName": "tlc_switch-1.1.3-950a228d-from_tuya.zigbee",
+    "fileName": "tlc_switch-1.1.3-5832c27c-from_tuya.zigbee",
     "fileVersion": 4294967295,
-    "fileSize": 153634,
-    "url": "https://github.com/Ledfoot775/tuya-zigbee-switch/raw/6dff066c1525c2d4f955235582ba574a7d1b5363/bin/end_device/SWITCH_BSEED_TOUCH_TS0012_1_END_DEVICE/tlc_switch-1.1.3-950a228d-from_tuya.zigbee",
+    "fileSize": 153762,
+    "url": "https://github.com/Ledfoot775/tuya-zigbee-switch/raw/refs/heads/moes-battery-remotes/bin/end_device/SWITCH_BSEED_TOUCH_TS0012_1_END_DEVICE/tlc_switch-1.1.3-5832c27c-from_tuya.zigbee",
     "imageType": 54179,
     "manufacturerCode": 4417,
-    "sha512": "b2a587783bcedfd75ec250398c5ec81bab1b991b72a797ff296ca8977019025a99b5739072e655c4dc0c318e1be4f9ae3f09aff4f1ef67febf20e4d522a6b4a6",
+    "sha512": "caf11a6aa77c74b3e217c77cba139e6e7ab974ad85dd9f1e85703b2f4b5e9f5c99b4a480509c2d015a92a18f8fd16e62202e3a98f922099555b720c79af63124",
     "otaHeaderString": "Telink OTA Image\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
     "manufacturerName": [
       "_TZ3000_f2slq5pj",
@@ -1352,13 +1352,13 @@
     ]
   },
   {
-    "fileName": "tlc_switch-1.1.3-950a228d.zigbee",
-    "fileVersion": 285421594,
-    "fileSize": 153634,
-    "url": "https://github.com/Ledfoot775/tuya-zigbee-switch/raw/6dff066c1525c2d4f955235582ba574a7d1b5363/bin/end_device/SWITCH_BSEED_TOUCH_TS0012_2_END_DEVICE/tlc_switch-1.1.3-950a228d.zigbee",
+    "fileName": "tlc_switch-1.1.3-5832c27c.zigbee",
+    "fileVersion": 285421598,
+    "fileSize": 153762,
+    "url": "https://github.com/Ledfoot775/tuya-zigbee-switch/raw/refs/heads/moes-battery-remotes/bin/end_device/SWITCH_BSEED_TOUCH_TS0012_2_END_DEVICE/tlc_switch-1.1.3-5832c27c.zigbee",
     "imageType": 43569,
     "manufacturerCode": 4417,
-    "sha512": "50ea180fa3fbd80df155f825513dce824a806a20103b19352f6fe3b4688dcbfd3a91ff8e7be9a819da2d552d721257e589ddceeb4ed08ef75cc732a5d66c8a47",
+    "sha512": "35dd77c7051a3e0412c5065c68d10387088112ec73c5bd181f856aaa7a941825d16e089a60b5e1fea13f553331136b75b25fa579f1e19c1e3b929781d9bb721e",
     "otaHeaderString": "Telink OTA Image\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
     "manufacturerName": [
       "_TZ3000_e98krvvk",
@@ -1366,13 +1366,13 @@
     ]
   },
   {
-    "fileName": "tlc_switch-1.1.3-950a228d-from_tuya.zigbee",
+    "fileName": "tlc_switch-1.1.3-5832c27c-from_tuya.zigbee",
     "fileVersion": 4294967295,
-    "fileSize": 153634,
-    "url": "https://github.com/Ledfoot775/tuya-zigbee-switch/raw/6dff066c1525c2d4f955235582ba574a7d1b5363/bin/end_device/SWITCH_BSEED_TOUCH_TS0012_2_END_DEVICE/tlc_switch-1.1.3-950a228d-from_tuya.zigbee",
+    "fileSize": 153762,
+    "url": "https://github.com/Ledfoot775/tuya-zigbee-switch/raw/refs/heads/moes-battery-remotes/bin/end_device/SWITCH_BSEED_TOUCH_TS0012_2_END_DEVICE/tlc_switch-1.1.3-5832c27c-from_tuya.zigbee",
     "imageType": 54179,
     "manufacturerCode": 4417,
-    "sha512": "4deb568811d6d58c695331eaf3a435d514628ef470e066e68e317706704ba2f0074091805184c3f84220c8098f098946232011b6924d9b92bebb01321574f42c",
+    "sha512": "2dbae8cb7164904219315030f3197f4ea69798f1467cd70ae4540d41829b83f9d6965b403bf4ad325e9f34ef21ab0e0ce1498838d30dbb4f570f5723007eba38",
     "otaHeaderString": "Telink OTA Image\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
     "manufacturerName": [
       "_TZ3000_e98krvvk",
@@ -1380,13 +1380,13 @@
     ]
   },
   {
-    "fileName": "tlc_switch-1.1.3-950a228d.zigbee",
-    "fileVersion": 285421594,
-    "fileSize": 153650,
-    "url": "https://github.com/Ledfoot775/tuya-zigbee-switch/raw/6dff066c1525c2d4f955235582ba574a7d1b5363/bin/end_device/SWITCH_BSEED_TOUCH_TS0013_END_DEVICE/tlc_switch-1.1.3-950a228d.zigbee",
+    "fileName": "tlc_switch-1.1.3-5832c27c.zigbee",
+    "fileVersion": 285421598,
+    "fileSize": 153762,
+    "url": "https://github.com/Ledfoot775/tuya-zigbee-switch/raw/refs/heads/moes-battery-remotes/bin/end_device/SWITCH_BSEED_TOUCH_TS0013_END_DEVICE/tlc_switch-1.1.3-5832c27c.zigbee",
     "imageType": 43570,
     "manufacturerCode": 4417,
-    "sha512": "8fabfb00e8ebe83ae074d3f8b25ae846d4765d89d143a24ab9f6c3beccf42e742022149387ff6328863a5447c0c0f4304b06c64bc34889d9d67d2bad39950c63",
+    "sha512": "41ac17997ca93862e961f988a310c7847361c0f3e66ee0ca10cef76c55b9a605ebfe56b3587997377b497029afdd30d3857b93a46c212e8ecf71704c4bdf1491",
     "otaHeaderString": "Telink OTA Image\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
     "manufacturerName": [
       "_TZ3000_5e5ptb24",
@@ -1394,13 +1394,13 @@
     ]
   },
   {
-    "fileName": "tlc_switch-1.1.3-950a228d-from_tuya.zigbee",
+    "fileName": "tlc_switch-1.1.3-5832c27c-from_tuya.zigbee",
     "fileVersion": 4294967295,
-    "fileSize": 153650,
-    "url": "https://github.com/Ledfoot775/tuya-zigbee-switch/raw/6dff066c1525c2d4f955235582ba574a7d1b5363/bin/end_device/SWITCH_BSEED_TOUCH_TS0013_END_DEVICE/tlc_switch-1.1.3-950a228d-from_tuya.zigbee",
+    "fileSize": 153762,
+    "url": "https://github.com/Ledfoot775/tuya-zigbee-switch/raw/refs/heads/moes-battery-remotes/bin/end_device/SWITCH_BSEED_TOUCH_TS0013_END_DEVICE/tlc_switch-1.1.3-5832c27c-from_tuya.zigbee",
     "imageType": 54179,
     "manufacturerCode": 4417,
-    "sha512": "84a0332af3ef75568a4da88dfa4d04cd70c9d9fc51a78f915ba225b9d5b2a26c5a2dc2467f2ee50034cc3b5357ac3b177d355a0bcb60ef2fbfd2167ff39d54ac",
+    "sha512": "f83ddd2d24e7a815cbf7d7c7c0971b911d6160c39f9af1393abe595398ee1fdeaf73489b4da4b914838479681bab9fd41ac4691e2403112117fb75efc2c07f7b",
     "otaHeaderString": "Telink OTA Image\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
     "manufacturerName": [
       "_TZ3000_5e5ptb24",
@@ -1408,13 +1408,13 @@
     ]
   },
   {
-    "fileName": "tlc_switch-1.1.3-950a228d.zigbee",
-    "fileVersion": 285421594,
-    "fileSize": 153618,
-    "url": "https://github.com/Ledfoot775/tuya-zigbee-switch/raw/6dff066c1525c2d4f955235582ba574a7d1b5363/bin/end_device/SWITCH_BSEED_TS0726_1GANG_END_DEVICE/tlc_switch-1.1.3-950a228d.zigbee",
+    "fileName": "tlc_switch-1.1.3-5832c27c.zigbee",
+    "fileVersion": 285421598,
+    "fileSize": 153746,
+    "url": "https://github.com/Ledfoot775/tuya-zigbee-switch/raw/refs/heads/moes-battery-remotes/bin/end_device/SWITCH_BSEED_TS0726_1GANG_END_DEVICE/tlc_switch-1.1.3-5832c27c.zigbee",
     "imageType": 45580,
     "manufacturerCode": 4417,
-    "sha512": "ab7e4b56bc98bf82ff0e99fc614322c26360ef6dcd3d2f080d8cb44410803a9a0a3b132821c442f430214f4fdb1bf9414acb01e1745de8f904e3549082aed1e7",
+    "sha512": "45fa7c130fdf35dc40ee25d2b44a7853dd48e08745733c693b232654a184420ed7ad606ba2a71853c40ab49db055cf161f3142e0d7559afba476ca61903e3bd3",
     "otaHeaderString": "Telink OTA Image\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
     "manufacturerName": [
       "_TZ3002_jn2x20tg",
@@ -1422,13 +1422,13 @@
     ]
   },
   {
-    "fileName": "tlc_switch-1.1.3-950a228d-from_tuya.zigbee",
+    "fileName": "tlc_switch-1.1.3-5832c27c-from_tuya.zigbee",
     "fileVersion": 4294967295,
-    "fileSize": 153618,
-    "url": "https://github.com/Ledfoot775/tuya-zigbee-switch/raw/6dff066c1525c2d4f955235582ba574a7d1b5363/bin/end_device/SWITCH_BSEED_TS0726_1GANG_END_DEVICE/tlc_switch-1.1.3-950a228d-from_tuya.zigbee",
+    "fileSize": 153746,
+    "url": "https://github.com/Ledfoot775/tuya-zigbee-switch/raw/refs/heads/moes-battery-remotes/bin/end_device/SWITCH_BSEED_TS0726_1GANG_END_DEVICE/tlc_switch-1.1.3-5832c27c-from_tuya.zigbee",
     "imageType": 54179,
     "manufacturerCode": 4417,
-    "sha512": "428a19831c7cb6359c8dc73b5ce05fb323a6a5a06d7434f052708e1ab3a81ab88e5dcf32b7f8c93a744976dbae6f9e4b12bb274f962611e3912ec8c4d0094b44",
+    "sha512": "30717ad7f519ec8daab5cde63df7c58ac987942bf85d6ef125e74e7ed76475ed8135521606ed00b0b8a90abc69852f3f22eeab32aa5a9fd72dcb5ca5e7d5def9",
     "otaHeaderString": "Telink OTA Image\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
     "manufacturerName": [
       "_TZ3002_jn2x20tg",
@@ -1436,13 +1436,13 @@
     ]
   },
   {
-    "fileName": "tlc_switch-1.1.3-950a228d.zigbee",
-    "fileVersion": 285421594,
-    "fileSize": 153634,
-    "url": "https://github.com/Ledfoot775/tuya-zigbee-switch/raw/6dff066c1525c2d4f955235582ba574a7d1b5363/bin/end_device/SWITCH_BSEED_TS0726_2GANG_END_DEVICE/tlc_switch-1.1.3-950a228d.zigbee",
+    "fileName": "tlc_switch-1.1.3-5832c27c.zigbee",
+    "fileVersion": 285421598,
+    "fileSize": 153762,
+    "url": "https://github.com/Ledfoot775/tuya-zigbee-switch/raw/refs/heads/moes-battery-remotes/bin/end_device/SWITCH_BSEED_TS0726_2GANG_END_DEVICE/tlc_switch-1.1.3-5832c27c.zigbee",
     "imageType": 43562,
     "manufacturerCode": 4417,
-    "sha512": "79c7637e66faf77dbdd21bcf3fc95a880849da714dac3db5f12c2a571c3ad63f5d7b7261f0b406f27af1a7dbcc03b001bf7902acd76794214b0d8744e0323aa6",
+    "sha512": "05d883ea2955960b9e7d5261a45ae57b8d1c6ff89f76b91b4bb28f18ff0e0cb63d0f04821bd8c38a1a1ff185e5640080b47be5a6597458d5a34cd3799161f105",
     "otaHeaderString": "Telink OTA Image\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
     "manufacturerName": [
       "_TZ3002_zjuvw9zf",
@@ -1450,13 +1450,13 @@
     ]
   },
   {
-    "fileName": "tlc_switch-1.1.3-950a228d-from_tuya.zigbee",
+    "fileName": "tlc_switch-1.1.3-5832c27c-from_tuya.zigbee",
     "fileVersion": 4294967295,
-    "fileSize": 153634,
-    "url": "https://github.com/Ledfoot775/tuya-zigbee-switch/raw/6dff066c1525c2d4f955235582ba574a7d1b5363/bin/end_device/SWITCH_BSEED_TS0726_2GANG_END_DEVICE/tlc_switch-1.1.3-950a228d-from_tuya.zigbee",
+    "fileSize": 153762,
+    "url": "https://github.com/Ledfoot775/tuya-zigbee-switch/raw/refs/heads/moes-battery-remotes/bin/end_device/SWITCH_BSEED_TS0726_2GANG_END_DEVICE/tlc_switch-1.1.3-5832c27c-from_tuya.zigbee",
     "imageType": 54179,
     "manufacturerCode": 4417,
-    "sha512": "27a5896c25341b611828c93ff835b7bfd750a9766c61f5dabb86e0cf0af06ac2432758754c60afab996e835a2183b17b4829b15354c9b3c06a4295f50370e805",
+    "sha512": "0eb31ae716b69c2c3c52a7fb11776ae014939898e4a1e36b2d2b41e8d543259149e8238e20a94fe43d5950ab58c1bc931f55332b4845063607501e9af9351ce7",
     "otaHeaderString": "Telink OTA Image\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
     "manufacturerName": [
       "_TZ3002_zjuvw9zf",
@@ -1464,13 +1464,13 @@
     ]
   },
   {
-    "fileName": "tlc_switch-1.1.3-950a228d.zigbee",
-    "fileVersion": 285421594,
-    "fileSize": 153618,
-    "url": "https://github.com/Ledfoot775/tuya-zigbee-switch/raw/6dff066c1525c2d4f955235582ba574a7d1b5363/bin/end_device/SWITCH_BSEED_TS0726_L_1GANG_END_DEVICE/tlc_switch-1.1.3-950a228d.zigbee",
+    "fileName": "tlc_switch-1.1.3-5832c27c.zigbee",
+    "fileVersion": 285421598,
+    "fileSize": 153746,
+    "url": "https://github.com/Ledfoot775/tuya-zigbee-switch/raw/refs/heads/moes-battery-remotes/bin/end_device/SWITCH_BSEED_TS0726_L_1GANG_END_DEVICE/tlc_switch-1.1.3-5832c27c.zigbee",
     "imageType": 43632,
     "manufacturerCode": 4417,
-    "sha512": "ba985ae50e09a35b1a94b3158b3a8dc10c86af9f6b2f02c2c6d7e5f4ef1cfb43be605e897bd1633650d272e39ec8ddc426642a1ad05f1dd4b2c0820a44baec80",
+    "sha512": "71ddb59fa3a86abf52a22c8ba78be1de4e7c6752e4e9d8c0abbaa6bc94f8247b9c83b117ec1a098adaf359fc1451f11e14a352d7248de63b510423c6c25c4824",
     "otaHeaderString": "Telink OTA Image\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
     "manufacturerName": [
       "_TZ3002_xkxgfxsg",
@@ -1478,13 +1478,13 @@
     ]
   },
   {
-    "fileName": "tlc_switch-1.1.3-950a228d-from_tuya.zigbee",
+    "fileName": "tlc_switch-1.1.3-5832c27c-from_tuya.zigbee",
     "fileVersion": 4294967295,
-    "fileSize": 153618,
-    "url": "https://github.com/Ledfoot775/tuya-zigbee-switch/raw/6dff066c1525c2d4f955235582ba574a7d1b5363/bin/end_device/SWITCH_BSEED_TS0726_L_1GANG_END_DEVICE/tlc_switch-1.1.3-950a228d-from_tuya.zigbee",
+    "fileSize": 153746,
+    "url": "https://github.com/Ledfoot775/tuya-zigbee-switch/raw/refs/heads/moes-battery-remotes/bin/end_device/SWITCH_BSEED_TS0726_L_1GANG_END_DEVICE/tlc_switch-1.1.3-5832c27c-from_tuya.zigbee",
     "imageType": 54179,
     "manufacturerCode": 4417,
-    "sha512": "cb5073776194ba1731944a89356d1064ce9dcc8a65e1616291100d9ffe3bb2767f6c8f72490b6150cc919910c316df324bc301f3ca6cefcda5681fda25c92331",
+    "sha512": "d95737235d33ed908757a05a016038d0a5e438b92f13ce263b6d0bacce38ff7ee0660892a006d5c20dfb0d42e2507cda89e66ec4ec867e9867cefed31ae6d6b9",
     "otaHeaderString": "Telink OTA Image\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
     "manufacturerName": [
       "_TZ3002_xkxgfxsg",
@@ -1492,13 +1492,13 @@
     ]
   },
   {
-    "fileName": "tlc_switch-1.1.3-950a228d.zigbee",
-    "fileVersion": 285421594,
-    "fileSize": 153634,
-    "url": "https://github.com/Ledfoot775/tuya-zigbee-switch/raw/6dff066c1525c2d4f955235582ba574a7d1b5363/bin/end_device/SWITCH_BSEED_TS0726_L_2GANG_END_DEVICE/tlc_switch-1.1.3-950a228d.zigbee",
+    "fileName": "tlc_switch-1.1.3-5832c27c.zigbee",
+    "fileVersion": 285421598,
+    "fileSize": 153762,
+    "url": "https://github.com/Ledfoot775/tuya-zigbee-switch/raw/refs/heads/moes-battery-remotes/bin/end_device/SWITCH_BSEED_TS0726_L_2GANG_END_DEVICE/tlc_switch-1.1.3-5832c27c.zigbee",
     "imageType": 43633,
     "manufacturerCode": 4417,
-    "sha512": "532752c3b59aa20c5432448505c8f1ed5b938b664c991f38fafe51164eeb05713b0724e9e95cde554f84ce8b3643480786d007596cc9107f453d30b11d07b8aa",
+    "sha512": "8d57f0c7de01fab45bec9a1e127cbef055fdb98ecd23d71f3b9c494a644aa16b76635fe4e9ab875e6ade9095b2b97cff76b2b541a98356d778ba892357c78542",
     "otaHeaderString": "Telink OTA Image\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
     "manufacturerName": [
       "_TZ3002_tlsvxhxc",
@@ -1506,13 +1506,13 @@
     ]
   },
   {
-    "fileName": "tlc_switch-1.1.3-950a228d-from_tuya.zigbee",
+    "fileName": "tlc_switch-1.1.3-5832c27c-from_tuya.zigbee",
     "fileVersion": 4294967295,
-    "fileSize": 153634,
-    "url": "https://github.com/Ledfoot775/tuya-zigbee-switch/raw/6dff066c1525c2d4f955235582ba574a7d1b5363/bin/end_device/SWITCH_BSEED_TS0726_L_2GANG_END_DEVICE/tlc_switch-1.1.3-950a228d-from_tuya.zigbee",
+    "fileSize": 153762,
+    "url": "https://github.com/Ledfoot775/tuya-zigbee-switch/raw/refs/heads/moes-battery-remotes/bin/end_device/SWITCH_BSEED_TS0726_L_2GANG_END_DEVICE/tlc_switch-1.1.3-5832c27c-from_tuya.zigbee",
     "imageType": 54179,
     "manufacturerCode": 4417,
-    "sha512": "7326009ce7fef46b380fd4c202e7fc501e1a97dcb6830f3af5505b46d5bf2e2210c41d99319151f6c9cd67a65acf9128fc729079f01786321acbda92a8d5d608",
+    "sha512": "f788473ef417b41e4718a02292b616aadc40a19ba092c048650a1254a3d09b94557d6f2a19de50249699d8d92655402994c727d9e2ec4d766ca0a47338aa6c1f",
     "otaHeaderString": "Telink OTA Image\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
     "manufacturerName": [
       "_TZ3002_tlsvxhxc",
@@ -1520,13 +1520,13 @@
     ]
   },
   {
-    "fileName": "tlc_switch-1.1.3-950a228d.zigbee",
-    "fileVersion": 285421594,
-    "fileSize": 153650,
-    "url": "https://github.com/Ledfoot775/tuya-zigbee-switch/raw/6dff066c1525c2d4f955235582ba574a7d1b5363/bin/end_device/SWITCH_BSEED_TS0726_L_3GANG_2_END_DEVICE/tlc_switch-1.1.3-950a228d.zigbee",
+    "fileName": "tlc_switch-1.1.3-5832c27c.zigbee",
+    "fileVersion": 285421598,
+    "fileSize": 153762,
+    "url": "https://github.com/Ledfoot775/tuya-zigbee-switch/raw/refs/heads/moes-battery-remotes/bin/end_device/SWITCH_BSEED_TS0726_L_3GANG_2_END_DEVICE/tlc_switch-1.1.3-5832c27c.zigbee",
     "imageType": 47007,
     "manufacturerCode": 4417,
-    "sha512": "0dc5d4c884da798c51c7dbd598e26653909570016d079bf46a5348f0f9b89d705b84eea73fdb7cf2406f36d6633343ed95df43bd1ceaca641cbaa03cf9cc7e5a",
+    "sha512": "9e0baed52808060952ffd140cc041b11fd1f2b616eeb45b9ec903d4d1b0ae38d1de86502419bad32e6a3bd06d0ae1588315f4a00514dbabad6a9b48681a4a9b1",
     "otaHeaderString": "Telink OTA Image\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
     "manufacturerName": [
       "_TZ3000_r2fgo9ks",
@@ -1534,13 +1534,13 @@
     ]
   },
   {
-    "fileName": "tlc_switch-1.1.3-950a228d-from_tuya.zigbee",
+    "fileName": "tlc_switch-1.1.3-5832c27c-from_tuya.zigbee",
     "fileVersion": 4294967295,
-    "fileSize": 153650,
-    "url": "https://github.com/Ledfoot775/tuya-zigbee-switch/raw/6dff066c1525c2d4f955235582ba574a7d1b5363/bin/end_device/SWITCH_BSEED_TS0726_L_3GANG_2_END_DEVICE/tlc_switch-1.1.3-950a228d-from_tuya.zigbee",
+    "fileSize": 153762,
+    "url": "https://github.com/Ledfoot775/tuya-zigbee-switch/raw/refs/heads/moes-battery-remotes/bin/end_device/SWITCH_BSEED_TS0726_L_3GANG_2_END_DEVICE/tlc_switch-1.1.3-5832c27c-from_tuya.zigbee",
     "imageType": 54179,
     "manufacturerCode": 4417,
-    "sha512": "7d6c903f6b582bbeb3eef758e8048f066faaeaebdfba1ae743c992d49a63fcc2361c2cade774e38fedd821194e5c2b3598a2fa85c639adcf6a64266003605249",
+    "sha512": "d86165998444ab6774b777b666ceb4c6ace5b037db0439b1e4f1cba5563d80899a1a252ba5f59d1bfea1faf2e0b5acb8471101930032b92aa372c9076395c7e6",
     "otaHeaderString": "Telink OTA Image\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
     "manufacturerName": [
       "_TZ3000_r2fgo9ks",
@@ -1548,13 +1548,13 @@
     ]
   },
   {
-    "fileName": "tlc_switch-1.1.3-950a228d.zigbee",
-    "fileVersion": 285421594,
-    "fileSize": 179098,
-    "url": "https://github.com/Ledfoot775/tuya-zigbee-switch/raw/6dff066c1525c2d4f955235582ba574a7d1b5363/bin/end_device/SWITCH_GIRIER_TS0014_END_DEVICE/tlc_switch-1.1.3-950a228d.zigbee",
+    "fileName": "tlc_switch-1.1.3-5832c27c.zigbee",
+    "fileVersion": 285421598,
+    "fileSize": 179202,
+    "url": "https://github.com/Ledfoot775/tuya-zigbee-switch/raw/refs/heads/moes-battery-remotes/bin/end_device/SWITCH_GIRIER_TS0014_END_DEVICE/tlc_switch-1.1.3-5832c27c.zigbee",
     "imageType": 43644,
     "manufacturerCode": 4169,
-    "sha512": "0950cbe9f028fe58d394d1bcab873092a60501cc5e37fe9ec23c72e090e5b7e02048336b86932b3c5c55e6d97f42e48fb91451f8f662d946fe31de598a80d51b",
+    "sha512": "2c3cb3793ac43af84fccfa241cbe473a13d3065d7bcdb26dae0b133276a4d237a4af1b5720841a8a4ea400c0a97c0cbd37567a92c1a12e8476568fa2f14b1a2b",
     "otaHeaderString": "Custom zigbee firmware\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
     "manufacturerName": [
       "_TZ3000_p1h4zuvh",
@@ -1562,13 +1562,13 @@
     ]
   },
   {
-    "fileName": "tlc_switch-1.1.3-950a228d.zigbee",
-    "fileVersion": 285421594,
-    "fileSize": 153618,
-    "url": "https://github.com/Ledfoot775/tuya-zigbee-switch/raw/6dff066c1525c2d4f955235582ba574a7d1b5363/bin/end_device/SWITCH_HOBEIAN_TS0011_END_DEVICE/tlc_switch-1.1.3-950a228d.zigbee",
+    "fileName": "tlc_switch-1.1.3-5832c27c.zigbee",
+    "fileVersion": 285421598,
+    "fileSize": 153746,
+    "url": "https://github.com/Ledfoot775/tuya-zigbee-switch/raw/refs/heads/moes-battery-remotes/bin/end_device/SWITCH_HOBEIAN_TS0011_END_DEVICE/tlc_switch-1.1.3-5832c27c.zigbee",
     "imageType": 43622,
     "manufacturerCode": 4417,
-    "sha512": "a8b9fd4360e8d4509d0ab805dcfbd02939046f92b38b2251f36352c6b47f8c74dce0c6e8307733dca3352e3b11948582d75fce43550013d7ca1913808e036259",
+    "sha512": "69b7cc0ede20702973ee503e1451c730662c7cdcbff6251fccd0a501072b22b035d5ac780b1017dfc9b28b230af8ac27fcc79bdfd751d2a6e9a461bfb8065f92",
     "otaHeaderString": "Telink OTA Image\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
     "manufacturerName": [
       "HOBEIAN",
@@ -1576,13 +1576,13 @@
     ]
   },
   {
-    "fileName": "tlc_switch-1.1.3-950a228d.zigbee",
-    "fileVersion": 285421594,
-    "fileSize": 153618,
-    "url": "https://github.com/Ledfoot775/tuya-zigbee-switch/raw/6dff066c1525c2d4f955235582ba574a7d1b5363/bin/end_device/SWITCH_IHSENO_TS0001_END_DEVICE/tlc_switch-1.1.3-950a228d.zigbee",
+    "fileName": "tlc_switch-1.1.3-5832c27c.zigbee",
+    "fileVersion": 285421598,
+    "fileSize": 153746,
+    "url": "https://github.com/Ledfoot775/tuya-zigbee-switch/raw/refs/heads/moes-battery-remotes/bin/end_device/SWITCH_IHSENO_TS0001_END_DEVICE/tlc_switch-1.1.3-5832c27c.zigbee",
     "imageType": 43557,
     "manufacturerCode": 4417,
-    "sha512": "c1ada9a1f4b8ba665989a8c5f2b06f66d6e48bf8a928f326d09cef2be385a17bb91629e7678605273c85320dacf58734e32b0f3f79f958293bfefd0c52fce1df",
+    "sha512": "47bf5e7afd1a1bc8b49ad8a410cba574aa9770628be8b9e45a1154c1c8b4342a0a5433b583c606add40344ba6d254493d607dcb6cc6f58ac9754c5f7c44b4435",
     "otaHeaderString": "Telink OTA Image\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
     "manufacturerName": [
       "_TZ3000_qq9ahj6z",
@@ -1590,13 +1590,13 @@
     ]
   },
   {
-    "fileName": "tlc_switch-1.1.3-950a228d-from_tuya.zigbee",
+    "fileName": "tlc_switch-1.1.3-5832c27c-from_tuya.zigbee",
     "fileVersion": 4294967295,
-    "fileSize": 153618,
-    "url": "https://github.com/Ledfoot775/tuya-zigbee-switch/raw/6dff066c1525c2d4f955235582ba574a7d1b5363/bin/end_device/SWITCH_IHSENO_TS0001_END_DEVICE/tlc_switch-1.1.3-950a228d-from_tuya.zigbee",
+    "fileSize": 153746,
+    "url": "https://github.com/Ledfoot775/tuya-zigbee-switch/raw/refs/heads/moes-battery-remotes/bin/end_device/SWITCH_IHSENO_TS0001_END_DEVICE/tlc_switch-1.1.3-5832c27c-from_tuya.zigbee",
     "imageType": 54179,
     "manufacturerCode": 4417,
-    "sha512": "d3c5a0ca0ccd103862eca18e3f798be1e3e18f9e088fb3f1da0930f44109ceba46def7443dd021c93b9a8983ef889bcac600b57272cbda0cd49e8710efda6c8e",
+    "sha512": "ac5d74ad7b3b4b95c345ef2263ab83ff14718e5ba570c9e3498b1dfcf5a81bc4692bd5ac3dcb62c953e93e3b34e1469ff37d161cc9cad722f92fc1cac679783b",
     "otaHeaderString": "Telink OTA Image\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
     "manufacturerName": [
       "_TZ3000_qq9ahj6z",
@@ -1604,13 +1604,13 @@
     ]
   },
   {
-    "fileName": "tlc_switch-1.1.3-950a228d.zigbee",
-    "fileVersion": 285421594,
-    "fileSize": 153634,
-    "url": "https://github.com/Ledfoot775/tuya-zigbee-switch/raw/6dff066c1525c2d4f955235582ba574a7d1b5363/bin/end_device/SWITCH_IHSENO_TS0002_END_DEVICE/tlc_switch-1.1.3-950a228d.zigbee",
+    "fileName": "tlc_switch-1.1.3-5832c27c.zigbee",
+    "fileVersion": 285421598,
+    "fileSize": 153746,
+    "url": "https://github.com/Ledfoot775/tuya-zigbee-switch/raw/refs/heads/moes-battery-remotes/bin/end_device/SWITCH_IHSENO_TS0002_END_DEVICE/tlc_switch-1.1.3-5832c27c.zigbee",
     "imageType": 43558,
     "manufacturerCode": 4417,
-    "sha512": "dc1f197b23cfd60ea457fad9f25acfd14683e9235fb26e6c0a788edfc804c421a72b41b1db67ca5a331b3a4a06a276ad591887e805e2cc49cdd989c3a837eef0",
+    "sha512": "a67cf46859bbdb769e22e0af82725220ea5f490dd1f30028671f34adc9e4975e418cf746d9e42d799b1196c05813f3753e4ac73fd1efb1c340cdc4f7ea625de0",
     "otaHeaderString": "Telink OTA Image\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
     "manufacturerName": [
       "_TZ3000_zxrfobzw",
@@ -1618,13 +1618,13 @@
     ]
   },
   {
-    "fileName": "tlc_switch-1.1.3-950a228d-from_tuya.zigbee",
+    "fileName": "tlc_switch-1.1.3-5832c27c-from_tuya.zigbee",
     "fileVersion": 4294967295,
-    "fileSize": 153634,
-    "url": "https://github.com/Ledfoot775/tuya-zigbee-switch/raw/6dff066c1525c2d4f955235582ba574a7d1b5363/bin/end_device/SWITCH_IHSENO_TS0002_END_DEVICE/tlc_switch-1.1.3-950a228d-from_tuya.zigbee",
+    "fileSize": 153746,
+    "url": "https://github.com/Ledfoot775/tuya-zigbee-switch/raw/refs/heads/moes-battery-remotes/bin/end_device/SWITCH_IHSENO_TS0002_END_DEVICE/tlc_switch-1.1.3-5832c27c-from_tuya.zigbee",
     "imageType": 54179,
     "manufacturerCode": 4417,
-    "sha512": "127b4764bc36aded02ef8ee196c8b9e5e6e43589f3cd7024d5425ae4fb6e44b09f0279aed971ae757762aa320992cfdf6ea3dd764398e4a8c5d2f326aacb7535",
+    "sha512": "23dbc96de94729cc5f1514dfe36b9b07ccfa8577d2fb2625f091e1325fe120315c29044f089ffa5ff6485957165a06cdfd2a6e66aecba6c46a3d2e882cdd0fe6",
     "otaHeaderString": "Telink OTA Image\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
     "manufacturerName": [
       "_TZ3000_zxrfobzw",
@@ -1632,13 +1632,13 @@
     ]
   },
   {
-    "fileName": "tlc_switch-1.1.3-950a228d.zigbee",
-    "fileVersion": 285421594,
-    "fileSize": 153634,
-    "url": "https://github.com/Ledfoot775/tuya-zigbee-switch/raw/6dff066c1525c2d4f955235582ba574a7d1b5363/bin/end_device/SWITCH_IHSENO_TS0003_END_DEVICE/tlc_switch-1.1.3-950a228d.zigbee",
+    "fileName": "tlc_switch-1.1.3-5832c27c.zigbee",
+    "fileVersion": 285421598,
+    "fileSize": 153762,
+    "url": "https://github.com/Ledfoot775/tuya-zigbee-switch/raw/refs/heads/moes-battery-remotes/bin/end_device/SWITCH_IHSENO_TS0003_END_DEVICE/tlc_switch-1.1.3-5832c27c.zigbee",
     "imageType": 45640,
     "manufacturerCode": 4417,
-    "sha512": "c8f658382760453a3ddf608481b8ffbd5e4a1c0fcab97e787676096a2f6d3249d9daee624575c3e9707fcb0f839d6628c00460ea7e449044d6ce1b162ea5ae5d",
+    "sha512": "16b0242761ad15c3fa1c33b8ba29526875e7659c9b10f8174ebfcd9b50ff7d92418ed63672e2b77e83b39cad2674cf5dd2967f77f2e28474af49417b083476f3",
     "otaHeaderString": "Telink OTA Image\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
     "manufacturerName": [
       "_TZ3000_ju82pu2b",
@@ -1646,13 +1646,13 @@
     ]
   },
   {
-    "fileName": "tlc_switch-1.1.3-950a228d-from_tuya.zigbee",
+    "fileName": "tlc_switch-1.1.3-5832c27c-from_tuya.zigbee",
     "fileVersion": 4294967295,
-    "fileSize": 153634,
-    "url": "https://github.com/Ledfoot775/tuya-zigbee-switch/raw/6dff066c1525c2d4f955235582ba574a7d1b5363/bin/end_device/SWITCH_IHSENO_TS0003_END_DEVICE/tlc_switch-1.1.3-950a228d-from_tuya.zigbee",
+    "fileSize": 153762,
+    "url": "https://github.com/Ledfoot775/tuya-zigbee-switch/raw/refs/heads/moes-battery-remotes/bin/end_device/SWITCH_IHSENO_TS0003_END_DEVICE/tlc_switch-1.1.3-5832c27c-from_tuya.zigbee",
     "imageType": 54179,
     "manufacturerCode": 4417,
-    "sha512": "a2aefb4d241b9d75d52e18e3644f36cfbb091cd3b4ee388242ec4edd96583a9ee71ea112267cac04375d008fd479237eed0102c322b1b8f8898aef7c08512de3",
+    "sha512": "85c3a790599aaa873ca2d29f8c1f49d157f1ccbd9e6c919641b6dfd2522dc9501eab1f9063add8cfccb07ba2936431ab2b800fe0bfa8c769caf145f40ad9b5a1",
     "otaHeaderString": "Telink OTA Image\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
     "manufacturerName": [
       "_TZ3000_ju82pu2b",
@@ -1660,13 +1660,13 @@
     ]
   },
   {
-    "fileName": "tlc_switch-1.1.3-950a228d.zigbee",
-    "fileVersion": 285421594,
-    "fileSize": 153634,
-    "url": "https://github.com/Ledfoot775/tuya-zigbee-switch/raw/6dff066c1525c2d4f955235582ba574a7d1b5363/bin/end_device/SWITCH_LERLINK_TS0012_END_DEVICE/tlc_switch-1.1.3-950a228d.zigbee",
+    "fileName": "tlc_switch-1.1.3-5832c27c.zigbee",
+    "fileVersion": 285421598,
+    "fileSize": 153762,
+    "url": "https://github.com/Ledfoot775/tuya-zigbee-switch/raw/refs/heads/moes-battery-remotes/bin/end_device/SWITCH_LERLINK_TS0012_END_DEVICE/tlc_switch-1.1.3-5832c27c.zigbee",
     "imageType": 43510,
     "manufacturerCode": 4417,
-    "sha512": "879527c31a21ece92e0d090c77055a5932a00ac59934824c9b5a3ff760d642de270bdb8790189d65e5d2c9e0764a820380482f5ad6ef2f8cba8974a217803bbe",
+    "sha512": "e305481f667b963e5ece069a7d4ee36dbbc0791b89a2e7c8ca4312d35c2115905b9023e33c0f063799a196775060d7bc389d7cfc592075d2d7dff8eb7742d003",
     "otaHeaderString": "Telink OTA Image\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
     "manufacturerName": [
       "_TZ3000_dlp6yvs8",
@@ -1674,13 +1674,13 @@
     ]
   },
   {
-    "fileName": "tlc_switch-1.1.3-950a228d-from_tuya.zigbee",
+    "fileName": "tlc_switch-1.1.3-5832c27c-from_tuya.zigbee",
     "fileVersion": 4294967295,
-    "fileSize": 153634,
-    "url": "https://github.com/Ledfoot775/tuya-zigbee-switch/raw/6dff066c1525c2d4f955235582ba574a7d1b5363/bin/end_device/SWITCH_LERLINK_TS0012_END_DEVICE/tlc_switch-1.1.3-950a228d-from_tuya.zigbee",
+    "fileSize": 153762,
+    "url": "https://github.com/Ledfoot775/tuya-zigbee-switch/raw/refs/heads/moes-battery-remotes/bin/end_device/SWITCH_LERLINK_TS0012_END_DEVICE/tlc_switch-1.1.3-5832c27c-from_tuya.zigbee",
     "imageType": 54179,
     "manufacturerCode": 4417,
-    "sha512": "95e8c16f3aac339b4fec44400b4ed39ec33eb7dbe6fb7b9435e7e5547bd9ad4ce0b4152420ef6d2862a3b564d5e2740e8d2349130bf07658906dab15d9bfbae2",
+    "sha512": "9d03bcef083fd114e40a167ba7ee6a093d8467ed7ae26b218a38c4c97945a432f6a4825cb015e7d593f25ac235ff7f4fb3bb92b670de47ff6f20d5dfb4920dfe",
     "otaHeaderString": "Telink OTA Image\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
     "manufacturerName": [
       "_TZ3000_dlp6yvs8",
@@ -1688,13 +1688,13 @@
     ]
   },
   {
-    "fileName": "tlc_switch-1.1.3-950a228d.zigbee",
-    "fileVersion": 285421594,
-    "fileSize": 153650,
-    "url": "https://github.com/Ledfoot775/tuya-zigbee-switch/raw/6dff066c1525c2d4f955235582ba574a7d1b5363/bin/end_device/SWITCH_LERLINK_TS0013_END_DEVICE/tlc_switch-1.1.3-950a228d.zigbee",
+    "fileName": "tlc_switch-1.1.3-5832c27c.zigbee",
+    "fileVersion": 285421598,
+    "fileSize": 153762,
+    "url": "https://github.com/Ledfoot775/tuya-zigbee-switch/raw/refs/heads/moes-battery-remotes/bin/end_device/SWITCH_LERLINK_TS0013_END_DEVICE/tlc_switch-1.1.3-5832c27c.zigbee",
     "imageType": 43533,
     "manufacturerCode": 4417,
-    "sha512": "3ae991d75ae057570b051a0ef28cc9bc79e0a54abeae66a5a5f0f6e686641af4eaa2fa2cbf7a29f5847eddae053b26e7ebaad18db2523364266d5a0e52b7d5a0",
+    "sha512": "6173766e04b3f2a5d93db7d6278f972154f7263207e767e5a36478170a68c78b776da8234e5f9f7749b68cf66222b2f891c8dd939bc732a4822c6c6c94c648ca",
     "otaHeaderString": "Telink OTA Image\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
     "manufacturerName": [
       "_TZ3000_qp7x8u3a",
@@ -1702,13 +1702,13 @@
     ]
   },
   {
-    "fileName": "tlc_switch-1.1.3-950a228d-from_tuya.zigbee",
+    "fileName": "tlc_switch-1.1.3-5832c27c-from_tuya.zigbee",
     "fileVersion": 4294967295,
-    "fileSize": 153650,
-    "url": "https://github.com/Ledfoot775/tuya-zigbee-switch/raw/6dff066c1525c2d4f955235582ba574a7d1b5363/bin/end_device/SWITCH_LERLINK_TS0013_END_DEVICE/tlc_switch-1.1.3-950a228d-from_tuya.zigbee",
+    "fileSize": 153762,
+    "url": "https://github.com/Ledfoot775/tuya-zigbee-switch/raw/refs/heads/moes-battery-remotes/bin/end_device/SWITCH_LERLINK_TS0013_END_DEVICE/tlc_switch-1.1.3-5832c27c-from_tuya.zigbee",
     "imageType": 54179,
     "manufacturerCode": 4417,
-    "sha512": "bab33314004b3c779d44be3ba805dce0dfcc45f6755185a5de9821d11f8b83aa948ac2410d2819ffd907a706359b915a3525f625691c4f9092a3a0ded0dec08e",
+    "sha512": "dc21b0327c57bb00b6ec3a9d72861f3f018b43f9cdb4ce1d84c0db6a5e1dc707fc37f5ad41413f8cf4c8b0802da6396a0782620df15b5c2876d197871614f07a",
     "otaHeaderString": "Telink OTA Image\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
     "manufacturerName": [
       "_TZ3000_qp7x8u3a",
@@ -1716,13 +1716,13 @@
     ]
   },
   {
-    "fileName": "tlc_switch-1.1.3-950a228d.zigbee",
-    "fileVersion": 285421594,
-    "fileSize": 179074,
-    "url": "https://github.com/Ledfoot775/tuya-zigbee-switch/raw/6dff066c1525c2d4f955235582ba574a7d1b5363/bin/end_device/SWITCH_LERLINK_TS0014_END_DEVICE/tlc_switch-1.1.3-950a228d.zigbee",
+    "fileName": "tlc_switch-1.1.3-5832c27c.zigbee",
+    "fileVersion": 285421598,
+    "fileSize": 179214,
+    "url": "https://github.com/Ledfoot775/tuya-zigbee-switch/raw/refs/heads/moes-battery-remotes/bin/end_device/SWITCH_LERLINK_TS0014_END_DEVICE/tlc_switch-1.1.3-5832c27c.zigbee",
     "imageType": 43643,
     "manufacturerCode": 4169,
-    "sha512": "9bb37e757090ca869e7b7c2f8147a37ac8897f5dffe054b722e77a7829647fec1b33bd0f8fb6ff4b0302f6171aba405c1f79778eab3b485d2f967f65c35f4038",
+    "sha512": "66dfb852dfe9cfe60b512f6aa7841acfc6ebdde8fba17d463dbbbfbd218ba5c588bf187b5468c2a1f6a7b3cdeb6dd606f9e33485673fca9cce38fa5236703326",
     "otaHeaderString": "Custom zigbee firmware\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
     "manufacturerName": [
       "_TZ3000_sovlwiix",
@@ -1730,13 +1730,13 @@
     ]
   },
   {
-    "fileName": "tlc_switch-1.1.3-950a228d.zigbee",
-    "fileVersion": 285421594,
-    "fileSize": 153618,
-    "url": "https://github.com/Ledfoot775/tuya-zigbee-switch/raw/6dff066c1525c2d4f955235582ba574a7d1b5363/bin/end_device/SWITCH_MANHOT_A_TS0011_END_DEVICE/tlc_switch-1.1.3-950a228d.zigbee",
+    "fileName": "tlc_switch-1.1.3-5832c27c.zigbee",
+    "fileVersion": 285421598,
+    "fileSize": 153746,
+    "url": "https://github.com/Ledfoot775/tuya-zigbee-switch/raw/refs/heads/moes-battery-remotes/bin/end_device/SWITCH_MANHOT_A_TS0011_END_DEVICE/tlc_switch-1.1.3-5832c27c.zigbee",
     "imageType": 43599,
     "manufacturerCode": 4417,
-    "sha512": "59be67962e754b01a2977d6e7ea431fba0c12934579c70a32eb89ab74857a1a9c253e134ea58330ddb626b0b3a072e4fa7dd2714fe83a0049ceaebd7b3b40ccb",
+    "sha512": "40f09284242b48d755114802a39c63367468f8878e3c906a3f53ed17395b1dd84525e8d779cd166563c888b6a416d1c3177086ba067b711b912a8aed0cd8a757",
     "otaHeaderString": "Telink OTA Image\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
     "manufacturerName": [
       "_TZ3000_kea5qgnd",
@@ -1744,13 +1744,13 @@
     ]
   },
   {
-    "fileName": "tlc_switch-1.1.3-950a228d-from_tuya.zigbee",
+    "fileName": "tlc_switch-1.1.3-5832c27c-from_tuya.zigbee",
     "fileVersion": 4294967295,
-    "fileSize": 153618,
-    "url": "https://github.com/Ledfoot775/tuya-zigbee-switch/raw/6dff066c1525c2d4f955235582ba574a7d1b5363/bin/end_device/SWITCH_MANHOT_A_TS0011_END_DEVICE/tlc_switch-1.1.3-950a228d-from_tuya.zigbee",
+    "fileSize": 153746,
+    "url": "https://github.com/Ledfoot775/tuya-zigbee-switch/raw/refs/heads/moes-battery-remotes/bin/end_device/SWITCH_MANHOT_A_TS0011_END_DEVICE/tlc_switch-1.1.3-5832c27c-from_tuya.zigbee",
     "imageType": 54179,
     "manufacturerCode": 4417,
-    "sha512": "197e56b357cdfb52e92320fb194df5eb7c28eb247e43b62c4f05dc8fcfb136191f95c0ce6e523fc7b3714b6a21daf9ed9c87a3778fbdb572e1c646abc0a4d360",
+    "sha512": "64bff0c4903e347e58c31fcc4f5c805872890a98fc4f3bbc4bb21365fb07a13e0ec092f5e48f394b250b35528ea90115cdf9d3339930a14e8f5b53da2d1351cb",
     "otaHeaderString": "Telink OTA Image\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
     "manufacturerName": [
       "_TZ3000_kea5qgnd",
@@ -1758,13 +1758,13 @@
     ]
   },
   {
-    "fileName": "tlc_switch-1.1.3-950a228d.zigbee",
-    "fileVersion": 285421594,
-    "fileSize": 153634,
-    "url": "https://github.com/Ledfoot775/tuya-zigbee-switch/raw/6dff066c1525c2d4f955235582ba574a7d1b5363/bin/end_device/SWITCH_MANHOT_A_TS0012_END_DEVICE/tlc_switch-1.1.3-950a228d.zigbee",
+    "fileName": "tlc_switch-1.1.3-5832c27c.zigbee",
+    "fileVersion": 285421598,
+    "fileSize": 153746,
+    "url": "https://github.com/Ledfoot775/tuya-zigbee-switch/raw/refs/heads/moes-battery-remotes/bin/end_device/SWITCH_MANHOT_A_TS0012_END_DEVICE/tlc_switch-1.1.3-5832c27c.zigbee",
     "imageType": 43600,
     "manufacturerCode": 4417,
-    "sha512": "555cb0082e445dfe58a0e7781466197aef88cdbabaa7d5b379aa19bcb7a40cc0239f1ef95fd5e0b7e14369c07ba486fdac02e70f8666fd4454d527264bfacaaf",
+    "sha512": "53809fcc213a737bee2516482df6489f53f77c4d462e58002cbbb8bf89e33f8652b41e551b05e500266d0580634b9c37b3bac5f6ef44746f65bea5f1a071f27c",
     "otaHeaderString": "Telink OTA Image\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
     "manufacturerName": [
       "_TZ3000_toaaawnr",
@@ -1772,13 +1772,13 @@
     ]
   },
   {
-    "fileName": "tlc_switch-1.1.3-950a228d-from_tuya.zigbee",
+    "fileName": "tlc_switch-1.1.3-5832c27c-from_tuya.zigbee",
     "fileVersion": 4294967295,
-    "fileSize": 153634,
-    "url": "https://github.com/Ledfoot775/tuya-zigbee-switch/raw/6dff066c1525c2d4f955235582ba574a7d1b5363/bin/end_device/SWITCH_MANHOT_A_TS0012_END_DEVICE/tlc_switch-1.1.3-950a228d-from_tuya.zigbee",
+    "fileSize": 153746,
+    "url": "https://github.com/Ledfoot775/tuya-zigbee-switch/raw/refs/heads/moes-battery-remotes/bin/end_device/SWITCH_MANHOT_A_TS0012_END_DEVICE/tlc_switch-1.1.3-5832c27c-from_tuya.zigbee",
     "imageType": 54179,
     "manufacturerCode": 4417,
-    "sha512": "d0b688b1ec020ac72cb44a1067120b8abec750c21f76dc25d5aa4b1fad3ea1e8c5e3af5dab01bc3f28f748ea22bd5034111ef98a5051f3d79721565295caf050",
+    "sha512": "b3e3d3a6eed303667f820dd89d9053756767ac7e1b35c73346872c051a8a7f1b9708af33523e03267ed89a9c12a8e62b2233ccd512ca94591221c3f11e74d051",
     "otaHeaderString": "Telink OTA Image\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
     "manufacturerName": [
       "_TZ3000_toaaawnr",
@@ -1786,13 +1786,13 @@
     ]
   },
   {
-    "fileName": "tlc_switch-1.1.3-950a228d.zigbee",
-    "fileVersion": 285421594,
-    "fileSize": 153650,
-    "url": "https://github.com/Ledfoot775/tuya-zigbee-switch/raw/6dff066c1525c2d4f955235582ba574a7d1b5363/bin/end_device/SWITCH_MANHOT_A_TS0013_END_DEVICE/tlc_switch-1.1.3-950a228d.zigbee",
+    "fileName": "tlc_switch-1.1.3-5832c27c.zigbee",
+    "fileVersion": 285421598,
+    "fileSize": 153762,
+    "url": "https://github.com/Ledfoot775/tuya-zigbee-switch/raw/refs/heads/moes-battery-remotes/bin/end_device/SWITCH_MANHOT_A_TS0013_END_DEVICE/tlc_switch-1.1.3-5832c27c.zigbee",
     "imageType": 43550,
     "manufacturerCode": 4417,
-    "sha512": "89416465b3edd8faae5764f8153517fab6be3500e0b8826f7937cd7e7053e90ae7478f9e561dd263454d712e09ccef546358dec62f9e2e27945bc4e34c04a0f9",
+    "sha512": "ade3c855a2c415b5409b35f109be722ecf6b94cac9cf62dace8f84be058b1b71425b0b797f8778e31b8a690d773dc4b5cffc89152abeed8c1cc2e93d0caad446",
     "otaHeaderString": "Telink OTA Image\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
     "manufacturerName": [
       "_TZ3000_tqwydnqn",
@@ -1800,13 +1800,13 @@
     ]
   },
   {
-    "fileName": "tlc_switch-1.1.3-950a228d-from_tuya.zigbee",
+    "fileName": "tlc_switch-1.1.3-5832c27c-from_tuya.zigbee",
     "fileVersion": 4294967295,
-    "fileSize": 153650,
-    "url": "https://github.com/Ledfoot775/tuya-zigbee-switch/raw/6dff066c1525c2d4f955235582ba574a7d1b5363/bin/end_device/SWITCH_MANHOT_A_TS0013_END_DEVICE/tlc_switch-1.1.3-950a228d-from_tuya.zigbee",
+    "fileSize": 153762,
+    "url": "https://github.com/Ledfoot775/tuya-zigbee-switch/raw/refs/heads/moes-battery-remotes/bin/end_device/SWITCH_MANHOT_A_TS0013_END_DEVICE/tlc_switch-1.1.3-5832c27c-from_tuya.zigbee",
     "imageType": 54179,
     "manufacturerCode": 4417,
-    "sha512": "17d3a59d280941aaa9520cc29e47220e06d92d9e7d4419c4f458ec3b048865469ab5d200f0f546f0a07019aad13a03c72aa8fecb478547ba0d5122814d6200f9",
+    "sha512": "f86b69fa79517d55b243aead66a9753113ee7d4a0bec23754c9e54c46773143ff165216ee9e9d99b9ca6b5bbc0fe5e6db8bdbc3fb681eafb949966c4aad0b3ae",
     "otaHeaderString": "Telink OTA Image\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
     "manufacturerName": [
       "_TZ3000_tqwydnqn",
@@ -1814,13 +1814,13 @@
     ]
   },
   {
-    "fileName": "tlc_switch-1.1.3-950a228d.zigbee",
-    "fileVersion": 285421594,
-    "fileSize": 179158,
-    "url": "https://github.com/Ledfoot775/tuya-zigbee-switch/raw/6dff066c1525c2d4f955235582ba574a7d1b5363/bin/end_device/SWITCH_MANHOT_B_TS0011_END_DEVICE/tlc_switch-1.1.3-950a228d.zigbee",
+    "fileName": "tlc_switch-1.1.3-5832c27c.zigbee",
+    "fileVersion": 285421598,
+    "fileSize": 179174,
+    "url": "https://github.com/Ledfoot775/tuya-zigbee-switch/raw/refs/heads/moes-battery-remotes/bin/end_device/SWITCH_MANHOT_B_TS0011_END_DEVICE/tlc_switch-1.1.3-5832c27c.zigbee",
     "imageType": 43586,
     "manufacturerCode": 4169,
-    "sha512": "7945dfdb04f44e93cb96ea469e47aaedf88234ec88a14946a5153b73315eff846513981a5310474b995f74395ba1a77b39b12deb732882909f77aff45fb9af58",
+    "sha512": "7db593d25f4eff62536e20e6f490e6b6dbf65d0064269c9004779a0dd5262397562cf2a6e0b03d6dd4df8f451a474e370cb8cfc0c535de77eff1896f637a922b",
     "otaHeaderString": "Custom zigbee firmware\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
     "manufacturerName": [
       "_TZ3000_bmzfjnbp",
@@ -1828,13 +1828,13 @@
     ]
   },
   {
-    "fileName": "tlc_switch-1.1.3-950a228d.zigbee",
-    "fileVersion": 285421594,
-    "fileSize": 179138,
-    "url": "https://github.com/Ledfoot775/tuya-zigbee-switch/raw/6dff066c1525c2d4f955235582ba574a7d1b5363/bin/end_device/SWITCH_MANHOT_B_TS0012_END_DEVICE/tlc_switch-1.1.3-950a228d.zigbee",
+    "fileName": "tlc_switch-1.1.3-5832c27c.zigbee",
+    "fileVersion": 285421598,
+    "fileSize": 179174,
+    "url": "https://github.com/Ledfoot775/tuya-zigbee-switch/raw/refs/heads/moes-battery-remotes/bin/end_device/SWITCH_MANHOT_B_TS0012_END_DEVICE/tlc_switch-1.1.3-5832c27c.zigbee",
     "imageType": 43587,
     "manufacturerCode": 4169,
-    "sha512": "931435bddc2174f864dcbf77f5dc10b7bdaf457ca09fe7968d896b745b0aabc9e190e8ef11f419860545dc19de6a45ba0669ee39c862bb53d2f68cc8be34f31c",
+    "sha512": "2f1252c32cd46746eeabfb5a06e50f5fb21693db63c0736b76dd4581939a96e28706d585c2c95cb79ac70f2d21cd11e685be4eb008c7f24df03b30b3bd6ea4c2",
     "otaHeaderString": "Custom zigbee firmware\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
     "manufacturerName": [
       "_TZ3000_ugaem1nb",
@@ -1842,13 +1842,13 @@
     ]
   },
   {
-    "fileName": "tlc_switch-1.1.3-950a228d.zigbee",
-    "fileVersion": 285421594,
-    "fileSize": 179154,
-    "url": "https://github.com/Ledfoot775/tuya-zigbee-switch/raw/6dff066c1525c2d4f955235582ba574a7d1b5363/bin/end_device/SWITCH_MANHOT_B_TS0013_END_DEVICE/tlc_switch-1.1.3-950a228d.zigbee",
+    "fileName": "tlc_switch-1.1.3-5832c27c.zigbee",
+    "fileVersion": 285421598,
+    "fileSize": 179202,
+    "url": "https://github.com/Ledfoot775/tuya-zigbee-switch/raw/refs/heads/moes-battery-remotes/bin/end_device/SWITCH_MANHOT_B_TS0013_END_DEVICE/tlc_switch-1.1.3-5832c27c.zigbee",
     "imageType": 45586,
     "manufacturerCode": 4169,
-    "sha512": "e548e9c3b6f00d8cabfc620dc6d2bfedb6f4054b4830625534424d00dbb091c49929e4cab9b1c062f2f210e4a20fc216f38ba40f3dd73cfbe4df31d485c6be94",
+    "sha512": "515a11779df030227d6fe2e4b61592d83c7540fadbf03ceea13e57446881f2ff4610ad008d832ea1be9b2e3239f30c7d72f2f8627ccc05b3929b096b18daf3f8",
     "otaHeaderString": "Custom zigbee firmware\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
     "manufacturerName": [
       "_TZ3000_snq47izk",
@@ -1856,13 +1856,13 @@
     ]
   },
   {
-    "fileName": "tlc_switch-1.1.3-950a228d.zigbee",
-    "fileVersion": 285421594,
-    "fileSize": 153618,
-    "url": "https://github.com/Ledfoot775/tuya-zigbee-switch/raw/6dff066c1525c2d4f955235582ba574a7d1b5363/bin/end_device/SWITCH_MOES_ALL_TS0011_END_DEVICE/tlc_switch-1.1.3-950a228d.zigbee",
+    "fileName": "tlc_switch-1.1.3-5832c27c.zigbee",
+    "fileVersion": 285421598,
+    "fileSize": 153746,
+    "url": "https://github.com/Ledfoot775/tuya-zigbee-switch/raw/refs/heads/moes-battery-remotes/bin/end_device/SWITCH_MOES_ALL_TS0011_END_DEVICE/tlc_switch-1.1.3-5832c27c.zigbee",
     "imageType": 43532,
     "manufacturerCode": 4417,
-    "sha512": "1e210f6776e1462ac4fdefdefea3d9d0fc88174d7c87b7da79ff9b1bf455b2bdd6362d8a5b617e960c10bdc6980dfae40cf5e4566269bb334aaa234f81b989a9",
+    "sha512": "19b61cbd93eade8abaac9698dff246853591c0df2ff986bcab86ed2c4cfe3265e94c484efa0e53dacecb61e8baa8012e4ef9fd84ffb665b219da19dfc1e71f74",
     "otaHeaderString": "Telink OTA Image\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
     "manufacturerName": [
       "_TZ3000_hhiodade",
@@ -1871,13 +1871,13 @@
     ]
   },
   {
-    "fileName": "tlc_switch-1.1.3-950a228d-from_tuya.zigbee",
+    "fileName": "tlc_switch-1.1.3-5832c27c-from_tuya.zigbee",
     "fileVersion": 4294967295,
-    "fileSize": 153618,
-    "url": "https://github.com/Ledfoot775/tuya-zigbee-switch/raw/6dff066c1525c2d4f955235582ba574a7d1b5363/bin/end_device/SWITCH_MOES_ALL_TS0011_END_DEVICE/tlc_switch-1.1.3-950a228d-from_tuya.zigbee",
+    "fileSize": 153746,
+    "url": "https://github.com/Ledfoot775/tuya-zigbee-switch/raw/refs/heads/moes-battery-remotes/bin/end_device/SWITCH_MOES_ALL_TS0011_END_DEVICE/tlc_switch-1.1.3-5832c27c-from_tuya.zigbee",
     "imageType": 54179,
     "manufacturerCode": 4417,
-    "sha512": "c38f67d46bc30d520c41ebc2e0ae65749c331d3842958593c219d2b0450a1508ec52ebda196e9a644d766b619a5ae3573bdef317e5d51ec3cb53758cc6ae897e",
+    "sha512": "dbe70af7724f30cacb92f46cbfc7f09a743986bf1a240de4ec7f6843b5a3a342b4506ac1048ec437f8d6f10dd79d89b289670475c584a6147d58a6a9657afdeb",
     "otaHeaderString": "Telink OTA Image\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
     "manufacturerName": [
       "_TZ3000_hhiodade",
@@ -1886,13 +1886,13 @@
     ]
   },
   {
-    "fileName": "tlc_switch-1.1.3-950a228d.zigbee",
-    "fileVersion": 285421594,
-    "fileSize": 153634,
-    "url": "https://github.com/Ledfoot775/tuya-zigbee-switch/raw/6dff066c1525c2d4f955235582ba574a7d1b5363/bin/end_device/SWITCH_MOES_ALL_TS0012_END_DEVICE/tlc_switch-1.1.3-950a228d.zigbee",
+    "fileName": "tlc_switch-1.1.3-5832c27c.zigbee",
+    "fileVersion": 285421598,
+    "fileSize": 153746,
+    "url": "https://github.com/Ledfoot775/tuya-zigbee-switch/raw/refs/heads/moes-battery-remotes/bin/end_device/SWITCH_MOES_ALL_TS0012_END_DEVICE/tlc_switch-1.1.3-5832c27c.zigbee",
     "imageType": 43510,
     "manufacturerCode": 4417,
-    "sha512": "e35a77cc12daf6d14b13bada5792048c9f4bf1994fcfaf57b7005382a55329676b8892aa8469f17f7fe019e39013728ef0ad1fa807ac4c707f34906a9c85794d",
+    "sha512": "66d6d7af4615b8b44516b1162ed6c1e4814d37e5958f9c5d5b8113f94aa075ac7dab23d854c55729075bdca47b5a8a4afa204eb1842dae5ce882ad9f93224418",
     "otaHeaderString": "Telink OTA Image\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
     "manufacturerName": [
       "_TZ3000_18ejxno0",
@@ -1901,13 +1901,13 @@
     ]
   },
   {
-    "fileName": "tlc_switch-1.1.3-950a228d-from_tuya.zigbee",
+    "fileName": "tlc_switch-1.1.3-5832c27c-from_tuya.zigbee",
     "fileVersion": 4294967295,
-    "fileSize": 153634,
-    "url": "https://github.com/Ledfoot775/tuya-zigbee-switch/raw/6dff066c1525c2d4f955235582ba574a7d1b5363/bin/end_device/SWITCH_MOES_ALL_TS0012_END_DEVICE/tlc_switch-1.1.3-950a228d-from_tuya.zigbee",
+    "fileSize": 153746,
+    "url": "https://github.com/Ledfoot775/tuya-zigbee-switch/raw/refs/heads/moes-battery-remotes/bin/end_device/SWITCH_MOES_ALL_TS0012_END_DEVICE/tlc_switch-1.1.3-5832c27c-from_tuya.zigbee",
     "imageType": 54179,
     "manufacturerCode": 4417,
-    "sha512": "a738c6a17a602f265ab350387eb5cae6b3addd571d61fb051debf2c0dd243328947d9d8ff03cf04b3baf411698c05b78189de0a565069545f6e015d684e46fc4",
+    "sha512": "66b6c9bf9a9884a463753301a862684b50d72797bd35da2a697aed307658e37d09a20f7d7079ec5afe97e9eb819a6c5c2df78b9d8e7925dbc52dfa54273d37e5",
     "otaHeaderString": "Telink OTA Image\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
     "manufacturerName": [
       "_TZ3000_18ejxno0",
@@ -1916,13 +1916,13 @@
     ]
   },
   {
-    "fileName": "tlc_switch-1.1.3-950a228d.zigbee",
-    "fileVersion": 285421594,
-    "fileSize": 153650,
-    "url": "https://github.com/Ledfoot775/tuya-zigbee-switch/raw/6dff066c1525c2d4f955235582ba574a7d1b5363/bin/end_device/SWITCH_MOES_ALL_TS0013_END_DEVICE/tlc_switch-1.1.3-950a228d.zigbee",
+    "fileName": "tlc_switch-1.1.3-5832c27c.zigbee",
+    "fileVersion": 285421598,
+    "fileSize": 153762,
+    "url": "https://github.com/Ledfoot775/tuya-zigbee-switch/raw/refs/heads/moes-battery-remotes/bin/end_device/SWITCH_MOES_ALL_TS0013_END_DEVICE/tlc_switch-1.1.3-5832c27c.zigbee",
     "imageType": 43533,
     "manufacturerCode": 4417,
-    "sha512": "01de6a677cdd2de4ca743392efbe90836a1521c47ed65d4a6303e49ba3c957d0466f4215ce281e7dde9d8c390484f55f07e35128750560892bfa86d2793e0925",
+    "sha512": "e8070edd1f9fc64df985df9336b0ac973efa5ff4b456c628bb786453ce4408c83b3439d225479fc026f2b5d72e7a125bbc7eb0ae5293c50418046ab5db22cd9a",
     "otaHeaderString": "Telink OTA Image\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
     "manufacturerName": [
       "_TZ3000_qewo8dlz",
@@ -1931,13 +1931,13 @@
     ]
   },
   {
-    "fileName": "tlc_switch-1.1.3-950a228d-from_tuya.zigbee",
+    "fileName": "tlc_switch-1.1.3-5832c27c-from_tuya.zigbee",
     "fileVersion": 4294967295,
-    "fileSize": 153650,
-    "url": "https://github.com/Ledfoot775/tuya-zigbee-switch/raw/6dff066c1525c2d4f955235582ba574a7d1b5363/bin/end_device/SWITCH_MOES_ALL_TS0013_END_DEVICE/tlc_switch-1.1.3-950a228d-from_tuya.zigbee",
+    "fileSize": 153762,
+    "url": "https://github.com/Ledfoot775/tuya-zigbee-switch/raw/refs/heads/moes-battery-remotes/bin/end_device/SWITCH_MOES_ALL_TS0013_END_DEVICE/tlc_switch-1.1.3-5832c27c-from_tuya.zigbee",
     "imageType": 54179,
     "manufacturerCode": 4417,
-    "sha512": "230d35740fae58d32e6ef4f019001142d6709331ce735921c087f4aee6b950d32ecc0cc5b0b47301b31813f59802f0c42d4462ba8d197a319f045105311d5b3a",
+    "sha512": "02ef06f882e28fab78138dc0a2c4c013394fb62d74dff85b6469c477c546634ff7950992ebf1dff354305994460a930c19f367e41baa91aed62741fefaf83cf8",
     "otaHeaderString": "Telink OTA Image\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
     "manufacturerName": [
       "_TZ3000_qewo8dlz",
@@ -1946,13 +1946,13 @@
     ]
   },
   {
-    "fileName": "tlc_switch-1.1.3-950a228d.zigbee",
-    "fileVersion": 285421594,
-    "fileSize": 179102,
-    "url": "https://github.com/Ledfoot775/tuya-zigbee-switch/raw/6dff066c1525c2d4f955235582ba574a7d1b5363/bin/end_device/SWITCH_MOES_ALL_TS0014_END_DEVICE/tlc_switch-1.1.3-950a228d.zigbee",
+    "fileName": "tlc_switch-1.1.3-5832c27c.zigbee",
+    "fileVersion": 285421598,
+    "fileSize": 179198,
+    "url": "https://github.com/Ledfoot775/tuya-zigbee-switch/raw/refs/heads/moes-battery-remotes/bin/end_device/SWITCH_MOES_ALL_TS0014_END_DEVICE/tlc_switch-1.1.3-5832c27c.zigbee",
     "imageType": 43566,
     "manufacturerCode": 4169,
-    "sha512": "0b74c06216cfefcae8a938899185457d0fe964536f627e63634cf7b9e3917df12a9399eac8bbc9ee2dc944eaf16e92d35bfc735b4fa6c0029efef60ed72f1ffb",
+    "sha512": "05a91630e203fa82cca29959d5be2f407243f5654d210e4aa55ca18c5852debeefa94dc1acc3318ef47651589bbef979a0d70c420102187f8d0767d4b33b74a3",
     "otaHeaderString": "Custom zigbee firmware\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
     "manufacturerName": [
       "_TZ3000_mrduubod",
@@ -1960,13 +1960,13 @@
     ]
   },
   {
-    "fileName": "tlc_switch-1.1.3-950a228d.zigbee",
-    "fileVersion": 285421594,
-    "fileSize": 153618,
-    "url": "https://github.com/Ledfoot775/tuya-zigbee-switch/raw/6dff066c1525c2d4f955235582ba574a7d1b5363/bin/end_device/SWITCH_RETLUX_TS0011_END_DEVICE/tlc_switch-1.1.3-950a228d.zigbee",
+    "fileName": "tlc_switch-1.1.3-5832c27c.zigbee",
+    "fileVersion": 285421598,
+    "fileSize": 153746,
+    "url": "https://github.com/Ledfoot775/tuya-zigbee-switch/raw/refs/heads/moes-battery-remotes/bin/end_device/SWITCH_RETLUX_TS0011_END_DEVICE/tlc_switch-1.1.3-5832c27c.zigbee",
     "imageType": 43645,
     "manufacturerCode": 4417,
-    "sha512": "11fc99f3af10409b5e0ab6354025058fbe9239f289cc6f83d02add426533abc6c7e0e328c5bef426db7f59d461724b05c4af3a04c2816b82a2465e3d854fd4c0",
+    "sha512": "871a8d2e58bf12fb13cd26f87f83768e03ff351b512d07229dcd427e730f96c5ccc50c5f74fa9032946f09258acf9d9d150d770e08557fa9b65cb5ad71f63ecd",
     "otaHeaderString": "Telink OTA Image\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
     "manufacturerName": [
       "_TZ3000_ns91oqaa",
@@ -1974,13 +1974,13 @@
     ]
   },
   {
-    "fileName": "tlc_switch-1.1.3-950a228d-from_tuya.zigbee",
+    "fileName": "tlc_switch-1.1.3-5832c27c-from_tuya.zigbee",
     "fileVersion": 4294967295,
-    "fileSize": 153618,
-    "url": "https://github.com/Ledfoot775/tuya-zigbee-switch/raw/6dff066c1525c2d4f955235582ba574a7d1b5363/bin/end_device/SWITCH_RETLUX_TS0011_END_DEVICE/tlc_switch-1.1.3-950a228d-from_tuya.zigbee",
+    "fileSize": 153746,
+    "url": "https://github.com/Ledfoot775/tuya-zigbee-switch/raw/refs/heads/moes-battery-remotes/bin/end_device/SWITCH_RETLUX_TS0011_END_DEVICE/tlc_switch-1.1.3-5832c27c-from_tuya.zigbee",
     "imageType": 54179,
     "manufacturerCode": 4417,
-    "sha512": "fdaaf6cc6463944b822d079d5f6cbb461af69b46470bcf3df4aacba728c2c9036f5dc80a4dd5354ba56f2f6dd27679d35142ea4528139c304c9f632ab806a88d",
+    "sha512": "5e93076d02eec01ecd94e910518fb03fdfed7e34bbf9198c06596c8fb28c500d6f785234916837071098bed659fb4a63d62e7621b433fd9ff2bb166630aba45f",
     "otaHeaderString": "Telink OTA Image\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
     "manufacturerName": [
       "_TZ3000_ns91oqaa",
@@ -1988,13 +1988,13 @@
     ]
   },
   {
-    "fileName": "tlc_switch-1.1.3-950a228d.zigbee",
-    "fileVersion": 285421594,
-    "fileSize": 153634,
-    "url": "https://github.com/Ledfoot775/tuya-zigbee-switch/raw/6dff066c1525c2d4f955235582ba574a7d1b5363/bin/end_device/SWITCH_RETLUX_TS0012_END_DEVICE/tlc_switch-1.1.3-950a228d.zigbee",
+    "fileName": "tlc_switch-1.1.3-5832c27c.zigbee",
+    "fileVersion": 285421598,
+    "fileSize": 153762,
+    "url": "https://github.com/Ledfoot775/tuya-zigbee-switch/raw/refs/heads/moes-battery-remotes/bin/end_device/SWITCH_RETLUX_TS0012_END_DEVICE/tlc_switch-1.1.3-5832c27c.zigbee",
     "imageType": 43646,
     "manufacturerCode": 4417,
-    "sha512": "f8b3eca4b606ca212b3684b06c9f830680119e3d066e95ac08cdd1f2d4acff8e5e7c484e7068f50fcc321082b1eef72c52c7dfba9ebc878a549128fb3bfda19f",
+    "sha512": "728c1d8e5e1589126e912c2f65828da296b4062694b617fee0cc0347ce6c529216bff41985c75917af98797ffb4dbbcf73c7942b26c62a92e23f854a40190466",
     "otaHeaderString": "Telink OTA Image\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
     "manufacturerName": [
       "_TZ3000_uprzndgg",
@@ -2002,13 +2002,13 @@
     ]
   },
   {
-    "fileName": "tlc_switch-1.1.3-950a228d-from_tuya.zigbee",
+    "fileName": "tlc_switch-1.1.3-5832c27c-from_tuya.zigbee",
     "fileVersion": 4294967295,
-    "fileSize": 153634,
-    "url": "https://github.com/Ledfoot775/tuya-zigbee-switch/raw/6dff066c1525c2d4f955235582ba574a7d1b5363/bin/end_device/SWITCH_RETLUX_TS0012_END_DEVICE/tlc_switch-1.1.3-950a228d-from_tuya.zigbee",
+    "fileSize": 153762,
+    "url": "https://github.com/Ledfoot775/tuya-zigbee-switch/raw/refs/heads/moes-battery-remotes/bin/end_device/SWITCH_RETLUX_TS0012_END_DEVICE/tlc_switch-1.1.3-5832c27c-from_tuya.zigbee",
     "imageType": 54179,
     "manufacturerCode": 4417,
-    "sha512": "d237f666d588b950ff37dad5e7f99366415fc8e38c8b80530e61f9c82bab25baded2d5dbdb1546bb1b3f422dba1c2218ddd03c538a4970df7ff2b403e09b7373",
+    "sha512": "25a8b7eed7ff7158837529c80bd7f4e3aa810744351787cf3d7f69c1c564c1ec14f9c59a466d3597556475f301d57fd9adc7f7994d41a0c82119958ccc8350dc",
     "otaHeaderString": "Telink OTA Image\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
     "manufacturerName": [
       "_TZ3000_uprzndgg",
@@ -2016,13 +2016,13 @@
     ]
   },
   {
-    "fileName": "tlc_switch-1.1.3-950a228d.zigbee",
-    "fileVersion": 285421594,
-    "fileSize": 153634,
-    "url": "https://github.com/Ledfoot775/tuya-zigbee-switch/raw/6dff066c1525c2d4f955235582ba574a7d1b5363/bin/end_device/SWITCH_ZEMISMART_1_TS0012_END_DEVICE/tlc_switch-1.1.3-950a228d.zigbee",
+    "fileName": "tlc_switch-1.1.3-5832c27c.zigbee",
+    "fileVersion": 285421598,
+    "fileSize": 153762,
+    "url": "https://github.com/Ledfoot775/tuya-zigbee-switch/raw/refs/heads/moes-battery-remotes/bin/end_device/SWITCH_ZEMISMART_1_TS0012_END_DEVICE/tlc_switch-1.1.3-5832c27c.zigbee",
     "imageType": 43536,
     "manufacturerCode": 4417,
-    "sha512": "1ff2dc5f2e4c143df5a3b3faf615d7021a9487f5eab689a3b508481d2d120994aeafd4f6bbe615856173f5ba67366c4f7849a4f116520cda21a3235e074fbc6b",
+    "sha512": "82574fe282b41a7ef7236cea501adc509fa8c03419ca5a5ac3f32f5b0c8f822337f83cbd9e2dd2b5aefb1133216d9a5903f7a47e954be6921aa51b58bce87eba",
     "otaHeaderString": "Telink OTA Image\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
     "manufacturerName": [
       "_TZ3000_zmlunnhy",
@@ -2031,13 +2031,13 @@
     ]
   },
   {
-    "fileName": "tlc_switch-1.1.3-950a228d-from_tuya.zigbee",
+    "fileName": "tlc_switch-1.1.3-5832c27c-from_tuya.zigbee",
     "fileVersion": 4294967295,
-    "fileSize": 153634,
-    "url": "https://github.com/Ledfoot775/tuya-zigbee-switch/raw/6dff066c1525c2d4f955235582ba574a7d1b5363/bin/end_device/SWITCH_ZEMISMART_1_TS0012_END_DEVICE/tlc_switch-1.1.3-950a228d-from_tuya.zigbee",
+    "fileSize": 153762,
+    "url": "https://github.com/Ledfoot775/tuya-zigbee-switch/raw/refs/heads/moes-battery-remotes/bin/end_device/SWITCH_ZEMISMART_1_TS0012_END_DEVICE/tlc_switch-1.1.3-5832c27c-from_tuya.zigbee",
     "imageType": 54179,
     "manufacturerCode": 4417,
-    "sha512": "2b3e03d93c79012a0873bf83179fbb446a4581d94e8347a0db3e281da4e90e09fa2a1c809155e7d0dcfb45a4160829d59ac45204877cf72b99a6a3868870fc45",
+    "sha512": "6b7affd450e1631b8e4817257dd69bbddf61f92c3743af439231e5d14d43c93c34aa07ca285b38bae078f9e55c8bf46f248a6e6c4f6182c9093c20de255747ed",
     "otaHeaderString": "Telink OTA Image\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
     "manufacturerName": [
       "_TZ3000_zmlunnhy",
@@ -2046,13 +2046,13 @@
     ]
   },
   {
-    "fileName": "tlc_switch-1.1.3-950a228d.zigbee",
-    "fileVersion": 285421594,
-    "fileSize": 179114,
-    "url": "https://github.com/Ledfoot775/tuya-zigbee-switch/raw/6dff066c1525c2d4f955235582ba574a7d1b5363/bin/end_device/SWITCH_ZEMISMART_2_TS0011_END_DEVICE/tlc_switch-1.1.3-950a228d.zigbee",
+    "fileName": "tlc_switch-1.1.3-5832c27c.zigbee",
+    "fileVersion": 285421598,
+    "fileSize": 179166,
+    "url": "https://github.com/Ledfoot775/tuya-zigbee-switch/raw/refs/heads/moes-battery-remotes/bin/end_device/SWITCH_ZEMISMART_2_TS0011_END_DEVICE/tlc_switch-1.1.3-5832c27c.zigbee",
     "imageType": 45589,
     "manufacturerCode": 4169,
-    "sha512": "18013fb4d2b289e6c827f9612694847f4a7b0d0ad190dbf65db71c748ee82382969b2680b0d91661f98fac6ad2cd1d628e11503d7e9a8eca660f584bb72e4a7d",
+    "sha512": "e995958741a94ad6c0c7ceb0bdfc04a03fd0756b8ae98f02ff4d5964082a943d7ba1ae9a24445c821d7d8b60c40e5acfce683957d9cc63088d07b235bc6084db",
     "otaHeaderString": "Custom zigbee firmware\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
     "manufacturerName": [
       "_TZ3000_ilauzyjm",
@@ -2060,13 +2060,13 @@
     ]
   },
   {
-    "fileName": "tlc_switch-1.1.3-950a228d.zigbee",
-    "fileVersion": 285421594,
-    "fileSize": 179134,
-    "url": "https://github.com/Ledfoot775/tuya-zigbee-switch/raw/6dff066c1525c2d4f955235582ba574a7d1b5363/bin/end_device/SWITCH_ZEMISMART_2_TS0012_END_DEVICE/tlc_switch-1.1.3-950a228d.zigbee",
+    "fileName": "tlc_switch-1.1.3-5832c27c.zigbee",
+    "fileVersion": 285421598,
+    "fileSize": 179194,
+    "url": "https://github.com/Ledfoot775/tuya-zigbee-switch/raw/refs/heads/moes-battery-remotes/bin/end_device/SWITCH_ZEMISMART_2_TS0012_END_DEVICE/tlc_switch-1.1.3-5832c27c.zigbee",
     "imageType": 45589,
     "manufacturerCode": 4169,
-    "sha512": "38f23d0ad1788384ad1a9cf85a69d0062a14b6bb30e977f3b17f2c76ec519c611d41de035b87f567273e96ad1b59807c71fdc0224331d5e693f2f62700b0ba95",
+    "sha512": "9164c220cac67dc6a67825b298f33330df59713e559b5d3d6d355f3cb638915e9c8816dd859b1ce7e1e68518b724c24ee5e03127b3446a05618a9f5d6d746c4c",
     "otaHeaderString": "Custom zigbee firmware\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
     "manufacturerName": [
       "_TZ3000_rbl8c85w",
